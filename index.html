@@ -310,6 +310,7 @@
             icon="restart_alt"
             aria-label="Limpar filtros"
             dense
+            :disable="loading"
             class="q-ml-sm"
             @click="resetFilters"
           >
@@ -995,7 +996,11 @@
 
     const STATE_STORAGE_KEY = 'acs:ui-state:v1';
     const DARK_STORAGE_KEY = 'acs:dark:v1';
-    const COLOR_RE = /^(#[0-9a-fA-F]{3,8}|(?:rgb|hsl)a?\([\d.,%\s/deg+-]+\)|[a-zA-Z]{3,20})$/;
+    const COLOR_RE = /^(#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{4}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})|(?:rgb|hsl)a?\([\d.,%\s/deg+-]+\)|[a-zA-Z]{3,20})$/;
+
+    const isValidCssColor = (val) =>
+      COLOR_RE.test(val) &&
+      (typeof CSS === 'undefined' || typeof CSS.supports !== 'function' || CSS.supports('color', val));
 
     const readStorage = (key) => {
       try {
@@ -1085,13 +1090,16 @@
 
         const modelColors = computed(() => {
           const names = uniqSorted(rows.value.map((r) => r.model));
-          const custom = rawData.value.model_colors && typeof rawData.value.model_colors === 'object'
-            ? rawData.value.model_colors
+          const rawCustom = rawData.value.model_colors;
+          const custom = rawCustom && typeof rawCustom === 'object' && !Array.isArray(rawCustom)
+            ? rawCustom
             : {};
           return Object.fromEntries(
             names.map((m, i) => {
-              const rawColor = typeof custom[m] === 'string' ? custom[m].trim() : '';
-              const color = COLOR_RE.test(rawColor) ? rawColor : `hsl(${Math.round((i * 137.508) % 360)} 66% 52%)`;
+              const rawColor = Object.prototype.hasOwnProperty.call(custom, m) && typeof custom[m] === 'string'
+                ? custom[m].trim()
+                : '';
+              const color = isValidCssColor(rawColor) ? rawColor : `hsl(${Math.round((i * 137.508) % 360)} 66% 52%)`;
               return [m, color];
             })
           );
@@ -1336,7 +1344,8 @@
           const points = [];
           const colors = modelColors.value;
 
-          for (const m of chartLegendModels.value) {
+          // Paint lowest-ACS first so highest-ACS series render on top in the SVG.
+          for (const m of [...chartLegendModels.value].reverse()) {
             if (state.hidden.has(m)) continue;
             const rr = visibleChartRows
               .filter((r) => r.model === m)
@@ -1465,6 +1474,9 @@
           const validCols = new Set(allColumnOptions.value.map((c) => c.value));
           const validX = new Set(xMetricOptions.value.map((x) => x.value));
 
+          const pickValid = (arr, valid) =>
+            (Array.isArray(arr) ? [...new Set(arr.filter((v) => typeof v === 'string' && valid.has(v)))] : null);
+
           if (typeof saved.metric === 'string' && validMetrics.has(saved.metric)) {
             state.metric = saved.metric;
           }
@@ -1474,31 +1486,24 @@
           if (typeof saved.x === 'string' && validX.has(saved.x)) {
             state.x = saved.x;
           }
-          if (Array.isArray(saved.labs)) {
-            state.labs = saved.labs.filter((v) => typeof v === 'string' && validLabs.has(v));
-          }
-          if (Array.isArray(saved.efforts)) {
-            state.efforts = saved.efforts.filter((v) => typeof v === 'string' && validEfforts.has(v));
-          }
-          if (Array.isArray(saved.columns)) {
-            state.columns = saved.columns.filter((v) => typeof v === 'string' && validCols.has(v));
-          }
-          if (Array.isArray(saved.models)) {
-            const avail = new Set(availableModelOptions.value);
-            state.models = saved.models.filter((v) => typeof v === 'string' && avail.has(v));
-          }
-          if (Array.isArray(saved.hidden)) {
-            state.hidden = new Set(saved.hidden.filter((v) => typeof v === 'string' && validModels.has(v)));
-          }
+          const labs = pickValid(saved.labs, validLabs);
+          if (labs) state.labs = labs;
+          const efforts = pickValid(saved.efforts, validEfforts);
+          if (efforts) state.efforts = efforts;
+          const columns = pickValid(saved.columns, validCols);
+          if (columns) state.columns = columns;
+          const models = pickValid(saved.models, new Set(availableModelOptions.value));
+          if (models) state.models = models;
+          const hidden = pickValid(saved.hidden, validModels);
+          if (hidden) state.hidden = new Set(hidden);
           if (typeof saved.search === 'string') {
             state.search = saved.search;
           }
 
           const visible = new Set(['acs', state.metric, ...state.columns]);
-          const sortBy = typeof saved.sortBy === 'string' && (saved.sortBy === 'model' || visible.has(saved.sortBy))
-            ? saved.sortBy
-            : 'acs';
-          const descending = typeof saved.descending === 'boolean' ? saved.descending : true;
+          const hasValidSortBy = typeof saved.sortBy === 'string' && (saved.sortBy === 'model' || visible.has(saved.sortBy));
+          const sortBy = hasValidSortBy ? saved.sortBy : 'acs';
+          const descending = hasValidSortBy && typeof saved.descending === 'boolean' ? saved.descending : true;
           pagination.value = { sortBy, descending, page: 1, rowsPerPage: 0 };
         };
 
