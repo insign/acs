@@ -83,7 +83,11 @@
 
     .acs-chart-wrap {
       position: relative;
-      padding: 0 4px;
+    }
+
+    .acs-card > .acs-chart-section {
+      padding-left: 8px;
+      padding-right: 8px;
     }
 
     .acs-chart-wrap svg {
@@ -228,6 +232,31 @@
     }
 
     @media (max-width: 650px) {
+      /* Mobile: cards edge-to-edge, no outer page gutter, to maximize usable width. */
+      .q-page.acs-page {
+        padding: 8px 0;
+      }
+
+      .acs-filters {
+        padding: 0 8px;
+      }
+
+      .acs-card {
+        border-radius: 0;
+        border-left-width: 0;
+        border-right-width: 0;
+      }
+
+      .acs-card > .q-card__section {
+        padding-left: 10px;
+        padding-right: 10px;
+      }
+
+      .acs-card > .acs-chart-section {
+        padding-left: 0;
+        padding-right: 0;
+      }
+
       .acs-chart-wrap svg {
         height: 300px;
       }
@@ -278,12 +307,13 @@
             outline
             color="primary"
             icon="restart_alt"
-            label="Limpar filtros"
-            no-caps
+            aria-label="Limpar filtros"
             dense
-            class="q-ml-sm q-px-sm"
+            class="q-ml-sm"
             @click="resetFilters"
-          />
+          >
+            <q-tooltip>Limpar filtros</q-tooltip>
+          </q-btn>
         </q-toolbar>
       </q-header>
 
@@ -306,23 +336,8 @@
             </q-banner>
 
             <template v-else>
-              <section class="row q-col-gutter-sm">
-                <div class="col-12 col-sm-6 col-md-3">
-                  <q-select
-                    for="metric"
-                    v-model="state.metric"
-                    :options="metricOptions"
-                    label="Score"
-                    outlined
-                    dense
-                    emit-value
-                    map-options
-                    options-dense
-                    @update:model-value="onMetricChange"
-                  />
-                </div>
-
-                <div class="col-12 col-sm-6 col-md-3">
+              <section class="acs-filters row q-col-gutter-sm">
+                <div class="col-6 col-md-3">
                   <q-select
                     v-model="state.labs"
                     :options="filteredLabOptions"
@@ -388,73 +403,7 @@
                   </q-select>
                 </div>
 
-                <div class="col-12 col-sm-6 col-md-3">
-                  <q-select
-                    v-model="state.models"
-                    :options="filteredModelOptions"
-                    label="Modelo"
-                    outlined
-                    dense
-                    multiple
-                    use-input
-                    input-debounce="0"
-                    options-dense
-                    @filter="filterModels"
-                  >
-                    <template #selected>
-                      <span v-if="state.models.length === 1" class="ellipsis">{{ state.models[0] }}</span>
-                      <span v-else-if="state.models.length > 1" class="ellipsis">
-                        {{ state.models.length }} selecionados
-                        <q-tooltip>{{ state.models.join(', ') }}</q-tooltip>
-                      </span>
-                    </template>
-                    <template #before-options>
-                      <div class="acs-sticky-bar row q-gutter-xs q-pa-xs">
-                        <q-btn
-                          flat
-                          dense
-                          size="sm"
-                          no-caps
-                          color="primary"
-                          class="col"
-                          label="Selecionar visíveis"
-                          @click.stop="selectVisible('models', filteredModelOptions)"
-                        />
-                        <q-btn
-                          flat
-                          dense
-                          size="sm"
-                          no-caps
-                          class="col acs-muted"
-                          label="Limpar"
-                          @click.stop="state.models = []"
-                        />
-                      </div>
-                    </template>
-                    <template #option="scope">
-                      <q-item v-bind="scope.itemProps">
-                        <q-item-section side>
-                          <q-checkbox
-                            dense
-                            :model-value="scope.selected"
-                            @click.stop
-                            @update:model-value="scope.toggleOption(scope.opt)"
-                          />
-                        </q-item-section>
-                        <q-item-section>
-                          <q-item-label>{{ scope.opt }}</q-item-label>
-                        </q-item-section>
-                      </q-item>
-                    </template>
-                    <template #no-option>
-                      <q-item>
-                        <q-item-section class="acs-muted">Nenhuma opção</q-item-section>
-                      </q-item>
-                    </template>
-                  </q-select>
-                </div>
-
-                <div class="col-12 col-sm-6 col-md-3">
+                <div class="col-6 col-md-3">
                   <q-select
                     v-model="state.efforts"
                     :options="filteredEffortOptions"
@@ -519,6 +468,87 @@
                     </template>
                   </q-select>
                 </div>
+
+                <div class="col-6 col-md-3">
+                  <q-select
+                    for="metric"
+                    v-model="state.metric"
+                    :options="metricOptions"
+                    label="Score"
+                    outlined
+                    dense
+                    emit-value
+                    map-options
+                    options-dense
+                    @update:model-value="onMetricChange"
+                  />
+                </div>
+
+                <div class="col-6 col-md-3">
+                  <q-select
+                    v-model="state.models"
+                    :options="filteredModelOptions"
+                    label="Modelo"
+                    outlined
+                    dense
+                    multiple
+                    use-input
+                    input-debounce="0"
+                    options-dense
+                    @filter="filterModels"
+                  >
+                    <template #selected>
+                      <span v-if="state.models.length === 1" class="ellipsis">{{ state.models[0] }}</span>
+                      <span v-else-if="state.models.length > 1" class="ellipsis">
+                        {{ state.models.length }} selecionados
+                        <q-tooltip>{{ state.models.join(', ') }}</q-tooltip>
+                      </span>
+                    </template>
+                    <template #before-options>
+                      <div class="acs-sticky-bar row q-gutter-xs q-pa-xs">
+                        <q-btn
+                          flat
+                          dense
+                          size="sm"
+                          no-caps
+                          color="primary"
+                          class="col"
+                          label="Selecionar visíveis"
+                          @click.stop="selectVisible('models', filteredModelOptions)"
+                        />
+                        <q-btn
+                          flat
+                          dense
+                          size="sm"
+                          no-caps
+                          class="col acs-muted"
+                          label="Limpar"
+                          @click.stop="state.models = []"
+                        />
+                      </div>
+                    </template>
+                    <template #option="scope">
+                      <q-item v-bind="scope.itemProps">
+                        <q-item-section side>
+                          <q-checkbox
+                            dense
+                            :model-value="scope.selected"
+                            @click.stop
+                            @update:model-value="scope.toggleOption(scope.opt)"
+                          />
+                        </q-item-section>
+                        <q-item-section>
+                          <q-item-label>{{ scope.opt }}</q-item-label>
+                        </q-item-section>
+                      </q-item>
+                    </template>
+                    <template #no-option>
+                      <q-item>
+                        <q-item-section class="acs-muted">Nenhuma opção</q-item-section>
+                      </q-item>
+                    </template>
+                  </q-select>
+                </div>
               </section>
 
               <q-card flat bordered class="acs-card">
@@ -552,7 +582,7 @@
 
                 <q-separator />
 
-                <q-card-section class="q-pt-sm q-pb-xs">
+                <q-card-section class="acs-chart-section q-pt-sm q-pb-xs">
                   <div id="chart-wrap" ref="chartWrapRef" class="acs-chart-wrap">
                     <svg
                       id="chart"
@@ -585,7 +615,7 @@
                           :key="'xt-' + idx"
                           :x="tick.x"
                           :y="tick.y"
-                          text-anchor="middle"
+                          :text-anchor="tick.anchor || 'middle'"
                           :font-size="tick.fontSize"
                         >
                           {{ tick.label }}
@@ -1050,7 +1080,7 @@
         ]);
 
         const modeOptions = [
-          { label: 'Por esforço', value: 'effort' },
+          { label: 'Esforço', value: 'effort' },
           { label: 'Eficiência', value: 'efficiency' }
         ];
 
@@ -1166,7 +1196,7 @@
 
         const chartTitle = computed(() =>
           state.mode === 'effort'
-            ? `${info.value[state.metric]} por esforço`
+            ? info.value[state.metric]
             : `ACS × ${info.value[state.x]}`
         );
 
@@ -1183,8 +1213,8 @@
           const k = chartYKey.value;
           const W = Math.max(290, chartSize.width || 700);
           const H = chartSize.height || 330;
-          const pad = { l: W < 500 ? 42 : 60, r: 18, t: 18, b: 48 };
-          const w = W - pad.l - pad.r;
+          const small = W < 500;
+          const pad = { l: 0, r: small ? 10 : 16, t: small ? 12 : 16, b: small ? 40 : 46 };
           const h = H - pad.t - pad.b;
           const viewBox = `0 0 ${W} ${H}`;
 
@@ -1208,6 +1238,9 @@
           for (let v = lo; v <= hi + step * 0.001; v += step) {
             yTicks.push({ y: Y(v), label: fmt(v, k) });
           }
+          // Left gutter fits the widest y label (~6.3px/char at 11px) instead of a fixed 42/60px.
+          pad.l = Math.max(26, Math.round(Math.max(...yTicks.map((t) => String(t.label).length)) * 6.3 + 10));
+          const w = W - pad.l - pad.r;
 
           const efforts = EFFORT_ORDER.filter((e) => visibleChartRows.some((r) => r.effort === e));
           let xlo = 0;
@@ -1224,7 +1257,7 @@
             const compactFmt = new Intl.NumberFormat('pt-BR', { notation: 'compact', maximumFractionDigits: 2 });
             for (let i = 0; i <= 4; i++) {
               const v = xlo + ((xhi - xlo) * i) / 4;
-              xTicks.push({ x: pad.l + (w * i) / 4, y: H - 17, label: compactFmt.format(v), fontSize: 11 });
+              xTicks.push({ x: pad.l + (w * i) / 4, y: H - 17, label: compactFmt.format(v), fontSize: 11, anchor: i === 4 ? 'end' : 'middle' });
             }
           } else {
             efforts.forEach((e, i) => {
