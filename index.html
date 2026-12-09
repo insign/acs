@@ -247,7 +247,8 @@
         border-right-width: 0;
       }
 
-      .acs-card > .q-card__section {
+      .acs-card .q-card__section,
+      .acs-footer .q-item {
         padding-left: 10px;
         padding-right: 10px;
       }
@@ -1263,7 +1264,13 @@
             efforts.forEach((e, i) => {
               const x = pad.l + w * (efforts.length === 1 ? 0.5 : i / (efforts.length - 1));
               const label = e === 'Não informado' ? 'N/I' : (e === 'Sem raciocínio' ? 'Sem rac.' : e);
-              xTicks.push({ x, y: H - 18, label, fontSize: W < 500 ? 10 : 11 });
+              xTicks.push({
+                x,
+                y: H - 18,
+                label,
+                fontSize: W < 500 ? 10 : 11,
+                anchor: efforts.length > 1 && i === efforts.length - 1 ? 'end' : 'middle'
+              });
             });
           }
 
