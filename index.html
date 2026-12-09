@@ -993,6 +993,25 @@
 
     const uniqSorted = (arr) => [...new Set(arr)].sort((a, b) => a.localeCompare(b, 'pt-BR'));
 
+    const STATE_STORAGE_KEY = 'acs:ui-state:v1';
+    const DARK_STORAGE_KEY = 'acs:dark:v1';
+    const COLOR_RE = /^(#[0-9a-fA-F]{3,8}|(?:rgb|hsl)a?\([\d.,%\s/deg+-]+\)|[a-zA-Z]{3,20})$/;
+
+    const readStorage = (key) => {
+      try {
+        return window.localStorage.getItem(key);
+      } catch {
+        return null;
+      }
+    };
+
+    const writeStorage = (key, val) => {
+      try {
+        if (val == null) window.localStorage.removeItem(key);
+        else window.localStorage.setItem(key, val);
+      } catch {}
+    };
+
     const formatDateBR = (isoDate) => {
       if (!isoDate || !/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) return isoDate || '';
       return isoDate.split('-').reverse().join('/');
@@ -1005,8 +1024,9 @@
 
         const loading = ref(true);
         const loadError = ref('');
-        const rawData = ref({ version: '', updated: '', records: [] });
+        const rawData = ref({ version: '', updated: '', records: [], model_colors: {} });
         const rows = ref([]);
+        let storageReady = false;
 
         const state = reactive({
           metric: 'acs',
@@ -1065,8 +1085,15 @@
 
         const modelColors = computed(() => {
           const names = uniqSorted(rows.value.map((r) => r.model));
+          const custom = rawData.value.model_colors && typeof rawData.value.model_colors === 'object'
+            ? rawData.value.model_colors
+            : {};
           return Object.fromEntries(
-            names.map((m, i) => [m, `hsl(${Math.round((i * 137.508) % 360)} 66% 52%)`])
+            names.map((m, i) => {
+              const rawColor = typeof custom[m] === 'string' ? custom[m].trim() : '';
+              const color = COLOR_RE.test(rawColor) ? rawColor : `hsl(${Math.round((i * 137.508) % 360)} 66% 52%)`;
+              return [m, color];
+            })
           );
         });
 
@@ -1085,8 +1112,32 @@
           { label: 'Eficiência', value: 'efficiency' }
         ];
 
+        const modelMaxAcs = computed(() => {
+          const map = new Map();
+          for (const r of rows.value) {
+            const prev = map.get(r.model);
+            if (typeof r.acs === 'number' && Number.isFinite(r.acs)) {
+              if (prev == null || r.acs > prev) map.set(r.model, r.acs);
+            } else if (!map.has(r.model)) {
+              map.set(r.model, null);
+            }
+          }
+          return map;
+        });
+
+        const compareModelsByAcs = (a, b) => {
+          const ax = modelMaxAcs.value.get(a);
+          const bx = modelMaxAcs.value.get(b);
+          if (ax == null && bx == null) return a.localeCompare(b, 'pt-BR');
+          if (ax == null) return 1;
+          if (bx == null) return -1;
+          return (bx - ax) || a.localeCompare(b, 'pt-BR');
+        };
+
         const allLabOptions = computed(() => uniqSorted(rows.value.map((r) => r.lab)));
-        const allModelOptions = computed(() => uniqSorted(rows.value.map((r) => r.model)));
+        const allModelOptions = computed(() =>
+          [...new Set(rows.value.map((r) => r.model))].sort(compareModelsByAcs)
+        );
         const availableModelOptions = computed(() => {
           if (!state.labs.length) return allModelOptions.value;
           const labSet = new Set(state.labs);
@@ -1208,7 +1259,9 @@
           );
         });
 
-        const chartLegendModels = computed(() => uniqSorted(chartCandidates.value.map((r) => r.model)));
+        const chartLegendModels = computed(() =>
+          [...new Set(chartCandidates.value.map((r) => r.model))].sort(compareModelsByAcs)
+        );
 
         const chartData = computed(() => {
           const k = chartYKey.value;
@@ -1374,6 +1427,81 @@
           hideTip();
         };
 
+        const persistState = () => {
+          if (!storageReady) return;
+          writeStorage(
+            STATE_STORAGE_KEY,
+            JSON.stringify({
+              metric: state.metric,
+              mode: state.mode,
+              x: state.x,
+              labs: [...state.labs],
+              models: [...state.models],
+              efforts: [...state.efforts],
+              columns: [...state.columns],
+              hidden: [...state.hidden],
+              search: state.search,
+              sortBy: pagination.value.sortBy,
+              descending: Boolean(pagination.value.descending)
+            })
+          );
+        };
+
+        const restoreState = () => {
+          const raw = readStorage(STATE_STORAGE_KEY);
+          if (!raw) return;
+          let saved;
+          try {
+            saved = JSON.parse(raw);
+          } catch {
+            return;
+          }
+          if (!saved || typeof saved !== 'object') return;
+
+          const validMetrics = new Set(Object.keys(info.value));
+          const validLabs = new Set(allLabOptions.value);
+          const validModels = new Set(allModelOptions.value);
+          const validEfforts = new Set(allEffortOptions.value);
+          const validCols = new Set(allColumnOptions.value.map((c) => c.value));
+          const validX = new Set(xMetricOptions.value.map((x) => x.value));
+
+          if (typeof saved.metric === 'string' && validMetrics.has(saved.metric)) {
+            state.metric = saved.metric;
+          }
+          if (saved.mode === 'effort' || saved.mode === 'efficiency') {
+            state.mode = saved.mode;
+          }
+          if (typeof saved.x === 'string' && validX.has(saved.x)) {
+            state.x = saved.x;
+          }
+          if (Array.isArray(saved.labs)) {
+            state.labs = saved.labs.filter((v) => typeof v === 'string' && validLabs.has(v));
+          }
+          if (Array.isArray(saved.efforts)) {
+            state.efforts = saved.efforts.filter((v) => typeof v === 'string' && validEfforts.has(v));
+          }
+          if (Array.isArray(saved.columns)) {
+            state.columns = saved.columns.filter((v) => typeof v === 'string' && validCols.has(v));
+          }
+          if (Array.isArray(saved.models)) {
+            const avail = new Set(availableModelOptions.value);
+            state.models = saved.models.filter((v) => typeof v === 'string' && avail.has(v));
+          }
+          if (Array.isArray(saved.hidden)) {
+            state.hidden = new Set(saved.hidden.filter((v) => typeof v === 'string' && validModels.has(v)));
+          }
+          if (typeof saved.search === 'string') {
+            state.search = saved.search;
+          }
+
+          const visible = new Set(['acs', state.metric, ...state.columns]);
+          const sortBy = typeof saved.sortBy === 'string' && (saved.sortBy === 'model' || visible.has(saved.sortBy))
+            ? saved.sortBy
+            : 'acs';
+          const descending = typeof saved.descending === 'boolean' ? saved.descending : true;
+          pagination.value = { sortBy, descending, page: 1, rowsPerPage: 0 };
+        };
+
         const resetFilters = () => {
           state.labs = [];
           state.models = [];
@@ -1386,10 +1514,12 @@
           state.x = 'cost';
           pagination.value = { sortBy: 'acs', descending: true, page: 1, rowsPerPage: 0 };
           hideTip();
+          persistState();
         };
 
         const toggleDark = () => {
           $q.dark.toggle();
+          writeStorage(DARK_STORAGE_KEY, String($q.dark.isActive));
         };
 
         const downloadFile = (name, content, type) => {
@@ -1437,6 +1567,24 @@
           }
         });
 
+        watch(
+          () => [
+            state.metric,
+            state.mode,
+            state.x,
+            [...state.labs],
+            [...state.models],
+            [...state.efforts],
+            [...state.columns],
+            [...state.hidden],
+            state.search,
+            pagination.value.sortBy,
+            pagination.value.descending
+          ],
+          persistState,
+          { deep: true }
+        );
+
         const onWindowResize = () => {
           clearTimeout(resizeTimer);
           resizeTimer = setTimeout(measureChart, 70);
@@ -1452,6 +1600,7 @@
             const parsed = await res.json();
             rawData.value = parsed;
             rows.value = (parsed.records || []).map((r, idx) => ({ ...r, _id: idx }));
+            restoreState();
             document.title = `Agent Coding Score ${subtitleText.value}`;
           } catch (err) {
             loadError.value = String(err && err.message ? err.message : err);
@@ -1464,6 +1613,7 @@
               resizeObserver.observe(chartWrapRef.value);
             }
             if (!loadError.value) {
+              storageReady = true;
               window.__ACS_READY__ = true;
             }
           }
@@ -1525,9 +1675,12 @@
       }
     });
 
+    const savedDark = readStorage(DARK_STORAGE_KEY);
+    const initialDark = savedDark === 'true' ? true : (savedDark === 'false' ? false : 'auto');
+
     app.use(Quasar, {
       config: {
-        dark: 'auto',
+        dark: initialDark,
         brand: {
           primary: '#315acb'
         }

@@ -1,6 +1,6 @@
 {
   "version": "ACS v1.7",
-  "updated": "2026-12-05",
+  "updated": "2026-12-09",
   "records": [
     {
       "fc": 15.8,
@@ -3093,6 +3093,14 @@
     "tb": 0.1,
     "gdp": 0.1,
     "hle": 0.15
+  },
+  "model_colors": {
+    "Claude Opus 5.5": "#f97316",
+    "Gemini 4 Neon": "#3b82f6",
+    "Gemini 4 Hydrogen": "#a855f7",
+    "Claude Fable 5.2": "#16a34a",
+    "GPT-6.2 Astra": "#ef4444",
+    "GPT-6.2 Sol": "#a66336"
   },
   "watchlist": [
     {
