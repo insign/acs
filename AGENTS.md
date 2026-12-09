@@ -22,6 +22,7 @@ python3 -m http.server
 - Dados (notas, modelos, pesos): editar só `acs-data.json`. Nunca colar o JSON de volta para dentro do HTML — isso desfaz a separação, incha o `index.html` (~21K → ~70K), polui o diff e quebra o fluxo de update rápido.
 - HTML pode ser editado normalmente (layout, filtros, gráfico). Só preserva o loader `fetch('acs-data.json')` e o contrato de campos que o JS consome.
 - Preserve schema/types; computed fields (`r`, `gdp`, `acs`, `tb`, `missing_metrics`) must stay consistent with the methodology in the footer.
+- Schema evolui conforme pedidos: novos campos/métricas podem entrar ou mudar. Nesse caso, atualizar `acs-data.json` + `index.html` juntos no mesmo commit, bump em `version`/`updated` e descrever a mudança no commit.
 - Validate: `python3 -c "import json; json.load(open('acs-data.json'))"`, `node --check` on the main script if HTML changed, and curl both files over local http.
 
 ## Deploy & DNS (Cloudflare, conta Hélio)
