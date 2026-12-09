@@ -1,39 +1,1500 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agent Coding Score v1.7 · 05/12/2026</title><style>
-:root{color-scheme:light dark;--bg:#f4f6fa;--panel:#fff;--fg:#19263b;--muted:#64748b;--line:#dfe5ee;--accent:#315acb;--hover:#eef3fc;--soft:#e8eefb;--grid:#e1e7ef} @media(prefers-color-scheme:dark){:root{--bg:#10141d;--panel:#191f2b;--fg:#e8edf5;--muted:#9ba9bd;--line:#30394a;--accent:#98b2ff;--hover:#252f40;--soft:#26354f;--grid:#313949}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}button,input,select{font:inherit;color:inherit}button,select,input{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 12px}button{cursor:pointer}button:hover{background:var(--hover)}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}main{max-width:1440px;margin:auto;padding:16px 20px 32px}header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}h1{font-size:19px;margin:0;font-weight:700;letter-spacing:-.5px}h1 small{font-size:12px;color:var(--muted);font-weight:500;letter-spacing:0}.muted{color:var(--muted)}.toolbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}.field{min-width:0;position:relative}.field>label{font-size:11px;font-weight:650;color:var(--muted);display:block;margin-bottom:4px}.field>button,.field>select{width:100%;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:42px}.filter-btn:after{content:'▾';float:right;color:var(--muted);margin-left:6px}.drop{position:absolute;top:100%;left:0;width:max(100%,230px);z-index:10;background:var(--panel);border:1px solid var(--line);box-shadow:0 12px 36px #0002;border-radius:10px;padding:8px;max-width:90vw}.drop[hidden]{display:none}.drop input[type=search]{width:100%;margin-bottom:8px}.choices{max-height:270px;overflow:auto}.choices label{display:flex;align-items:center;gap:8px;padding:7px;border-radius:6px;cursor:pointer}.choices label:hover{background:var(--hover)}.choices input{accent-color:var(--accent)}.drop-actions{display:flex;gap:5px;margin-bottom:6px}.drop-actions button{font-size:11px;flex:1;padding:5px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:12px}.panel-head{padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.panel-head h2{font-size:15px;margin:0}.switch{display:flex;gap:4px;background:var(--bg);padding:3px;border:1px solid var(--line);border-radius:9px}.switch button{background:transparent;border:0;font-size:12px;padding:6px 10px}.switch button.active{background:var(--panel);color:var(--accent);box-shadow:0 1px 3px #0002;font-weight:650}.chart-wrap{position:relative;padding:0 12px}.chart-wrap svg{display:block;width:100%;height:clamp(270px,42vh,440px);overflow:visible}.chart-wrap text{fill:var(--muted);font-size:11px}.axis{stroke:var(--line)}.grid{stroke:var(--grid);stroke-dasharray:3 4}.series{fill:none;stroke-width:2;opacity:.82}.point{cursor:pointer;stroke:var(--panel);stroke-width:1.3;transition:r .1s}.point:hover,.point:focus{r:7;outline:none}.tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);box-shadow:0 6px 18px #0003;border-radius:8px;padding:9px 12px;font-size:12px;z-index:4;max-width:220px}.legend{display:flex;flex-wrap:wrap;gap:4px 8px;padding:8px 14px 14px;max-height:124px;overflow:auto}.legend button{border:0;background:transparent;font-size:11px;padding:4px 5px;display:flex;align-items:center;gap:5px;white-space:nowrap}.legend button.off{opacity:.35;text-decoration:line-through}.dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}.legend-note{font-size:11px;color:var(--muted);padding:0 14px}.table-tools{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.table-tools input{width:170px;max-width:100%}.table-tools button{font-size:12px}.table-wrap{overflow:auto;max-height:720px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap}th,td{padding:9px 12px;text-align:right;border-bottom:1px solid var(--line)}th{position:sticky;top:0;background:var(--panel);z-index:2;color:var(--muted);font-size:11px;cursor:pointer;font-weight:650}th:first-child,td:first-child{text-align:center}th:nth-child(2),td:nth-child(2){text-align:left}td:nth-child(2){min-width:180px}td strong{font-weight:650}.sub{display:block;font-size:11px;color:var(--muted)}tr:hover td{background:var(--hover)}.score{font-weight:700;min-width:120px}.bar{display:flex;align-items:center;justify-content:flex-end;gap:8px}.track{width:56px;height:5px;border-radius:4px;background:var(--line);overflow:hidden}.fill{height:100%;border-radius:4px;background:var(--accent)}.new{font-size:9px;color:var(--accent);background:var(--soft);padding:2px 5px;border-radius:4px;vertical-align:middle;margin-left:4px}.source{font-size:11px;color:var(--accent);text-decoration:none}footer{font-size:12px;color:var(--muted);padding:8px 2px}details.method{margin-top:8px}summary{cursor:pointer}.empty{padding:40px;text-align:center;color:var(--muted)}.table-tools .field{display:inline-block}.table-tools .drop{left:auto;right:0}@media(max-width:650px){main{padding:10px 9px 24px}header{margin-bottom:10px}h1{font-size:16px}h1 small{display:block}header button{font-size:12px;padding:7px 9px}.toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}.toolbar .field:nth-child(even) .drop{left:auto;right:0}.panel-head{padding:10px}.chart-wrap{padding:0 5px}.chart-wrap svg{height:300px}.legend{max-height:100px;padding:5px 9px 10px}.table-tools{width:100%}.table-tools input{flex:1;min-width:100px}.table-wrap{max-height:none}td,th{padding:9px 8px}.track{display:none}}
-</style></head><body><main><header><h1>Agent Coding Score <small>v1.7 · 05/12/2026</small></h1><button id="reset">Limpar filtros</button></header><section class="toolbar"><div class="field"><label for="metric">Score</label><select id="metric"></select></div><div class="field" id="lab-filter"><label>Empresa</label></div><div class="field" id="model-filter"><label>Modelo</label></div><div class="field" id="effort-filter"><label>Esforço</label></div></section><section class="panel"><div class="panel-head"><h2 id="chart-title">ACS por esforço</h2><div style="display:flex;gap:7px;align-items:center"><div class="switch"><button class="active" data-mode="effort">Por esforço</button><button data-mode="efficiency">Eficiência</button></div><select id="xmetric" hidden aria-label="Métrica de eficiência"><option value="cost">Custo / tarefa</option><option value="tokens">Tokens / tarefa</option><option value="approved">Custo / aprovação</option></select></div></div><div class="chart-wrap" id="chart-wrap"><svg id="chart" role="img" aria-label="Gráfico de comparação de modelos"></svg><div id="tip" class="tip" hidden></div></div><div class="legend-note">Clique na legenda para ocultar ou mostrar um modelo no gráfico.</div><div id="legend" class="legend"></div></section><section class="panel"><div class="panel-head"><div><h2>Ranking</h2><span class="muted" id="count"></span></div><div class="table-tools"><input type="search" id="search" placeholder="Buscar modelo…" aria-label="Buscar modelo"><div class="field" id="column-filter"></div><button id="csv">Exportar CSV</button></div></div><div class="table-wrap"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div></section><footer>48 modelos · 115 configurações · 111 notas calculáveis. Novos: MiniMax M4 e GLM 5.4 Max. Terminal-Bench 4.1 prioritário (107), fallback 4.0 (5), ausente (3).<details class="method"><summary>Metodologia e dados</summary><p>ACS v1.7 = 40% FrontierCode 2.0 + 25% confiabilidade + 15% HLE-Diamond + 10% Terminal-Bench + 10% GDPval-AA v2.1 normalizado. GDPval: 100/(1+10^((1600−Elo)/400)). Confiabilidade: (2A + 100 − (100−A)(100−N)/100)/3. FrontierCode é obrigatório; até duas métricas ausentes redistribuem seu peso igualmente entre as presentes. Mais de duas ausentes: ACS nulo. Ausência não é zero. Custo e tokens não integram a nota. F é classificação independente.</p><p>Fonte: snapshot ACS de 02/12/2026 e suplemento de 05/12/2026. Os novos modelos foram importados do suplemento oficial do plugin. MiniMax M4: effort não informado; GLM 5.4: Max. GDPval e eficiência ainda não verificados para ambos. GLM 5.4 Low e High continuam em observação.</p><p>As fontes por configuração estão disponíveis no ranking e na exportação. Os dados ficam em <code>acs-data.json</code> na mesma pasta; o HTML carrega esse arquivo via <code>fetch</code> e não envia dados a serviços externos. Para abrir localmente, use um servidor local (ex.: <code>python3 -m http.server</code>).</p><button id="json">Exportar dados JSON</button></details></footer></main><script>
-'use strict';
-let data={version:'',updated:'',records:[]}, rows=[];
-async function init(){
-try{
-const res=await fetch('acs-data.json',{cache:'no-store'});
-if(!res.ok) throw new Error('HTTP '+res.status);
-data=await res.json(); rows=data.records||[];
-}catch(e){
-document.querySelector('#tbody').innerHTML=`<tr><td colspan="20" class="empty">Não foi possível carregar acs-data.json (${String(e).replace(/[<>&]/g,'')}). Abra via servidor local, ex.: <code>python3 -m http.server</code> na pasta ACS.</td></tr>`;
-return;
-}
-const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const order=['Sem raciocínio','Low','Medium','High','XHigh','Max','Thinking','Não informado'];
-const info={acs:'ACS v1.7',fc:'FrontierCode 2.0',r:'Confiabilidade',tb:'Terminal-Bench',hle:'HLE-Diamond',gdp:'GDPval normalizado',elo:'GDPval Elo',accuracy:'Omniscience Accuracy',anti:'Anti-alucinação',lcr:'Long Context Recall',cost:'Custo / tarefa (US$)',tokens:'Tokens / tarefa',approved:'Custo / aprovação (US$)',tb_41:'Terminal-Bench 4.1',tb_40:'Terminal-Bench 4.0'};
-const fmt=(n,k)=>n==null?'—':new Intl.NumberFormat('pt-BR',{maximumFractionDigits:k==='tokens'||k==='elo'?0:k==='cost'||k==='approved'?3:2,minimumFractionDigits:k==='acs'?2:0}).format(n);
-const uniq=a=>[...new Set(a)].sort((a,b)=>a.localeCompare(b,'pt-BR'));
-const state={metric:'acs',mode:'effort',x:'cost',lab:new Set,model:new Set,effort:new Set,columns:new Set,hidden:new Set,search:'',sort:'acs',desc:true};
-const names=uniq(rows.map(r=>r.model)); const colors=Object.fromEntries(names.map((m,i)=>[m,`hsl(${Math.round(i*137.508%360)} 66% 52%)`]));
-const allOptions={lab:uniq(rows.map(r=>r.lab)),model:names,effort:order.filter(e=>rows.some(r=>r.effort===e)),columns:Object.keys(info).filter(k=>k!=='acs')};
-$('#metric').innerHTML=Object.entries(info).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
-const normalize=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-let filters=[];
-function makeFilter(id,key,placeholder){const host=$(id), btn=document.createElement('button'),drop=document.createElement('div');btn.className='filter-btn';btn.setAttribute('aria-expanded','false');btn.textContent=placeholder;drop.className='drop';drop.hidden=true;drop.innerHTML='<input type="search" placeholder="Filtrar opções…" aria-label="Filtrar opções"><div class="drop-actions"><button data-action="all">Selecionar visíveis</button><button data-action="clear">Limpar</button></div><div class="choices"></div>';host.append(btn,drop);const search=drop.querySelector('input'),list=drop.querySelector('.choices'),label=k=>key==='columns'?info[k]:k;function opts(){let a=allOptions[key];if(key==='model'&&state.lab.size)a=a.filter(m=>rows.some(r=>r.model===m&&state.lab.has(r.lab)));return a.filter(k=>normalize(label(k)).includes(normalize(search.value)))}function redraw(){const s=state[key];btn.textContent=s.size?s.size===1?label([...s][0]):s.size+' selecionados':placeholder;btn.title=s.size?[...s].map(label).join(', '):placeholder;list.innerHTML=opts().map(k=>`<label><input type="checkbox" value="${esc(k)}" ${s.has(k)?'checked':''}>${esc(label(k))}</label>`).join('')||'<div class="muted">Nenhuma opção</div>'}btn.onclick=e=>{e.stopPropagation();let open=drop.hidden;closeFilters();drop.hidden=!open;btn.setAttribute('aria-expanded',String(open));if(open){redraw();search.focus()}};drop.onclick=e=>e.stopPropagation();search.oninput=redraw;list.onchange=e=>{const k=e.target.value;e.target.checked?state[key].add(k):state[key].delete(k);refresh()};drop.querySelector('[data-action=all]').onclick=()=>{opts().forEach(k=>state[key].add(k));refresh()};drop.querySelector('[data-action=clear]').onclick=()=>{state[key].clear();refresh()};filters.push({redraw,close(){drop.hidden=true;btn.setAttribute('aria-expanded','false')}});redraw()}
-function closeFilters(){filters.forEach(f=>f.close())}document.addEventListener('click',closeFilters);document.addEventListener('keydown',e=>{if(e.key==='Escape')closeFilters()});
-makeFilter('#lab-filter','lab','Todas as empresas');makeFilter('#model-filter','model','Todos os modelos');makeFilter('#effort-filter','effort','Todos os esforços');makeFilter('#column-filter','columns','Colunas');
-function visible(){return rows.filter(r=>(!state.lab.size||state.lab.has(r.lab))&&(!state.model.size||state.model.has(r.model))&&(!state.effort.size||state.effort.has(r.effort))&&(!state.search||normalize(r.model+' '+r.lab+' '+r.effort).includes(normalize(state.search))))}
-function ordered(list){return [...list].sort((a,b)=>{const k=state.sort,x=a[k],y=b[k];if(x==null&&y==null)return a.model.localeCompare(b.model);if(x==null)return 1;if(y==null)return -1;return (typeof x==='number'?x-y:String(x).localeCompare(String(y),'pt-BR'))*(state.desc?-1:1)||a.model.localeCompare(b.model)})}
-function columns(){return [...new Set(['acs',state.metric,...state.columns])];}
-function drawTable(list){const cols=columns();$('#count').textContent=`${list.length} configurações · ${new Set(list.map(r=>r.model)).size} modelos`;const arrow=k=>state.sort===k?(state.desc?' ↓':' ↑'):'';$('#thead').innerHTML='<tr><th>#</th><th data-sort="model">Modelo / esforço'+arrow('model')+'</th>'+cols.map(k=>`<th data-sort="${k}">${esc(info[k])}${arrow(k)}</th>`).join('')+'<th>Fonte</th></tr>';$('#thead').querySelectorAll('[data-sort]').forEach(el=>el.onclick=()=>{let k=el.dataset.sort;state.desc=state.sort===k?!state.desc:k!=='model';state.sort=k;drawTable(visible())});$('#tbody').innerHTML=ordered(list).map((r,i)=>`<tr><td class="muted">${i+1}</td><td><strong>${esc(r.model)}</strong>${r.frontier?'<span class="new" title="Classificação Frontier independente">F</span>':''}${r.date==='2026-12-05'?'<span class="new">NOVO</span>':''}<span class="sub">${esc(r.lab)} · ${esc(r.effort)}${r.tb_version?' · TB '+r.tb_version:''}</span></td>${cols.map(k=>`<td class="${k==='acs'?'score':''}" title="${k==='acs'&&r.missing_metrics.length?'Ausentes: '+esc(r.missing_metrics.join(', ')):''}">${k==='acs'&&r.acs!=null?`<div class="bar"><span class="track"><span class="fill" style="display:block;width:${r.acs}%"></span></span>${fmt(r.acs,k)}</div>`:fmt(r[k],k)}</td>`).join('')}<td>${r.source?`<a class="source" href="${esc(r.source)}" target="_blank" rel="noopener">Fonte ↗</a>`:'—'}</td></tr>`).join('')||`<tr><td colspan="${cols.length+3}" class="empty">Nenhuma configuração encontrada.</td></tr>`}
-function drawChart(list){const svg=$('#chart'),tip=$('#tip'),wrap=$('#chart-wrap');tip.hidden=true;const mode=state.mode,k=mode==='effort'?state.metric:'acs';$('#chart-title').textContent=mode==='effort'?info[k]+' por esforço':'ACS × '+info[state.x];$('#xmetric').hidden=mode!=='efficiency';let chartRows=list.filter(r=>r[k]!=null&&(mode==='effort'||r[state.x]!=null));let models=uniq(chartRows.map(r=>r.model));$('#legend').innerHTML=models.map(m=>`<button data-name="${esc(m)}" class="${state.hidden.has(m)?'off':''}" title="${esc(m)}"><span class="dot" style="background:${colors[m]}"></span>${esc(m)}</button>`).join('');$('#legend').querySelectorAll('button').forEach(b=>b.onclick=()=>{const m=b.dataset.name;state.hidden.has(m)?state.hidden.delete(m):state.hidden.add(m);drawChart(visible())});chartRows=chartRows.filter(r=>!state.hidden.has(r.model));let W=Math.max(290,svg.clientWidth||700),H=svg.clientHeight||330,p={l:W<500?42:60,r:18,t:18,b:48},w=W-p.l-p.r,h=H-p.t-p.b;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);if(!chartRows.length){svg.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle">Sem dados para os filtros selecionados</text>`;return}let ys=chartRows.map(r=>r[k]),max=Math.max(...ys),min=Math.min(...ys),raw=(max-min||Math.max(max,1))/4,base=10**Math.floor(Math.log10(raw)),step=[1,2,2.5,5,10].map(n=>n*base).find(n=>n>=raw)||base*10;let lo=Math.max(0,Math.floor((min-step*.15)/step)*step),hi=Math.ceil((max+step*.15)/step)*step;if(hi<=lo)hi=lo+step;let Y=n=>p.t+h*(hi-n)/(hi-lo),out=[];for(let v=lo;v<=hi+step*.001;v+=step){let y=Y(v);out.push(`<line class="grid" x1="${p.l}" y1="${y}" x2="${W-p.r}" y2="${y}"/><text x="${p.l-7}" y="${y+4}" text-anchor="end">${esc(fmt(v,k))}</text>`)}let efforts=order.filter(e=>chartRows.some(r=>r.effort===e));let xlo=0,xhi=0;if(mode==='efficiency'){xlo=Math.min(...chartRows.map(r=>r[state.x]));xhi=Math.max(...chartRows.map(r=>r[state.x]));if(xlo===xhi){xlo=0;xhi=xhi||1}for(let i=0;i<=4;i++){let v=xlo+(xhi-xlo)*i/4,x=p.l+w*i/4;out.push(`<text x="${x}" y="${H-17}" text-anchor="middle">${esc(new Intl.NumberFormat('pt-BR',{notation:'compact',maximumFractionDigits:2}).format(v))}</text>`)} }else efforts.forEach((e,i)=>{let x=p.l+w*(efforts.length===1?.5:i/(efforts.length-1));let label=e==='Não informado'?'N/I':e==='Sem raciocínio'?'Sem rac.':e;out.push(`<text x="${x}" y="${H-18}" text-anchor="middle" font-size="${W<500?10:11}">${esc(label)}</text>`)});let X=r=>mode==='effort'?p.l+w*(efforts.length===1?.5:efforts.indexOf(r.effort)/(efforts.length-1)):p.l+w*(r[state.x]-xlo)/(xhi-xlo);let dots=[];for(const m of models){let rr=chartRows.filter(r=>r.model===m).sort((a,b)=>order.indexOf(a.effort)-order.indexOf(b.effort));if(mode==='effort'&&rr.length>1){let seg=[];for(let i=0;i<rr.length;i++){if(i&&efforts.indexOf(rr[i].effort)-efforts.indexOf(rr[i-1].effort)>1){if(seg.length>1)out.push(`<polyline class="series" stroke="${colors[m]}" points="${seg.join(' ')}"/>`);seg=[]}seg.push(`${X(rr[i])},${Y(rr[i][k])}`)}if(seg.length>1)out.push(`<polyline class="series" stroke="${colors[m]}" points="${seg.join(' ')}"/>`)}rr.forEach(r=>{let i=dots.push(r)-1;out.push(`<circle tabindex="0" class="point" data-dot="${i}" cx="${X(r)}" cy="${Y(r[k])}" r="4.5" fill="${colors[m]}" aria-label="${esc(r.model+' '+r.effort+' '+fmt(r[k],k))}"/>`)})}svg.innerHTML=out.join('');function show(el){let r=dots[Number(el.dataset.dot)];tip.innerHTML=`<strong>${esc(r.model)}</strong><div class="muted">${esc(r.effort)}</div>${esc(info[k])}: <b>${fmt(r[k],k)}</b>${mode==='efficiency'?'<br>'+esc(info[state.x])+': '+fmt(r[state.x],state.x):''}`;tip.hidden=false;let er=el.getBoundingClientRect(),wr=wrap.getBoundingClientRect();tip.style.left=Math.max(4,Math.min(wr.width-tip.offsetWidth-4,er.left-wr.left+12))+'px';tip.style.top=Math.max(0,er.top-wr.top-tip.offsetHeight-6)+'px'}svg.querySelectorAll('.point').forEach(el=>{el.onmouseenter=()=>show(el);el.onfocus=()=>show(el);el.onclick=e=>{e.stopPropagation();show(el)};el.onmouseleave=el.onblur=()=>tip.hidden=true})}
-function refresh(){filters.forEach(f=>f.redraw());let list=visible();drawChart(list);drawTable(list)}
-$('#metric').onchange=e=>{state.metric=e.target.value;state.sort=state.metric;state.desc=true;refresh()};$('#xmetric').onchange=e=>{state.x=e.target.value;drawChart(visible())};document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{state.mode=b.dataset.mode;document.querySelectorAll('[data-mode]').forEach(x=>x.classList.toggle('active',x===b));drawChart(visible())});$('#search').oninput=e=>{state.search=e.target.value;refresh()};$('#reset').onclick=()=>{for(let k of ['lab','model','effort','columns','hidden'])state[k].clear();Object.assign(state,{metric:'acs',mode:'effort',x:'cost',search:'',sort:'acs',desc:true});$('#search').value='';$('#metric').value='acs';$('#xmetric').value='cost';document.querySelectorAll('[data-mode]').forEach(x=>x.classList.toggle('active',x.dataset.mode==='effort'));refresh()};function download(name,content,type){const url=URL.createObjectURL(new Blob([content],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}$('#csv').onclick=()=>{let keys=['lab','model','effort',...columns(),'tb_version','date','source'],q=x=>'"'+String(x??'').replace(/"/g,'""')+'"';download('ACS-v1.7-2026-12-05.csv','\ufeff'+keys.join(';')+'\r\n'+ordered(visible()).map(r=>keys.map(k=>q(r[k])).join(';')).join('\r\n'),'text/csv;charset=utf-8')};$('#json').onclick=()=>download('ACS-v1.7-2026-12-05.json',JSON.stringify(data,null,2),'application/json');let resize;window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(()=>drawChart(visible()),70)});refresh();window.__ACS_READY__=true;
-}
-init();
-</script></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Agent Coding Score v1.7 · 05/12/2026</title>
+  <link href="https://cdn.jsdelivr.net/npm/@quasar/extras@1.18.0/roboto-font/roboto-font.css" rel="stylesheet" integrity="sha384-TcAgzvW9awzFERL0SwFRsV3Nz1JOKYIB0IN//NOkMr/dYQUrG3BL7hT7i8mtTdzP" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/@quasar/extras@1.18.0/material-icons/material-icons.css" rel="stylesheet" integrity="sha384-dlLd9LbvWn1Jl+3IO4LP7PJpfKAU+YhzFHPWUlwHU+tSNk21fYIczl6zUarB4E4X" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/quasar@2.36.0/dist/quasar.prod.css" rel="stylesheet" integrity="sha384-R6tFC/rNrcqkULrW9auESq7aUVfMnhPvgYvxk8Vp5IRy6THu8rXTyO0S9UoNHZsA" crossorigin="anonymous">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --acs-bg: #f4f6fa;
+      --acs-panel: #ffffff;
+      --acs-fg: #19263b;
+      --acs-muted: #64748b;
+      --acs-line: #dfe5ee;
+      --acs-accent: #315acb;
+      --acs-hover: #eef3fc;
+      --acs-grid: #e1e7ef;
+    }
+
+    body.body--light {
+      color-scheme: light;
+      --acs-bg: #f4f6fa;
+      --acs-panel: #ffffff;
+      --acs-fg: #19263b;
+      --acs-muted: #64748b;
+      --acs-line: #dfe5ee;
+      --acs-accent: #315acb;
+      --acs-hover: #eef3fc;
+      --acs-grid: #e1e7ef;
+    }
+
+    body.body--dark {
+      color-scheme: dark;
+      --acs-bg: #10141d;
+      --acs-panel: #191f2b;
+      --acs-fg: #e8edf5;
+      --acs-muted: #9ba9bd;
+      --acs-line: #30394a;
+      --acs-accent: #98b2ff;
+      --acs-hover: #252f40;
+      --acs-grid: #313949;
+      --q-dark-page: #10141d;
+      --q-dark: #191f2b;
+    }
+
+    body {
+      background: var(--acs-bg);
+      color: var(--acs-fg);
+    }
+
+    .acs-container {
+      max-width: 1440px;
+      width: 100%;
+    }
+
+    .acs-header {
+      background: var(--acs-panel);
+      color: var(--acs-fg);
+      border-bottom: 1px solid var(--acs-line);
+    }
+
+    .acs-page {
+      background: var(--acs-bg);
+    }
+
+    .acs-card {
+      background: var(--acs-panel);
+      border-color: var(--acs-line);
+      border-radius: 12px;
+    }
+
+    .acs-muted {
+      color: var(--acs-muted);
+    }
+
+    .acs-mode-toggle {
+      border: 1px solid var(--acs-line);
+      border-radius: 8px;
+    }
+
+    .acs-chart-wrap {
+      position: relative;
+      padding: 0 4px;
+    }
+
+    .acs-chart-wrap svg {
+      display: block;
+      width: 100%;
+      height: clamp(270px, 42vh, 440px);
+      overflow: visible;
+    }
+
+    .acs-chart-wrap text {
+      fill: var(--acs-muted);
+      font-size: 11px;
+    }
+
+    .axis {
+      stroke: var(--acs-line);
+    }
+
+    .grid {
+      stroke: var(--acs-grid);
+      stroke-dasharray: 3 4;
+    }
+
+    .series {
+      fill: none;
+      stroke-width: 2;
+      opacity: 0.82;
+    }
+
+    .point {
+      cursor: pointer;
+      stroke: var(--acs-panel);
+      stroke-width: 1.3;
+      transition: r 0.1s;
+    }
+
+    .point:hover,
+    .point:focus {
+      r: 7;
+      outline: none;
+    }
+
+    .acs-tip {
+      position: absolute;
+      pointer-events: none;
+      background: var(--acs-panel);
+      color: var(--acs-fg);
+      border: 1px solid var(--acs-line);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 12px;
+      z-index: 4;
+      max-width: 230px;
+      line-height: 1.4;
+    }
+
+    .acs-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2px 6px;
+      max-height: 124px;
+      overflow: auto;
+    }
+
+    .acs-legend-btn {
+      font-size: 11px;
+      min-height: 26px;
+      padding: 2px 6px;
+    }
+
+    .acs-legend-btn.off {
+      opacity: 0.35;
+      text-decoration: line-through;
+    }
+
+    .acs-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: inline-block;
+      flex: none;
+      margin-right: 6px;
+    }
+
+    .acs-search {
+      width: 200px;
+      max-width: 100%;
+    }
+
+    .acs-col-select {
+      min-width: 150px;
+      max-width: 220px;
+    }
+
+    .acs-table {
+      max-height: 720px;
+      background: transparent;
+    }
+
+    .acs-table thead tr th {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: var(--acs-panel);
+      color: var(--acs-muted);
+      font-size: 11px;
+      font-weight: 650;
+      border-bottom: 1px solid var(--acs-line);
+    }
+
+    .acs-table tbody td {
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      border-bottom-color: var(--acs-line);
+    }
+
+    .acs-table tbody tr:hover td {
+      background: var(--acs-hover);
+    }
+
+    .acs-score-cell {
+      font-weight: 700;
+      min-width: 120px;
+    }
+
+    .acs-bar-track {
+      width: 56px;
+    }
+
+    .acs-sticky-bar {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: var(--acs-panel);
+      border-bottom: 1px solid var(--acs-line);
+    }
+
+    .acs-footer {
+      font-size: 12px;
+      color: var(--acs-muted);
+    }
+
+    @media (max-width: 650px) {
+      .acs-chart-wrap svg {
+        height: 300px;
+      }
+
+      .acs-legend {
+        max-height: 100px;
+      }
+
+      .acs-table {
+        max-height: none;
+      }
+
+      .acs-search {
+        flex: 1 1 130px;
+        width: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="q-app">
+    <p style="padding:24px;font-family:system-ui,sans-serif">Carregando… Se esta mensagem não sumir, a interface (Vue/Quasar via cdn.jsdelivr.net) não pôde ser carregada. Verifique a conexão e recarregue a página.</p>
+  </div>
+  <noscript><p style="padding:24px;font-family:system-ui,sans-serif">Esta página precisa de JavaScript habilitado.</p></noscript>
+
+  <script type="text/x-template" id="app-template">
+    <q-layout view="lHh Lpr lFf">
+      <q-header class="acs-header">
+        <q-toolbar class="acs-container q-mx-auto q-px-md">
+          <q-toolbar-title>
+            <h1 class="text-weight-bold text-body1 q-my-none">
+              Agent Coding Score
+              <small class="text-caption text-weight-medium acs-muted q-ml-sm">{{ subtitleText }}</small>
+            </h1>
+          </q-toolbar-title>
+          <q-btn
+            flat
+            round
+            dense
+            :icon="$q.dark.isActive ? 'light_mode' : 'dark_mode'"
+            aria-label="Alternar tema"
+            @click="toggleDark"
+          >
+            <q-tooltip>Alternar tema claro/escuro</q-tooltip>
+          </q-btn>
+          <q-btn
+            id="reset"
+            outline
+            color="primary"
+            icon="restart_alt"
+            label="Limpar filtros"
+            no-caps
+            dense
+            class="q-ml-sm q-px-sm"
+            @click="resetFilters"
+          />
+        </q-toolbar>
+      </q-header>
+
+      <q-page-container>
+        <q-page class="acs-page q-pa-md">
+          <div class="acs-container q-mx-auto q-gutter-y-md">
+            <q-card v-if="loading" flat bordered class="acs-card q-pa-xl text-center">
+              <q-spinner color="primary" size="36px" class="q-mb-sm" />
+              <div class="acs-muted">Carregando dados ACS…</div>
+            </q-card>
+
+            <q-banner v-else-if="loadError" rounded class="bg-negative text-white">
+              <template #avatar>
+                <q-icon name="error_outline" />
+              </template>
+              <div>
+                Não foi possível carregar <code>acs-data.json</code> ({{ loadError }}).
+                Abra via servidor local, ex.: <code>python3 -m http.server</code> na pasta ACS.
+              </div>
+            </q-banner>
+
+            <template v-else>
+              <section class="row q-col-gutter-sm">
+                <div class="col-12 col-sm-6 col-md-3">
+                  <q-select
+                    for="metric"
+                    v-model="state.metric"
+                    :options="metricOptions"
+                    label="Score"
+                    outlined
+                    dense
+                    emit-value
+                    map-options
+                    options-dense
+                    @update:model-value="onMetricChange"
+                  />
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-3">
+                  <q-select
+                    v-model="state.labs"
+                    :options="filteredLabOptions"
+                    label="Empresa"
+                    outlined
+                    dense
+                    multiple
+                    use-input
+                    input-debounce="0"
+                    options-dense
+                    @filter="filterLabs"
+                  >
+                    <template #selected>
+                      <span v-if="state.labs.length === 1" class="ellipsis">{{ state.labs[0] }}</span>
+                      <span v-else-if="state.labs.length > 1" class="ellipsis">
+                        {{ state.labs.length }} selecionados
+                        <q-tooltip>{{ state.labs.join(', ') }}</q-tooltip>
+                      </span>
+                    </template>
+                    <template #before-options>
+                      <div class="acs-sticky-bar row q-gutter-xs q-pa-xs">
+                        <q-btn
+                          flat
+                          dense
+                          size="sm"
+                          no-caps
+                          color="primary"
+                          class="col"
+                          label="Selecionar visíveis"
+                          @click.stop="selectVisible('labs', filteredLabOptions)"
+                        />
+                        <q-btn
+                          flat
+                          dense
+                          size="sm"
+                          no-caps
+                          class="col acs-muted"
+                          label="Limpar"
+                          @click.stop="state.labs = []"
+                        />
+                      </div>
+                    </template>
+                    <template #option="scope">
+                      <q-item v-bind="scope.itemProps">
+                        <q-item-section side>
+                          <q-checkbox
+                            dense
+                            :model-value="scope.selected"
+                            @click.stop
+                            @update:model-value="scope.toggleOption(scope.opt)"
+                          />
+                        </q-item-section>
+                        <q-item-section>
+                          <q-item-label>{{ scope.opt }}</q-item-label>
+                        </q-item-section>
+                      </q-item>
+                    </template>
+                    <template #no-option>
+                      <q-item>
+                        <q-item-section class="acs-muted">Nenhuma opção</q-item-section>
+                      </q-item>
+                    </template>
+                  </q-select>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-3">
+                  <q-select
+                    v-model="state.models"
+                    :options="filteredModelOptions"
+                    label="Modelo"
+                    outlined
+                    dense
+                    multiple
+                    use-input
+                    input-debounce="0"
+                    options-dense
+                    @filter="filterModels"
+                  >
+                    <template #selected>
+                      <span v-if="state.models.length === 1" class="ellipsis">{{ state.models[0] }}</span>
+                      <span v-else-if="state.models.length > 1" class="ellipsis">
+                        {{ state.models.length }} selecionados
+                        <q-tooltip>{{ state.models.join(', ') }}</q-tooltip>
+                      </span>
+                    </template>
+                    <template #before-options>
+                      <div class="acs-sticky-bar row q-gutter-xs q-pa-xs">
+                        <q-btn
+                          flat
+                          dense
+                          size="sm"
+                          no-caps
+                          color="primary"
+                          class="col"
+                          label="Selecionar visíveis"
+                          @click.stop="selectVisible('models', filteredModelOptions)"
+                        />
+                        <q-btn
+                          flat
+                          dense
+                          size="sm"
+                          no-caps
+                          class="col acs-muted"
+                          label="Limpar"
+                          @click.stop="state.models = []"
+                        />
+                      </div>
+                    </template>
+                    <template #option="scope">
+                      <q-item v-bind="scope.itemProps">
+                        <q-item-section side>
+                          <q-checkbox
+                            dense
+                            :model-value="scope.selected"
+                            @click.stop
+                            @update:model-value="scope.toggleOption(scope.opt)"
+                          />
+                        </q-item-section>
+                        <q-item-section>
+                          <q-item-label>{{ scope.opt }}</q-item-label>
+                        </q-item-section>
+                      </q-item>
+                    </template>
+                    <template #no-option>
+                      <q-item>
+                        <q-item-section class="acs-muted">Nenhuma opção</q-item-section>
+                      </q-item>
+                    </template>
+                  </q-select>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-3">
+                  <q-select
+                    v-model="state.efforts"
+                    :options="filteredEffortOptions"
+                    label="Esforço"
+                    outlined
+                    dense
+                    multiple
+                    use-input
+                    input-debounce="0"
+                    options-dense
+                    @filter="filterEfforts"
+                  >
+                    <template #selected>
+                      <span v-if="state.efforts.length === 1" class="ellipsis">{{ state.efforts[0] }}</span>
+                      <span v-else-if="state.efforts.length > 1" class="ellipsis">
+                        {{ state.efforts.length }} selecionados
+                        <q-tooltip>{{ state.efforts.join(', ') }}</q-tooltip>
+                      </span>
+                    </template>
+                    <template #before-options>
+                      <div class="acs-sticky-bar row q-gutter-xs q-pa-xs">
+                        <q-btn
+                          flat
+                          dense
+                          size="sm"
+                          no-caps
+                          color="primary"
+                          class="col"
+                          label="Selecionar visíveis"
+                          @click.stop="selectVisible('efforts', filteredEffortOptions)"
+                        />
+                        <q-btn
+                          flat
+                          dense
+                          size="sm"
+                          no-caps
+                          class="col acs-muted"
+                          label="Limpar"
+                          @click.stop="state.efforts = []"
+                        />
+                      </div>
+                    </template>
+                    <template #option="scope">
+                      <q-item v-bind="scope.itemProps">
+                        <q-item-section side>
+                          <q-checkbox
+                            dense
+                            :model-value="scope.selected"
+                            @click.stop
+                            @update:model-value="scope.toggleOption(scope.opt)"
+                          />
+                        </q-item-section>
+                        <q-item-section>
+                          <q-item-label>{{ scope.opt }}</q-item-label>
+                        </q-item-section>
+                      </q-item>
+                    </template>
+                    <template #no-option>
+                      <q-item>
+                        <q-item-section class="acs-muted">Nenhuma opção</q-item-section>
+                      </q-item>
+                    </template>
+                  </q-select>
+                </div>
+              </section>
+
+              <q-card flat bordered class="acs-card">
+                <q-card-section class="row items-center justify-between q-col-gutter-sm q-pb-sm">
+                  <h2 id="chart-title" class="text-subtitle1 text-weight-bold q-my-none">{{ chartTitle }}</h2>
+                  <div class="row items-center q-gutter-sm">
+                    <q-btn-toggle
+                      v-model="state.mode"
+                      unelevated
+                      dense
+                      no-caps
+                      toggle-color="primary"
+                      :options="modeOptions"
+                      class="acs-mode-toggle"
+                    />
+                    <q-select
+                      v-if="state.mode === 'efficiency'"
+                      for="xmetric"
+                      v-model="state.x"
+                      :options="xMetricOptions"
+                      outlined
+                      dense
+                      emit-value
+                      map-options
+                      options-dense
+                      aria-label="Métrica de eficiência"
+                      style="min-width: 185px"
+                    />
+                  </div>
+                </q-card-section>
+
+                <q-separator />
+
+                <q-card-section class="q-pt-sm q-pb-xs">
+                  <div id="chart-wrap" ref="chartWrapRef" class="acs-chart-wrap">
+                    <svg
+                      id="chart"
+                      ref="chartSvgRef"
+                      role="img"
+                      aria-label="Gráfico de comparação de modelos"
+                      :viewBox="chartData.viewBox"
+                    >
+                      <template v-if="chartData.empty">
+                        <text :x="chartData.width / 2" :y="chartData.height / 2" text-anchor="middle">
+                          Sem dados para os filtros selecionados
+                        </text>
+                      </template>
+                      <template v-else>
+                        <g v-for="(tick, idx) in chartData.yTicks" :key="'yt-' + idx">
+                          <line
+                            class="grid"
+                            :x1="chartData.pad.l"
+                            :y1="tick.y"
+                            :x2="chartData.width - chartData.pad.r"
+                            :y2="tick.y"
+                          />
+                          <text :x="chartData.pad.l - 7" :y="tick.y + 4" text-anchor="end">
+                            {{ tick.label }}
+                          </text>
+                        </g>
+
+                        <text
+                          v-for="(tick, idx) in chartData.xTicks"
+                          :key="'xt-' + idx"
+                          :x="tick.x"
+                          :y="tick.y"
+                          text-anchor="middle"
+                          :font-size="tick.fontSize"
+                        >
+                          {{ tick.label }}
+                        </text>
+
+                        <polyline
+                          v-for="(seg, idx) in chartData.polylines"
+                          :key="'pl-' + idx"
+                          class="series"
+                          :stroke="seg.color"
+                          :points="seg.points"
+                        />
+
+                        <circle
+                          v-for="(pt, idx) in chartData.points"
+                          :key="'pt-' + idx"
+                          tabindex="0"
+                          class="point"
+                          :cx="pt.cx"
+                          :cy="pt.cy"
+                          r="4.5"
+                          :fill="pt.color"
+                          :aria-label="pt.ariaLabel"
+                          @mouseenter="showTip($event, pt)"
+                          @focus="showTip($event, pt)"
+                          @click.stop="showTip($event, pt)"
+                          @mouseleave="hideTip"
+                          @blur="hideTip"
+                        />
+                      </template>
+                    </svg>
+
+                    <div
+                      v-if="tip.visible"
+                      id="tip"
+                      ref="tipRef"
+                      class="acs-tip"
+                      :style="{ left: tip.left + 'px', top: tip.top + 'px' }"
+                    >
+                      <div><strong>{{ tip.row.model }}</strong></div>
+                      <div class="acs-muted">{{ tip.row.effort }}</div>
+                      <div>{{ info[chartYKey] }}: <b>{{ fmt(tip.row[chartYKey], chartYKey) }}</b></div>
+                      <div v-if="state.mode === 'efficiency'">
+                        {{ info[state.x] }}: {{ fmt(tip.row[state.x], state.x) }}
+                      </div>
+                    </div>
+                  </div>
+                </q-card-section>
+
+                <q-card-section class="q-pt-none q-pb-sm">
+                  <div class="row items-center justify-between q-mb-xs">
+                    <span class="text-caption acs-muted">
+                      Clique na legenda para ocultar ou mostrar um modelo no gráfico.
+                    </span>
+                    <q-btn
+                      v-if="state.hidden.size > 0"
+                      flat
+                      dense
+                      size="xs"
+                      no-caps
+                      color="primary"
+                      label="Mostrar todos"
+                      @click="clearHidden"
+                    />
+                  </div>
+                  <div id="legend" class="acs-legend">
+                    <q-btn
+                      v-for="m in chartLegendModels"
+                      :key="m"
+                      flat
+                      dense
+                      no-caps
+                      size="sm"
+                      :title="m"
+                      :class="['acs-legend-btn', { off: state.hidden.has(m) }]"
+                      @click="toggleHidden(m)"
+                    >
+                      <span class="acs-dot" :style="{ background: modelColors[m] }"></span>
+                      <span>{{ m }}</span>
+                    </q-btn>
+                  </div>
+                </q-card-section>
+              </q-card>
+
+              <q-card flat bordered class="acs-card">
+                <q-card-section class="row items-center justify-between q-col-gutter-sm q-pb-sm">
+                  <div>
+                    <h2 class="text-subtitle1 text-weight-bold q-my-none">Ranking</h2>
+                    <div id="count" class="text-caption acs-muted">
+                      {{ filteredRows.length }} configurações · {{ visibleModelCount }} modelos
+                    </div>
+                  </div>
+                  <div class="row items-center q-gutter-sm">
+                    <q-input
+                      for="search"
+                      v-model="state.search"
+                      outlined
+                      dense
+                      clearable
+                      debounce="0"
+                      placeholder="Buscar modelo…"
+                      aria-label="Buscar modelo"
+                      class="acs-search"
+                    >
+                      <template #prepend>
+                        <q-icon name="search" />
+                      </template>
+                    </q-input>
+
+                    <q-select
+                      v-model="state.columns"
+                      :options="filteredColumnOptions"
+                      label="Colunas"
+                      outlined
+                      dense
+                      multiple
+                      emit-value
+                      map-options
+                      use-input
+                      input-debounce="0"
+                      options-dense
+                      class="acs-col-select"
+                      @filter="filterColumns"
+                    >
+                      <template #selected>
+                        <span v-if="state.columns.length === 1" class="ellipsis">{{ info[state.columns[0]] }}</span>
+                        <span v-else-if="state.columns.length > 1" class="ellipsis">
+                          {{ state.columns.length }} selecionados
+                          <q-tooltip>{{ state.columns.map(k => info[k]).join(', ') }}</q-tooltip>
+                        </span>
+                      </template>
+                      <template #before-options>
+                        <div class="acs-sticky-bar row q-gutter-xs q-pa-xs">
+                          <q-btn
+                            flat
+                            dense
+                            size="sm"
+                            no-caps
+                            color="primary"
+                            class="col"
+                            label="Selecionar visíveis"
+                            @click.stop="selectVisibleColumns"
+                          />
+                          <q-btn
+                            flat
+                            dense
+                            size="sm"
+                            no-caps
+                            class="col acs-muted"
+                            label="Limpar"
+                            @click.stop="state.columns = []"
+                          />
+                        </div>
+                      </template>
+                      <template #option="scope">
+                        <q-item v-bind="scope.itemProps">
+                          <q-item-section side>
+                            <q-checkbox
+                              dense
+                              :model-value="scope.selected"
+                              @click.stop
+                              @update:model-value="scope.toggleOption(scope.opt)"
+                            />
+                          </q-item-section>
+                          <q-item-section>
+                            <q-item-label>{{ scope.opt.label }}</q-item-label>
+                          </q-item-section>
+                        </q-item>
+                      </template>
+                      <template #no-option>
+                        <q-item>
+                          <q-item-section class="acs-muted">Nenhuma opção</q-item-section>
+                        </q-item>
+                      </template>
+                    </q-select>
+
+                    <q-btn
+                      id="csv"
+                      outline
+                      color="primary"
+                      icon="download"
+                      label="Exportar CSV"
+                      no-caps
+                      dense
+                      class="q-px-sm"
+                      @click="exportCsv"
+                    />
+                  </div>
+                </q-card-section>
+
+                <q-separator />
+
+                <q-table
+                  class="acs-table"
+                  flat
+                  dense
+                  :rows="filteredRows"
+                  :columns="tableColumns"
+                  row-key="_id"
+                  v-model:pagination="pagination"
+                  :rows-per-page-options="[0]"
+                  hide-pagination
+                  :sort-method="sortTableRows"
+                  binary-state-sort
+                >
+                  <template #body-cell-rank="props">
+                    <q-td :props="props" class="acs-muted text-center">
+                      {{ props.rowIndex + 1 }}
+                    </q-td>
+                  </template>
+
+                  <template #body-cell-model="props">
+                    <q-td :props="props" style="min-width: 190px">
+                      <div class="row items-center no-wrap">
+                        <strong class="text-weight-bold">{{ props.row.model }}</strong>
+                        <q-badge
+                          v-if="props.row.frontier"
+                          outline
+                          color="primary"
+                          class="q-ml-xs"
+                          label="F"
+                        >
+                          <q-tooltip>Classificação Frontier independente</q-tooltip>
+                        </q-badge>
+                        <q-badge
+                          v-if="latestDate && props.row.date === latestDate"
+                          color="primary"
+                          class="q-ml-xs"
+                          label="NOVO"
+                        />
+                      </div>
+                      <div class="text-caption acs-muted">
+                        {{ props.row.lab }} · {{ props.row.effort }}{{ props.row.tb_version ? ' · TB ' + props.row.tb_version : '' }}
+                      </div>
+                    </q-td>
+                  </template>
+
+                  <template #body-cell-acs="props">
+                    <q-td :props="props" class="acs-score-cell">
+                      <div v-if="props.row.acs != null" class="row items-center justify-end no-wrap">
+                        <q-linear-progress
+                          :value="Math.max(0, Math.min(1, props.row.acs / 100))"
+                          rounded
+                          size="6px"
+                          color="primary"
+                          class="acs-bar-track gt-xs q-mr-sm"
+                        />
+                        <span>{{ fmt(props.row.acs, 'acs') }}</span>
+                      </div>
+                      <span v-else>—</span>
+                      <q-tooltip v-if="props.row.missing_metrics && props.row.missing_metrics.length">
+                        Ausentes: {{ props.row.missing_metrics.join(', ') }}
+                      </q-tooltip>
+                    </q-td>
+                  </template>
+
+                  <template #body-cell-source="props">
+                    <q-td :props="props">
+                      <q-btn
+                        v-if="props.row.source"
+                        flat
+                        dense
+                        no-caps
+                        size="sm"
+                        color="primary"
+                        type="a"
+                        :href="props.row.source"
+                        target="_blank"
+                        rel="noopener"
+                        label="Fonte"
+                        icon-right="open_in_new"
+                      />
+                      <span v-else>—</span>
+                    </q-td>
+                  </template>
+
+                  <template #no-data>
+                    <div class="full-width text-center q-pa-xl acs-muted">
+                      Nenhuma configuração encontrada.
+                    </div>
+                  </template>
+                </q-table>
+              </q-card>
+
+              <q-card tag="footer" flat bordered class="acs-card acs-footer">
+                <q-card-section class="q-pb-xs">
+                  {{ footerSummary }}
+                </q-card-section>
+                <q-expansion-item
+                  dense
+                  icon="info_outline"
+                  label="Metodologia e dados"
+                  header-class="text-weight-medium text-body2"
+                >
+                  <q-card-section class="q-pt-xs q-gutter-y-sm">
+                    <p class="q-mb-none">
+                      ACS v1.7 = 40% FrontierCode 2.0 + 25% confiabilidade + 15% HLE-Diamond + 10% Terminal-Bench + 10% GDPval-AA v2.1 normalizado. GDPval: 100/(1+10^((1600−Elo)/400)). Confiabilidade: (2A + 100 − (100−A)(100−N)/100)/3. FrontierCode é obrigatório; até duas métricas ausentes redistribuem seu peso igualmente entre as presentes. Mais de duas ausentes: ACS nulo. Ausência não é zero. Custo e tokens não integram a nota. F é classificação independente.
+                    </p>
+                    <p class="q-mb-none">
+                      Fonte: snapshot ACS de 02/12/2026 e suplemento de 05/12/2026. Os novos modelos foram importados do suplemento oficial do plugin. MiniMax M4: effort não informado; GLM 5.4: Max. GDPval e eficiência ainda não verificados para ambos. GLM 5.4 Low e High continuam em observação.
+                    </p>
+                    <p class="q-mb-none">
+                      As fontes por configuração estão disponíveis no ranking e na exportação. Os dados ficam em <code>acs-data.json</code> na mesma pasta; o HTML carrega esse arquivo via <code>fetch</code> e não envia dados a serviços externos; a interface (Vue/Quasar, fontes e ícones) é carregada de cdn.jsdelivr.net. Para abrir localmente, use um servidor local (ex.: <code>python3 -m http.server</code>).
+                    </p>
+                    <div>
+                      <q-btn
+                        id="json"
+                        outline
+                        color="primary"
+                        icon="data_object"
+                        label="Exportar dados JSON"
+                        no-caps
+                        dense
+                        class="q-px-sm"
+                        @click="exportJson"
+                      />
+                    </div>
+                  </q-card-section>
+                </q-expansion-item>
+              </q-card>
+            </template>
+          </div>
+        </q-page>
+      </q-page-container>
+    </q-layout>
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/vue@3.5.47/dist/vue.global.prod.js" integrity="sha384-W2ojk88ZUPvbiuvpgICaVwPJaPCQ75znd7mMIK7bXKpHI77z7qd+ExTAvIcuXJug" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/quasar@2.36.0/dist/quasar.umd.prod.js" integrity="sha384-6S8+JmRVFWfnrDqEZSFsjj0LJt+003a3OhUSnV7iHDRRlNQTdPkxA0kFakUVtuHp" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/quasar@2.36.0/dist/lang/pt-BR.umd.prod.js" integrity="sha384-ZayQC1vsfwyHA1iLXQWeeyOabQDmm2uXhHKvjaROCJ2uok3FT6erbJlrfJKTMu6m" crossorigin="anonymous"></script>
+  <script>
+    'use strict';
+
+    if (window.Quasar && window.Quasar.Lang && window.Quasar.Lang.ptBR) {
+      Quasar.Lang.set(Quasar.Lang.ptBR);
+    }
+
+    const { createApp, ref, reactive, computed, watch, onMounted, onBeforeUnmount, nextTick } = Vue;
+    const { useQuasar } = Quasar;
+
+    const EFFORT_ORDER = [
+      'Sem raciocínio',
+      'Low',
+      'Medium',
+      'High',
+      'XHigh',
+      'Max',
+      'Thinking',
+      'Não informado'
+    ];
+
+    const METRIC_LABELS = {
+      acs: 'ACS v1.7',
+      fc: 'FrontierCode 2.0',
+      r: 'Confiabilidade',
+      tb: 'Terminal-Bench',
+      hle: 'HLE-Diamond',
+      gdp: 'GDPval normalizado',
+      elo: 'GDPval Elo',
+      accuracy: 'Omniscience Accuracy',
+      anti: 'Anti-alucinação',
+      lcr: 'Long Context Recall',
+      cost: 'Custo / tarefa (US$)',
+      tokens: 'Tokens / tarefa',
+      approved: 'Custo / aprovação (US$)',
+      tb_41: 'Terminal-Bench 4.1',
+      tb_40: 'Terminal-Bench 4.0'
+    };
+
+    const normalize = (s) => String(s ?? '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase();
+
+    const uniqSorted = (arr) => [...new Set(arr)].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+
+    const formatDateBR = (isoDate) => {
+      if (!isoDate || !/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) return isoDate || '';
+      return isoDate.split('-').reverse().join('/');
+    };
+
+    const app = createApp({
+      template: '#app-template',
+      setup() {
+        const $q = useQuasar();
+
+        const loading = ref(true);
+        const loadError = ref('');
+        const rawData = ref({ version: '', updated: '', records: [] });
+        const rows = ref([]);
+
+        const state = reactive({
+          metric: 'acs',
+          mode: 'effort',
+          x: 'cost',
+          labs: [],
+          models: [],
+          efforts: [],
+          columns: [],
+          hidden: new Set(),
+          search: ''
+        });
+
+        const pagination = ref({
+          sortBy: 'acs',
+          descending: true,
+          page: 1,
+          rowsPerPage: 0
+        });
+
+        const chartWrapRef = ref(null);
+        const chartSvgRef = ref(null);
+        const tipRef = ref(null);
+        const chartSize = reactive({ width: 700, height: 330 });
+        const tip = reactive({ visible: false, left: 0, top: 0, row: null });
+
+        let resizeObserver = null;
+        let resizeTimer = null;
+
+        const info = computed(() => ({
+          ...METRIC_LABELS,
+          acs: rawData.value.version || METRIC_LABELS.acs
+        }));
+
+        const subtitleText = computed(() => {
+          const ver = String(rawData.value.version || 'v1.7').replace(/^ACS\s+/i, '').trim() || 'v1.7';
+          const dt = formatDateBR(rawData.value.updated || '2026-12-05');
+          return dt ? `${ver} · ${dt}` : ver;
+        });
+
+        const latestDate = computed(() => {
+          let maxDate = '';
+          for (const r of rows.value) {
+            if (r.date && r.date > maxDate) maxDate = r.date;
+          }
+          return maxDate;
+        });
+
+        const fmt = (n, k) => {
+          if (n == null) return '—';
+          return new Intl.NumberFormat('pt-BR', {
+            maximumFractionDigits: k === 'tokens' || k === 'elo' ? 0 : (k === 'cost' || k === 'approved' ? 3 : 2),
+            minimumFractionDigits: k === 'acs' ? 2 : 0
+          }).format(n);
+        };
+
+        const modelColors = computed(() => {
+          const names = uniqSorted(rows.value.map((r) => r.model));
+          return Object.fromEntries(
+            names.map((m, i) => [m, `hsl(${Math.round((i * 137.508) % 360)} 66% 52%)`])
+          );
+        });
+
+        const metricOptions = computed(() =>
+          Object.entries(info.value).map(([value, label]) => ({ label, value }))
+        );
+
+        const xMetricOptions = computed(() => [
+          { label: 'Custo / tarefa', value: 'cost' },
+          { label: 'Tokens / tarefa', value: 'tokens' },
+          { label: 'Custo / aprovação', value: 'approved' }
+        ]);
+
+        const modeOptions = [
+          { label: 'Por esforço', value: 'effort' },
+          { label: 'Eficiência', value: 'efficiency' }
+        ];
+
+        const allLabOptions = computed(() => uniqSorted(rows.value.map((r) => r.lab)));
+        const allModelOptions = computed(() => uniqSorted(rows.value.map((r) => r.model)));
+        const availableModelOptions = computed(() => {
+          if (!state.labs.length) return allModelOptions.value;
+          const labSet = new Set(state.labs);
+          return allModelOptions.value.filter((m) =>
+            rows.value.some((r) => r.model === m && labSet.has(r.lab))
+          );
+        });
+        const allEffortOptions = computed(() =>
+          EFFORT_ORDER.filter((e) => rows.value.some((r) => r.effort === e))
+        );
+        const allColumnOptions = computed(() =>
+          Object.keys(info.value)
+            .filter((k) => k !== 'acs')
+            .map((k) => ({ label: info.value[k], value: k }))
+        );
+
+        const filteredLabOptions = ref([]);
+        const filteredModelOptions = ref([]);
+        const filteredEffortOptions = ref([]);
+        const filteredColumnOptions = ref([]);
+
+        const makeFilterHandler = (sourceRef, targetRef, getLabel = (x) => x) => (val, update) => {
+          update(() => {
+            const needle = normalize(val);
+            targetRef.value = needle
+              ? sourceRef.value.filter((opt) => normalize(getLabel(opt)).includes(needle))
+              : [...sourceRef.value];
+          });
+        };
+
+        const filterLabs = makeFilterHandler(allLabOptions, filteredLabOptions);
+        const filterModels = makeFilterHandler(availableModelOptions, filteredModelOptions);
+        const filterEfforts = makeFilterHandler(allEffortOptions, filteredEffortOptions);
+        const filterColumns = makeFilterHandler(allColumnOptions, filteredColumnOptions, (o) => o.label);
+
+        watch(allLabOptions, (opts) => { filteredLabOptions.value = [...opts]; }, { immediate: true });
+        watch(availableModelOptions, (opts) => { filteredModelOptions.value = [...opts]; }, { immediate: true });
+        watch(allEffortOptions, (opts) => { filteredEffortOptions.value = [...opts]; }, { immediate: true });
+        watch(allColumnOptions, (opts) => { filteredColumnOptions.value = [...opts]; }, { immediate: true });
+
+        const selectVisible = (key, visibleList) => {
+          const merged = new Set(state[key]);
+          for (const item of visibleList) merged.add(item);
+          state[key] = [...merged];
+        };
+
+        const selectVisibleColumns = () => {
+          const merged = new Set(state.columns);
+          for (const opt of filteredColumnOptions.value) merged.add(opt.value);
+          state.columns = [...merged];
+        };
+
+        const filteredRows = computed(() => {
+          const labSet = state.labs.length ? new Set(state.labs) : null;
+          const modelSet = state.models.length ? new Set(state.models) : null;
+          const effortSet = state.efforts.length ? new Set(state.efforts) : null;
+          const needle = normalize(state.search).trim();
+
+          return rows.value.filter((r) => {
+            if (labSet && !labSet.has(r.lab)) return false;
+            if (modelSet && !modelSet.has(r.model)) return false;
+            if (effortSet && !effortSet.has(r.effort)) return false;
+            if (needle && !normalize(`${r.model} ${r.lab} ${r.effort}`).includes(needle)) return false;
+            return true;
+          });
+        });
+
+        const visibleModelCount = computed(() => new Set(filteredRows.value.map((r) => r.model)).size);
+
+        const visibleMetricCols = computed(() => [...new Set(['acs', state.metric, ...state.columns])]);
+
+        const tableColumns = computed(() => {
+          const cols = [
+            { name: 'rank', label: '#', field: '_id', align: 'center', sortable: false },
+            { name: 'model', label: 'Modelo / esforço', field: 'model', align: 'left', sortable: true, sortOrder: 'ad' }
+          ];
+          for (const k of visibleMetricCols.value) {
+            cols.push({
+              name: k,
+              label: info.value[k],
+              field: k,
+              align: 'right',
+              sortable: true,
+              sortOrder: 'da',
+              format: (val) => fmt(val, k)
+            });
+          }
+          cols.push({ name: 'source', label: 'Fonte', field: 'source', align: 'right', sortable: false });
+          return cols;
+        });
+
+        const sortTableRows = (list, sortBy, descending) => {
+          const k = sortBy || 'acs';
+          return [...list].sort((a, b) => {
+            const x = a[k];
+            const y = b[k];
+            if (x == null && y == null) return a.model.localeCompare(b.model, 'pt-BR');
+            if (x == null) return 1;
+            if (y == null) return -1;
+            const cmp = typeof x === 'number' && typeof y === 'number'
+              ? x - y
+              : String(x).localeCompare(String(y), 'pt-BR');
+            return (cmp * (descending ? -1 : 1)) || a.model.localeCompare(b.model, 'pt-BR');
+          });
+        };
+
+        const chartYKey = computed(() => (state.mode === 'effort' ? state.metric : 'acs'));
+
+        const chartTitle = computed(() =>
+          state.mode === 'effort'
+            ? `${info.value[state.metric]} por esforço`
+            : `ACS × ${info.value[state.x]}`
+        );
+
+        const chartCandidates = computed(() => {
+          const k = chartYKey.value;
+          return filteredRows.value.filter(
+            (r) => r[k] != null && (state.mode === 'effort' || r[state.x] != null)
+          );
+        });
+
+        const chartLegendModels = computed(() => uniqSorted(chartCandidates.value.map((r) => r.model)));
+
+        const chartData = computed(() => {
+          const k = chartYKey.value;
+          const W = Math.max(290, chartSize.width || 700);
+          const H = chartSize.height || 330;
+          const pad = { l: W < 500 ? 42 : 60, r: 18, t: 18, b: 48 };
+          const w = W - pad.l - pad.r;
+          const h = H - pad.t - pad.b;
+          const viewBox = `0 0 ${W} ${H}`;
+
+          const visibleChartRows = chartCandidates.value.filter((r) => !state.hidden.has(r.model));
+          if (!visibleChartRows.length) {
+            return { viewBox, width: W, height: H, pad, empty: true, yTicks: [], xTicks: [], polylines: [], points: [] };
+          }
+
+          const ys = visibleChartRows.map((r) => r[k]);
+          const max = Math.max(...ys);
+          const min = Math.min(...ys);
+          const raw = (max - min || Math.max(max, 1)) / 4;
+          const base = 10 ** Math.floor(Math.log10(raw));
+          const step = [1, 2, 2.5, 5, 10].map((n) => n * base).find((n) => n >= raw) || base * 10;
+          const lo = Math.max(0, Math.floor((min - step * 0.15) / step) * step);
+          let hi = Math.ceil((max + step * 0.15) / step) * step;
+          if (hi <= lo) hi = lo + step;
+
+          const Y = (n) => pad.t + (h * (hi - n)) / (hi - lo);
+          const yTicks = [];
+          for (let v = lo; v <= hi + step * 0.001; v += step) {
+            yTicks.push({ y: Y(v), label: fmt(v, k) });
+          }
+
+          const efforts = EFFORT_ORDER.filter((e) => visibleChartRows.some((r) => r.effort === e));
+          let xlo = 0;
+          let xhi = 0;
+          const xTicks = [];
+
+          if (state.mode === 'efficiency') {
+            xlo = Math.min(...visibleChartRows.map((r) => r[state.x]));
+            xhi = Math.max(...visibleChartRows.map((r) => r[state.x]));
+            if (xlo === xhi) {
+              xlo = 0;
+              xhi = xhi || 1;
+            }
+            const compactFmt = new Intl.NumberFormat('pt-BR', { notation: 'compact', maximumFractionDigits: 2 });
+            for (let i = 0; i <= 4; i++) {
+              const v = xlo + ((xhi - xlo) * i) / 4;
+              xTicks.push({ x: pad.l + (w * i) / 4, y: H - 17, label: compactFmt.format(v), fontSize: 11 });
+            }
+          } else {
+            efforts.forEach((e, i) => {
+              const x = pad.l + w * (efforts.length === 1 ? 0.5 : i / (efforts.length - 1));
+              const label = e === 'Não informado' ? 'N/I' : (e === 'Sem raciocínio' ? 'Sem rac.' : e);
+              xTicks.push({ x, y: H - 18, label, fontSize: W < 500 ? 10 : 11 });
+            });
+          }
+
+          const X = (r) =>
+            state.mode === 'effort'
+              ? pad.l + w * (efforts.length === 1 ? 0.5 : efforts.indexOf(r.effort) / (efforts.length - 1))
+              : pad.l + (w * (r[state.x] - xlo)) / (xhi - xlo);
+
+          const polylines = [];
+          const points = [];
+          const colors = modelColors.value;
+
+          for (const m of chartLegendModels.value) {
+            if (state.hidden.has(m)) continue;
+            const rr = visibleChartRows
+              .filter((r) => r.model === m)
+              .sort((a, b) => EFFORT_ORDER.indexOf(a.effort) - EFFORT_ORDER.indexOf(b.effort));
+
+            if (state.mode === 'effort' && rr.length > 1) {
+              let seg = [];
+              for (let i = 0; i < rr.length; i++) {
+                if (i && efforts.indexOf(rr[i].effort) - efforts.indexOf(rr[i - 1].effort) > 1) {
+                  if (seg.length > 1) polylines.push({ color: colors[m], points: seg.join(' ') });
+                  seg = [];
+                }
+                seg.push(`${X(rr[i])},${Y(rr[i][k])}`);
+              }
+              if (seg.length > 1) polylines.push({ color: colors[m], points: seg.join(' ') });
+            }
+
+            for (const r of rr) {
+              points.push({
+                row: r,
+                cx: X(r),
+                cy: Y(r[k]),
+                color: colors[m],
+                ariaLabel: `${r.model} ${r.effort} ${fmt(r[k], k)}`
+              });
+            }
+          }
+
+          return { viewBox, width: W, height: H, pad, empty: false, yTicks, xTicks, polylines, points };
+        });
+
+        const footerSummary = computed(() => {
+          const totalConfigs = rows.value.length;
+          const totalModels = new Set(rows.value.map((r) => r.model)).size;
+          const calculable = rows.value.filter((r) => r.acs != null).length;
+          const tb41 = rows.value.filter((r) => r.tb_version === '4.1').length;
+          const tb40 = rows.value.filter((r) => r.tb_version === '4.0').length;
+          const tbMissing = totalConfigs - tb41 - tb40;
+          const latest = latestDate.value;
+          const newRows = latest ? rows.value.filter((r) => r.date === latest) : [];
+          const newText = newRows.length
+            ? ` Novos: ${newRows.map((r) => (r.effort && r.effort !== 'Não informado' ? `${r.model} ${r.effort}` : r.model)).join(' e ')}.`
+            : '';
+          return `${totalModels} modelos · ${totalConfigs} configurações · ${calculable} notas calculáveis.${newText} Terminal-Bench 4.1 prioritário (${tb41}), fallback 4.0 (${tb40}), ausente (${tbMissing}).`;
+        });
+
+        const measureChart = () => {
+          const svgEl = chartSvgRef.value;
+          if (!svgEl) return;
+          if (svgEl.clientWidth > 0) chartSize.width = svgEl.clientWidth;
+          if (svgEl.clientHeight > 0) chartSize.height = svgEl.clientHeight;
+        };
+
+        const showTip = async (event, pt) => {
+          const el = event.currentTarget;
+          const wrap = chartWrapRef.value;
+          if (!el || !wrap) return;
+          tip.row = pt.row;
+          tip.visible = true;
+          await nextTick();
+          const er = el.getBoundingClientRect();
+          const wr = wrap.getBoundingClientRect();
+          const tw = tipRef.value ? tipRef.value.offsetWidth : 180;
+          const th = tipRef.value ? tipRef.value.offsetHeight : 64;
+          tip.left = Math.max(4, Math.min(wr.width - tw - 4, er.left - wr.left + 12));
+          tip.top = Math.max(0, er.top - wr.top - th - 6);
+        };
+
+        const hideTip = () => {
+          tip.visible = false;
+        };
+
+        const toggleHidden = (model) => {
+          const next = new Set(state.hidden);
+          if (next.has(model)) next.delete(model);
+          else next.add(model);
+          state.hidden = next;
+          hideTip();
+        };
+
+        const clearHidden = () => {
+          state.hidden = new Set();
+          hideTip();
+        };
+
+        const onMetricChange = (val) => {
+          pagination.value = { ...pagination.value, sortBy: val, descending: true };
+          hideTip();
+        };
+
+        const resetFilters = () => {
+          state.labs = [];
+          state.models = [];
+          state.efforts = [];
+          state.columns = [];
+          state.hidden = new Set();
+          state.search = '';
+          state.metric = 'acs';
+          state.mode = 'effort';
+          state.x = 'cost';
+          pagination.value = { sortBy: 'acs', descending: true, page: 1, rowsPerPage: 0 };
+          hideTip();
+        };
+
+        const toggleDark = () => {
+          $q.dark.toggle();
+        };
+
+        const downloadFile = (name, content, type) => {
+          const url = URL.createObjectURL(new Blob([content], { type }));
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = name;
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(url), 2000);
+        };
+
+        const getExportPrefix = () => {
+          const ver = String(rawData.value.version || 'ACS v1.7').replace(/^ACS\s+/i, '').trim() || 'v1.7';
+          const updated = rawData.value.updated || '2026-12-05';
+          return `ACS-${ver}-${updated}`;
+        };
+
+        const exportCsv = () => {
+          const keys = ['lab', 'model', 'effort', ...visibleMetricCols.value, 'tb_version', 'date', 'source'];
+          const q = (x) => `"${String(x ?? '').replace(/"/g, '""')}"`;
+          const sorted = sortTableRows(filteredRows.value, pagination.value.sortBy, pagination.value.descending);
+          const csvBody = '\ufeff' + keys.join(';') + '\r\n' + sorted.map((r) => keys.map((k) => q(r[k])).join(';')).join('\r\n');
+          downloadFile(`${getExportPrefix()}.csv`, csvBody, 'text/csv;charset=utf-8');
+        };
+
+        const exportJson = () => {
+          downloadFile(`${getExportPrefix()}.json`, JSON.stringify(rawData.value, null, 2), 'application/json');
+        };
+
+        watch(
+          () => $q.dark.isActive,
+          (isDark) => {
+            Quasar.setCssVar('primary', isDark ? '#5c87ff' : '#315acb');
+          },
+          { immediate: true }
+        );
+
+        watch([() => state.mode, () => state.x, () => state.metric], hideTip);
+
+        // q-table stops sorting when sortBy is no longer a visible column; fall back so table and CSV agree.
+        watch(visibleMetricCols, (cols) => {
+          const sortBy = pagination.value.sortBy;
+          if (sortBy !== 'model' && !cols.includes(sortBy)) {
+            pagination.value = { ...pagination.value, sortBy: 'acs', descending: true };
+          }
+        });
+
+        const onWindowResize = () => {
+          clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(measureChart, 70);
+        };
+
+        onMounted(async () => {
+          document.addEventListener('click', hideTip);
+          window.addEventListener('resize', onWindowResize);
+
+          try {
+            const res = await fetch('acs-data.json', { cache: 'no-store' });
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            const parsed = await res.json();
+            rawData.value = parsed;
+            rows.value = (parsed.records || []).map((r, idx) => ({ ...r, _id: idx }));
+            document.title = `Agent Coding Score ${subtitleText.value}`;
+          } catch (err) {
+            loadError.value = String(err && err.message ? err.message : err);
+          } finally {
+            loading.value = false;
+            await nextTick();
+            measureChart();
+            if (typeof ResizeObserver !== 'undefined' && chartWrapRef.value) {
+              resizeObserver = new ResizeObserver(measureChart);
+              resizeObserver.observe(chartWrapRef.value);
+            }
+            if (!loadError.value) {
+              window.__ACS_READY__ = true;
+            }
+          }
+        });
+
+        onBeforeUnmount(() => {
+          document.removeEventListener('click', hideTip);
+          window.removeEventListener('resize', onWindowResize);
+          clearTimeout(resizeTimer);
+          if (resizeObserver) resizeObserver.disconnect();
+        });
+
+        return {
+          loading,
+          loadError,
+          state,
+          pagination,
+          info,
+          subtitleText,
+          latestDate,
+          fmt,
+          modelColors,
+          metricOptions,
+          xMetricOptions,
+          modeOptions,
+          filteredLabOptions,
+          filteredModelOptions,
+          filteredEffortOptions,
+          filteredColumnOptions,
+          filterLabs,
+          filterModels,
+          filterEfforts,
+          filterColumns,
+          selectVisible,
+          selectVisibleColumns,
+          filteredRows,
+          visibleModelCount,
+          tableColumns,
+          sortTableRows,
+          chartWrapRef,
+          chartSvgRef,
+          tipRef,
+          chartYKey,
+          chartTitle,
+          chartLegendModels,
+          chartData,
+          tip,
+          showTip,
+          hideTip,
+          toggleHidden,
+          clearHidden,
+          onMetricChange,
+          resetFilters,
+          toggleDark,
+          footerSummary,
+          exportCsv,
+          exportJson
+        };
+      }
+    });
+
+    app.use(Quasar, {
+      config: {
+        dark: 'auto',
+        brand: {
+          primary: '#315acb'
+        }
+      }
+    });
+
+    app.mount('#q-app');
+  </script>
+</body>
+</html>
