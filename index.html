@@ -146,11 +146,15 @@
 
     .chart-ruler {
       pointer-events: none;
-      stroke: var(--acs-fg);
-      stroke-opacity: 0.58;
-      stroke-width: 1;
-      stroke-dasharray: 5 4;
+      stroke: #00a6ff;
+      stroke-opacity: 1;
+      stroke-width: 2;
+      stroke-dasharray: 6 4;
       vector-effect: non-scaling-stroke;
+    }
+
+    body.body--dark .chart-ruler {
+      stroke: #00e5ff;
     }
 
     .acs-tip {
