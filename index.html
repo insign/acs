@@ -119,15 +119,38 @@
 
     .point {
       cursor: pointer;
-      stroke: var(--acs-panel);
-      stroke-width: 1.3;
-      transition: r 0.1s;
+      outline: none;
     }
 
-    .point:hover,
-    .point:focus {
+    .point-shape {
+      stroke: var(--acs-panel);
+      stroke-width: 1.3;
+      stroke-linejoin: round;
+    }
+
+    .point.pareto .point-shape {
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+
+    .point:hover .point-shape,
+    .point:focus .point-shape {
+      stroke: var(--acs-fg);
+      stroke-width: 2.2;
+    }
+
+    .point:hover circle.point-shape,
+    .point:focus circle.point-shape {
       r: 7;
-      outline: none;
+    }
+
+    .chart-ruler {
+      pointer-events: none;
+      stroke: var(--acs-fg);
+      stroke-opacity: 0.58;
+      stroke-width: 1;
+      stroke-dasharray: 5 4;
+      vector-effect: non-scaling-stroke;
     }
 
     .acs-tip {
@@ -592,6 +615,9 @@
                       role="img"
                       aria-label="Gráfico de comparação de modelos"
                       :viewBox="chartData.viewBox"
+                       @pointermove="moveRuler"
+                       @pointerleave="hideRuler"
+                       @pointercancel="hideRuler"
                     >
                       <template v-if="chartData.empty">
                         <text :x="chartData.width / 2" :y="chartData.height / 2" text-anchor="middle">
@@ -631,24 +657,30 @@
                           :points="seg.points"
                         />
 
-                        <circle
+                        <g v-if="ruler.visible" aria-hidden="true" pointer-events="none">
+                          <line class="chart-ruler" :x1="chartData.pad.l" :x2="chartData.width - chartData.pad.r" :y1="ruler.y" :y2="ruler.y" />
+                          <line class="chart-ruler" :x1="ruler.x" :x2="ruler.x" :y1="chartData.pad.t" :y2="chartData.height - chartData.pad.b" />
+                        </g>
+
+                        <g
                           v-for="(pt, idx) in chartData.points"
                           :key="'pt-' + idx"
                           tabindex="0"
-                          class="point"
-                          :cx="pt.cx"
-                          :cy="pt.cy"
-                          :r="pt.pareto ? 6.5 : 4.5"
-                          :stroke="pt.pareto ? 'currentColor' : 'none'"
-                          :stroke-width="pt.pareto ? 2 : 0"
-                          :fill="pt.color"
+                          :class="['point', { pareto: pt.pareto }]"
+                          :transform="'translate(' + pt.cx + ' ' + pt.cy + ')'"
                           :aria-label="pt.ariaLabel"
                           @mouseenter="showTip($event, pt)"
                           @focus="showTip($event, pt)"
                           @click.stop="showTip($event, pt)"
                           @mouseleave="hideTip"
                           @blur="hideTip"
-                        />
+                        >
+                          <circle r="10" fill="transparent" stroke="none" aria-hidden="true" />
+                          <path v-if="pt.sweetSpot" class="point-shape"
+                            d="M0 -9 L2.65 -2.9 L8.56 -2.78 L4.28 1.39 L5.29 7.28 L0 4.5 L-5.29 7.28 L-4.28 1.39 L-8.56 -2.78 L-2.65 -2.9 Z"
+                            :fill="pt.color" />
+                          <circle v-else class="point-shape" :r="pt.pareto ? 6.5 : 4.5" :fill="pt.color" />
+                        </g>
                       </template>
                     </svg>
 
@@ -675,7 +707,7 @@
                 <q-card-section class="q-pt-none q-pb-sm">
                   <div class="row items-center justify-between q-mb-xs">
                     <span class="text-caption acs-muted">
-                      Clique na legenda para ocultar ou mostrar um modelo. No gráfico de custo, pontos com contorno pertencem à fronteira de Pareto global.
+                      Clique na legenda para ocultar ou mostrar um modelo. ★ Ponto doce (FC; AA Index quando não há FC). A régua tracejada acompanha o cursor. No gráfico de custo, pontos com contorno pertencem à fronteira de Pareto global.
                     </span>
                     <q-btn
                       v-if="state.hidden.size > 0"
@@ -1089,13 +1121,15 @@
         const tipRef = ref(null);
         const chartSize = reactive({ width: 700, height: 330 });
         const tip = reactive({ visible: false, left: 0, top: 0, row: null });
+        const ruler = reactive({ visible: false, x: 0, y: 0 });
 
         let resizeObserver = null;
         let resizeTimer = null;
 
         const info = computed(() => ({
           ...METRIC_LABELS,
-          acs: rawData.value.version || METRIC_LABELS.acs
+          acs: rawData.value.version || METRIC_LABELS.acs,
+          source: 'Fonte'
         }));
 
         const subtitleText = computed(() => {
@@ -1139,7 +1173,7 @@
         });
 
         const metricOptions = computed(() =>
-          Object.entries(info.value).map(([value, label]) => ({ label, value }))
+          Object.entries(info.value).filter(([value]) => value !== 'source').map(([value, label]) => ({ label, value }))
         );
 
         const xMetricOptions = computed(() => [
@@ -1249,7 +1283,7 @@
 
         const visibleModelCount = computed(() => new Set(filteredRows.value.map((r) => r.model)).size);
 
-        const visibleMetricCols = computed(() => [...new Set(['acs', state.metric, ...state.columns])]);
+        const visibleMetricCols = computed(() => [...new Set(['acs', state.metric, ...state.columns])].filter((k) => k !== 'source'));
 
         const tableColumns = computed(() => {
           const cols = [
@@ -1267,7 +1301,7 @@
               format: (val) => fmt(val, k)
             });
           }
-          cols.push({ name: 'source', label: 'Fonte', field: 'source', align: 'right', sortable: false });
+          if (state.columns.includes('source')) cols.push({ name: 'source', label: 'Fonte', field: 'source', align: 'right', sortable: false });
           return cols;
         });
 
@@ -1304,6 +1338,11 @@
         const chartLegendModels = computed(() =>
           [...new Set(chartCandidates.value.map((r) => r.model))].sort(compareModelsByAcs)
         );
+
+        // Prefer the coding benchmark's sweet spot, falling back to Index per model.
+        // Use the complete dataset so filtering out the FC winner never creates a new winner.
+        const sweetSpotModelsFC = computed(() => new Set(rows.value.filter((r) => r.sweet_spot_fc === 1).map((r) => r.model)));
+        const isSweetSpot = (r) => sweetSpotModelsFC.value.has(r.model) ? r.sweet_spot_fc === 1 : r.sweet_spot_index === 1;
 
         const chartData = computed(() => {
           const k = chartYKey.value;
@@ -1403,8 +1442,9 @@
                 cx: X(r),
                 cy: Y(r[k]),
                 color: colors[m],
+                sweetSpot: state.mode === 'effort' && isSweetSpot(r),
                 pareto: state.mode === 'efficiency' && (state.x === 'cost' ? r.pareto_fc === 1 : state.x === 'aa_index_cost_usd' && r.pareto_index === 1),
-                ariaLabel: `${r.model} ${r.effort} ${fmt(r[k], k)}`
+                ariaLabel: `${r.model} ${r.effort} ${fmt(r[k], k)}${state.mode === 'effort' && isSweetSpot(r) ? ' · Ponto doce' : ''}`
               });
             }
           }
@@ -1433,6 +1473,28 @@
           if (svgEl.clientWidth > 0) chartSize.width = svgEl.clientWidth;
           if (svgEl.clientHeight > 0) chartSize.height = svgEl.clientHeight;
         };
+
+        const hideRuler = () => { ruler.visible = false; };
+        const moveRuler = (event) => {
+          const svg = chartSvgRef.value;
+          const data = chartData.value;
+          if (!svg || data.empty || event.pointerType === 'touch') return hideRuler();
+          const matrix = svg.getScreenCTM();
+          if (!matrix) return hideRuler();
+          const point = svg.createSVGPoint();
+          point.x = event.clientX;
+          point.y = event.clientY;
+          let pos;
+          try { pos = point.matrixTransform(matrix.inverse()); }
+          catch { return hideRuler(); }
+          if (!Number.isFinite(pos.x) || !Number.isFinite(pos.y) ||
+              pos.x < data.pad.l || pos.x > data.width - data.pad.r ||
+              pos.y < data.pad.t || pos.y > data.height - data.pad.b) return hideRuler();
+          ruler.x = pos.x;
+          ruler.y = pos.y;
+          ruler.visible = true;
+        };
+        watch(chartData, hideRuler);
 
         const showTip = async (event, pt) => {
           const el = event.currentTarget;
@@ -1502,7 +1564,7 @@
           }
           if (!saved || typeof saved !== 'object') return;
 
-          const validMetrics = new Set(Object.keys(info.value));
+          const validMetrics = new Set(metricOptions.value.map((m) => m.value));
           const validLabs = new Set(allLabOptions.value);
           const validModels = new Set(allModelOptions.value);
           const validEfforts = new Set(allEffortOptions.value);
@@ -1535,7 +1597,7 @@
             state.search = saved.search;
           }
 
-          const visible = new Set(['acs', state.metric, ...state.columns]);
+          const visible = new Set(['acs', state.metric, ...state.columns].filter((k) => k !== 'source'));
           const hasValidSortBy = typeof saved.sortBy === 'string' && (saved.sortBy === 'model' || visible.has(saved.sortBy));
           const sortBy = hasValidSortBy ? saved.sortBy : 'acs';
           const descending = hasValidSortBy && typeof saved.descending === 'boolean' ? saved.descending : true;
@@ -1700,6 +1762,9 @@
           chartTitle,
           chartLegendModels,
           chartData,
+          ruler,
+          moveRuler,
+          hideRuler,
           tip,
           showTip,
           hideTip,
