@@ -659,7 +659,6 @@
 
                         <g v-if="ruler.visible" aria-hidden="true" pointer-events="none">
                           <line class="chart-ruler" :x1="chartData.pad.l" :x2="chartData.width - chartData.pad.r" :y1="ruler.y" :y2="ruler.y" />
-                          <line class="chart-ruler" :x1="ruler.x" :x2="ruler.x" :y1="chartData.pad.t" :y2="chartData.height - chartData.pad.b" />
                         </g>
 
                         <g
@@ -1121,7 +1120,7 @@
         const tipRef = ref(null);
         const chartSize = reactive({ width: 700, height: 330 });
         const tip = reactive({ visible: false, left: 0, top: 0, row: null });
-        const ruler = reactive({ visible: false, x: 0, y: 0 });
+        const ruler = reactive({ visible: false, y: 0 });
 
         let resizeObserver = null;
         let resizeTimer = null;
@@ -1490,7 +1489,6 @@
           if (!Number.isFinite(pos.x) || !Number.isFinite(pos.y) ||
               pos.x < data.pad.l || pos.x > data.width - data.pad.r ||
               pos.y < data.pad.t || pos.y > data.height - data.pad.b) return hideRuler();
-          ruler.x = pos.x;
           ruler.y = pos.y;
           ruler.visible = true;
         };
