@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Agent Coding Score v1.7 · 05/12/2026</title>
+  <title>Agent Coding Score v1.8 · 10/12/2026</title>
   <link href="https://cdn.jsdelivr.net/npm/@quasar/extras@1.18.0/roboto-font/roboto-font.css" rel="stylesheet" integrity="sha384-TcAgzvW9awzFERL0SwFRsV3Nz1JOKYIB0IN//NOkMr/dYQUrG3BL7hT7i8mtTdzP" crossorigin="anonymous">
   <link href="https://cdn.jsdelivr.net/npm/@quasar/extras@1.18.0/material-icons/material-icons.css" rel="stylesheet" integrity="sha384-dlLd9LbvWn1Jl+3IO4LP7PJpfKAU+YhzFHPWUlwHU+tSNk21fYIczl6zUarB4E4X" crossorigin="anonymous">
   <link href="https://cdn.jsdelivr.net/npm/quasar@2.36.0/dist/quasar.prod.css" rel="stylesheet" integrity="sha384-R6tFC/rNrcqkULrW9auESq7aUVfMnhPvgYvxk8Vp5IRy6THu8rXTyO0S9UoNHZsA" crossorigin="anonymous">
@@ -638,7 +638,9 @@
                           class="point"
                           :cx="pt.cx"
                           :cy="pt.cy"
-                          r="4.5"
+                          :r="pt.pareto ? 6.5 : 4.5"
+                          :stroke="pt.pareto ? 'currentColor' : 'none'"
+                          :stroke-width="pt.pareto ? 2 : 0"
                           :fill="pt.color"
                           :aria-label="pt.ariaLabel"
                           @mouseenter="showTip($event, pt)"
@@ -663,6 +665,9 @@
                       <div v-if="state.mode === 'efficiency'">
                         {{ info[state.x] }}: {{ fmt(tip.row[state.x], state.x) }}
                       </div>
+                      <div v-if="tip.row.effort_from_fc">ME FC desde {{ tip.row.effort_from_fc }}: {{ fmt(tip.row.marginal_acs_fc, 'marginal_acs_fc') }}</div>
+                      <div v-if="tip.row.effort_from_index">ME Index desde {{ tip.row.effort_from_index }}: {{ fmt(tip.row.marginal_acs_index, 'marginal_acs_index') }}</div>
+                      <div v-if="tip.row.sweet_spot_fc === 1 || tip.row.sweet_spot_index === 1">Sweet Spot: {{ [tip.row.sweet_spot_fc === 1 ? 'FC' : '', tip.row.sweet_spot_index === 1 ? 'Index' : ''].filter(Boolean).join(' / ') }}</div>
                     </div>
                   </div>
                 </q-card-section>
@@ -670,7 +675,7 @@
                 <q-card-section class="q-pt-none q-pb-sm">
                   <div class="row items-center justify-between q-mb-xs">
                     <span class="text-caption acs-muted">
-                      Clique na legenda para ocultar ou mostrar um modelo no gráfico.
+                      Clique na legenda para ocultar ou mostrar um modelo. No gráfico de custo, pontos com contorno pertencem à fronteira de Pareto global.
                     </span>
                     <q-btn
                       v-if="state.hidden.size > 0"
@@ -843,14 +848,15 @@
                           <q-tooltip>Classificação Frontier independente</q-tooltip>
                         </q-badge>
                         <q-badge
-                          v-if="latestDate && props.row.date === latestDate"
+                          v-if="latestDate && (props.row.rechecked_on || props.row.date) === latestDate"
                           color="primary"
                           class="q-ml-xs"
-                          label="NOVO"
+                          label="REVISADO"
                         />
                       </div>
                       <div class="text-caption acs-muted">
                         {{ props.row.lab }} · {{ props.row.effort }}{{ props.row.tb_version ? ' · TB ' + props.row.tb_version : '' }}
+                        <span v-if="props.row.sweet_spot_fc === 1 || props.row.sweet_spot_index === 1"> · Sweet Spot {{ [props.row.sweet_spot_fc === 1 ? 'FC' : '', props.row.sweet_spot_index === 1 ? 'Index' : ''].filter(Boolean).join('/') }}</span>
                       </div>
                     </q-td>
                   </template>
@@ -914,12 +920,13 @@
                 >
                   <q-card-section class="q-pt-xs q-gutter-y-sm">
                     <p class="q-mb-none">
-                      ACS v1.7 = 40% FrontierCode 2.0 + 25% confiabilidade + 15% HLE-Diamond + 10% Terminal-Bench + 10% GDPval-AA v2.1 normalizado. GDPval: 100/(1+10^((1600−Elo)/400)). Confiabilidade: (2A + 100 − (100−A)(100−N)/100)/3. FrontierCode é obrigatório; até duas métricas ausentes redistribuem seu peso igualmente entre as presentes. Mais de duas ausentes: ACS nulo. Ausência não é zero. Custo e tokens não integram a nota. F é classificação independente.
+                      ACS v1.8 = 45% FrontierCode 2.0 + 25% confiabilidade + 20% HLE-Diamond + 10% Terminal-Bench (4.1, fallback 4.0). GDPval não integra mais o ACS. Confiabilidade: (2A + 100 − (100−A)(100−N)/100)/3. FrontierCode é obrigatório; com uma métrica ausente, seu peso é dividido igualmente entre as três presentes; com duas ou mais ausentes, ACS nulo. Ausência não é zero. Custo e tokens não integram a nota. F é classificação independente.
                     </p>
                     <p class="q-mb-none">
-                      Fonte: snapshot ACS de 02/12/2026 e suplemento de 05/12/2026. Os novos modelos foram importados do suplemento oficial do plugin. MiniMax M4: effort não informado; GLM 5.4: Max. GDPval e eficiência ainda não verificados para ambos. GLM 5.4 Low e High continuam em observação.
+                      Revisão parcial de 10/12/2026: 42 configurações, 19 registros de tokens e 6 esforços adicionais. MiniMax M4 Low a Max, GLM 5.4 Low/High/Max e Hy4 Flash rechecados. Dados históricos preservados com datas e proveniência por métrica no JSON.
                     </p>
-                    <p class="q-mb-none">
+                    <p class="q-mb-none">Custos FC 2.0 e AA Intelligence Index v5.0.2 são séries distintas; não representam cota de assinatura. ACS/US$ é um indicador híbrido, não uma taxa de aprovação. ME = ΔACS/Δcusto; elasticidade = (ΔACS/ACS anterior)/(Δcusto/custo anterior). Apenas esforços observados, com cobertura idêntica e custo crescente; deltas permanecem disponíveis quando o custo não cresce. Sweet Spot: menor custo com pelo menos 95% do melhor ACS observado na família, com dois ou mais esforços comparáveis. Pareto global: ACS completo, não dominado em custo e score, por série. Tokens FC = entrada + resposta + raciocínio; cacheável não significa cache efetivo. Aprovação exige taxa binária observada.</p>
+                     <p class="q-mb-none">
                       As fontes por configuração estão disponíveis no ranking e na exportação. Os dados ficam em <code>acs-data.json</code> na mesma pasta; o HTML carrega esse arquivo via <code>fetch</code> e não envia dados a serviços externos; a interface (Vue/Quasar, fontes e ícones) é carregada de cdn.jsdelivr.net. Para abrir localmente, use um servidor local (ex.: <code>python3 -m http.server</code>).
                     </p>
                     <div>
@@ -960,6 +967,7 @@
 
     const EFFORT_ORDER = [
       'Sem raciocínio',
+      'Minimal',
       'Low',
       'Medium',
       'High',
@@ -970,18 +978,42 @@
     ];
 
     const METRIC_LABELS = {
-      acs: 'ACS v1.7',
+      acs: 'ACS v1.8',
       fc: 'FrontierCode 2.0',
       r: 'Confiabilidade',
       tb: 'Terminal-Bench',
       hle: 'HLE-Diamond',
-      gdp: 'GDPval normalizado',
-      elo: 'GDPval Elo',
+      gdp: 'GDPval normalizado (histórico)',
+      elo: 'GDPval Elo (histórico)',
       accuracy: 'Omniscience Accuracy',
       anti: 'Anti-alucinação',
       lcr: 'Long Context Recall',
-      cost: 'Custo / tarefa (US$)',
-      tokens: 'Tokens / tarefa',
+      cost: 'Custo FC / tarefa (US$)',
+      aa_index_cost_usd: 'Custo AA Index / tarefa (US$)',
+      tokens: 'Tokens FC / tarefa',
+      tokens_input_per_task: 'Tokens de entrada FC',
+      tokens_answer_per_task: 'Tokens de resposta FC',
+      tokens_reasoning_per_task: 'Tokens de raciocínio FC',
+      tokens_output_per_task: 'Tokens de saída FC',
+      tokens_cacheable_input_per_task: 'Tokens cacheáveis FC',
+      cacheable_input_share: 'Fração de entrada cacheável',
+      acs_per_million_tokens: 'ACS / milhão de tokens FC',
+      fc_per_million_tokens: 'FC / milhão de tokens FC',
+      acs_per_dollar_fc: 'ACS / US$ FC',
+      acs_per_dollar_index: 'ACS / US$ AA Index',
+      fc_per_dollar: 'FC / US$ FC',
+      marginal_acs_fc: 'ME ACS (FC, pontos/US$)',
+      marginal_acs_index: 'ME ACS (Index, pontos/US$)',
+      elasticity_acs_fc: 'Elasticidade ACS (FC)',
+      elasticity_acs_index: 'Elasticidade ACS (Index)',
+      delta_acs_fc: 'Δ ACS (FC)',
+      delta_acs_index: 'Δ ACS (Index)',
+      delta_cost_fc: 'Δ custo FC (US$)',
+      delta_cost_index: 'Δ custo Index (US$)',
+      sweet_spot_fc: 'Sweet Spot FC (1 = sim)',
+      sweet_spot_index: 'Sweet Spot Index (1 = sim)',
+      pareto_fc: 'Pareto FC (1 = sim)',
+      pareto_index: 'Pareto Index (1 = sim)',
       approved: 'Custo / aprovação (US$)',
       tb_41: 'Terminal-Bench 4.1',
       tb_40: 'Terminal-Bench 4.0'
@@ -1067,15 +1099,16 @@
         }));
 
         const subtitleText = computed(() => {
-          const ver = String(rawData.value.version || 'v1.7').replace(/^ACS\s+/i, '').trim() || 'v1.7';
-          const dt = formatDateBR(rawData.value.updated || '2026-12-05');
+          const ver = String(rawData.value.version || 'v1.8').replace(/^ACS\s+/i, '').trim() || 'v1.8';
+          const dt = formatDateBR(rawData.value.updated || '2026-12-10');
           return dt ? `${ver} · ${dt}` : ver;
         });
 
         const latestDate = computed(() => {
           let maxDate = '';
           for (const r of rows.value) {
-            if (r.date && r.date > maxDate) maxDate = r.date;
+            const date = r.rechecked_on || r.date;
+            if (date && date > maxDate) maxDate = date;
           }
           return maxDate;
         });
@@ -1083,7 +1116,7 @@
         const fmt = (n, k) => {
           if (n == null) return '—';
           return new Intl.NumberFormat('pt-BR', {
-            maximumFractionDigits: k === 'tokens' || k === 'elo' ? 0 : (k === 'cost' || k === 'approved' ? 3 : 2),
+            maximumFractionDigits: k === 'tokens' || k === 'elo' || k.startsWith('tokens_') ? 0 : (/cost|elasticity|marginal|approved|dollar|million|share/.test(k) ? 4 : 2),
             minimumFractionDigits: k === 'acs' ? 2 : 0
           }).format(n);
         };
@@ -1110,8 +1143,9 @@
         );
 
         const xMetricOptions = computed(() => [
-          { label: 'Custo / tarefa', value: 'cost' },
-          { label: 'Tokens / tarefa', value: 'tokens' },
+          { label: 'Custo FC / tarefa', value: 'cost' },
+          { label: 'Custo AA Index / tarefa', value: 'aa_index_cost_usd' },
+          { label: 'Tokens FC / tarefa', value: 'tokens' },
           { label: 'Custo / aprovação', value: 'approved' }
         ]);
 
@@ -1288,10 +1322,10 @@
           const ys = visibleChartRows.map((r) => r[k]);
           const max = Math.max(...ys);
           const min = Math.min(...ys);
-          const raw = (max - min || Math.max(max, 1)) / 4;
+          const raw = (max - min || Math.max(Math.abs(max), 1)) / 4;
           const base = 10 ** Math.floor(Math.log10(raw));
           const step = [1, 2, 2.5, 5, 10].map((n) => n * base).find((n) => n >= raw) || base * 10;
-          const lo = Math.max(0, Math.floor((min - step * 0.15) / step) * step);
+          const lo = min < 0 ? Math.floor((min - step * 0.15) / step) * step : Math.max(0, Math.floor((min - step * 0.15) / step) * step);
           let hi = Math.ceil((max + step * 0.15) / step) * step;
           if (hi <= lo) hi = lo + step;
 
@@ -1369,6 +1403,7 @@
                 cx: X(r),
                 cy: Y(r[k]),
                 color: colors[m],
+                pareto: state.mode === 'efficiency' && (state.x === 'cost' ? r.pareto_fc === 1 : state.x === 'aa_index_cost_usd' && r.pareto_index === 1),
                 ariaLabel: `${r.model} ${r.effort} ${fmt(r[k], k)}`
               });
             }
@@ -1385,9 +1420,9 @@
           const tb40 = rows.value.filter((r) => r.tb_version === '4.0').length;
           const tbMissing = totalConfigs - tb41 - tb40;
           const latest = latestDate.value;
-          const newRows = latest ? rows.value.filter((r) => r.date === latest) : [];
+          const newRows = latest ? rows.value.filter((r) => (r.rechecked_on || r.date) === latest) : [];
           const newText = newRows.length
-            ? ` Novos: ${newRows.map((r) => (r.effort && r.effort !== 'Não informado' ? `${r.model} ${r.effort}` : r.model)).join(' e ')}.`
+            ? ` Rechecados/novos: ${newRows.length} em ${formatDateBR(latest)}.`
             : '';
           return `${totalModels} modelos · ${totalConfigs} configurações · ${calculable} notas calculáveis.${newText} Terminal-Bench 4.1 prioritário (${tb41}), fallback 4.0 (${tb40}), ausente (${tbMissing}).`;
         });
@@ -1537,13 +1572,13 @@
         };
 
         const getExportPrefix = () => {
-          const ver = String(rawData.value.version || 'ACS v1.7').replace(/^ACS\s+/i, '').trim() || 'v1.7';
-          const updated = rawData.value.updated || '2026-12-05';
+          const ver = String(rawData.value.version || 'ACS v1.8').replace(/^ACS\s+/i, '').trim() || 'v1.8';
+          const updated = rawData.value.updated || '2026-12-10';
           return `ACS-${ver}-${updated}`;
         };
 
         const exportCsv = () => {
-          const keys = ['lab', 'model', 'effort', ...visibleMetricCols.value, 'tb_version', 'date', 'source'];
+          const keys = ['lab', 'model', 'effort', ...visibleMetricCols.value, 'effort_from_fc', 'effort_from_index', 'tb_version', 'date', 'source', 'rechecked_on', 'rechecked_source', 'cost_source', 'aa_index_cost_source', 'tokens_total_source'];
           const q = (x) => `"${String(x ?? '').replace(/"/g, '""')}"`;
           const sorted = sortTableRows(filteredRows.value, pagination.value.sortBy, pagination.value.descending);
           const csvBody = '\ufeff' + keys.join(';') + '\r\n' + sorted.map((r) => keys.map((k) => q(r[k])).join(';')).join('\r\n');
