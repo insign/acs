@@ -644,7 +644,7 @@
       "delta_cost_fc": -0.318,
       "delta_acs_fc": -0.2941750000000063,
       "sweet_spot_fc": 0,
-      "pareto_fc": 1,
+      "pareto_fc": 0,
       "acs_per_dollar_index": null,
       "marginal_acs_index": null,
       "elasticity_acs_index": null,
@@ -1262,7 +1262,7 @@
       "delta_cost_fc": null,
       "delta_acs_fc": null,
       "sweet_spot_fc": 0,
-      "pareto_fc": 1,
+      "pareto_fc": 0,
       "acs_per_dollar_index": null,
       "marginal_acs_index": null,
       "elasticity_acs_index": null,
@@ -1721,7 +1721,7 @@
       "delta_cost_index": 0.04800000000000001,
       "delta_acs_index": 4.711233333333329,
       "sweet_spot_index": 0,
-      "pareto_index": 1
+      "pareto_index": 0
     },
     {
       "fc": 23.2,
@@ -1783,7 +1783,7 @@
       "delta_cost_index": 0.0682,
       "delta_acs_index": 5.430283333333332,
       "sweet_spot_index": 0,
-      "pareto_index": 1
+      "pareto_index": 0
     },
     {
       "fc": 29.9,
@@ -6553,6 +6553,93 @@
       "delta_acs_index": 6.945983333333334,
       "sweet_spot_index": 0,
       "pareto_index": 0
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "effort": "Max",
+      "lab": "Meta",
+      "source": "https://artificialanalysis.ai/models/muse-ember-1-1",
+      "date": "2026-12-10",
+      "release_date": "2026-12-08",
+      "fc": 29.7,
+      "tb_41": 54,
+      "tb_40": null,
+      "tb": 54,
+      "tb_version": "4.1",
+      "hle": 29,
+      "accuracy": 24.97,
+      "anti": 75.83,
+      "elo": null,
+      "gdp": null,
+      "lcr": null,
+      "cost": 0.0632,
+      "tokens": null,
+      "approved": null,
+      "aa_index_cost_usd": 0.0773,
+      "cost_source": "https://whichmodel.net/coding.html",
+      "cost_source_date": "2026-12-10",
+      "cost_corroboration": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+      "aa_index_cost_source": "https://artificialanalysis.ai/models/muse-ember-1-1",
+      "aa_index_cost_date": "2026-12-10",
+      "aa_index_cost_benchmark": "AA Intelligence Index v5.0.2",
+      "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0 (132 tasks)",
+      "rechecked_on": "2026-12-10",
+      "rechecked_source": "https://artificialanalysis.ai/models/muse-ember-1-1",
+      "tb_source": "https://artificialanalysis.ai/models/muse-ember-1-1",
+      "tb_source_date": "2026-12-10",
+      "missing_metrics": [],
+      "frontier": false,
+      "r": 43.935083,
+      "acs": 35.54877075,
+      "acs_per_dollar_fc": 562.4805498417721,
+      "acs_per_dollar_index": 459.880604786546,
+      "fc_per_dollar": 469.93670886075944,
+      "acs_per_million_tokens": null,
+      "fc_per_million_tokens": null,
+      "marginal_acs_fc": null,
+      "elasticity_acs_fc": null,
+      "effort_from_fc": null,
+      "delta_cost_fc": null,
+      "delta_acs_fc": null,
+      "sweet_spot_fc": null,
+      "pareto_fc": 1,
+      "marginal_acs_index": null,
+      "elasticity_acs_index": null,
+      "effort_from_index": null,
+      "delta_cost_index": null,
+      "delta_acs_index": null,
+      "sweet_spot_index": null,
+      "pareto_index": 1,
+      "metric_updates": {
+        "fc": {
+          "url": "https://artificialanalysis.ai/models/muse-ember-1-1",
+          "captured_on": "2026-12-10"
+        },
+        "tb_41": {
+          "url": "https://artificialanalysis.ai/models/muse-ember-1-1",
+          "captured_on": "2026-12-10"
+        },
+        "hle": {
+          "url": "https://artificialanalysis.ai/models/muse-ember-1-1",
+          "captured_on": "2026-12-10"
+        },
+        "accuracy": {
+          "url": "https://artificialanalysis.ai/models/muse-ember-1-1",
+          "captured_on": "2026-12-10"
+        },
+        "anti": {
+          "url": "https://artificialanalysis.ai/models/muse-ember-1-1",
+          "captured_on": "2026-12-10"
+        },
+        "aa_index_cost_usd": {
+          "url": "https://artificialanalysis.ai/models/muse-ember-1-1",
+          "captured_on": "2026-12-10"
+        },
+        "cost": {
+          "url": "https://whichmodel.net/coding.html",
+          "captured_on": "2026-12-10"
+        }
+      }
     }
   ],
   "score_weights": {
@@ -6576,7 +6663,7 @@
     "sweet_spot_threshold": 0.95,
     "pareto": "ACS completo, não dominado globalmente por benchmark",
     "marginal": "Esforços observados com cobertura idêntica; divisão apenas com custo crescente",
-    "refresh_scope": "Parcial: 42 configurações, 19 medições de tokens, 6 novos esforços",
+    "refresh_scope": "Parcial: 43 configurações, 19 medições de tokens, 7 novas configurações (incluindo Muse Ember 1.1 Max)",
     "approved": "Requer taxa binária de aprovação publicada",
     "tokens": "Entrada + resposta + raciocínio; cacheável é subconjunto da entrada"
   }
