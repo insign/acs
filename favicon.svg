@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254" role="img" aria-labelledby="title">
+  <title id="title">ACS — Agent Coding Score</title>
+  <defs>
+    <linearGradient id="a" gradientUnits="userSpaceOnUse" x1="220" y1="940" x2="550" y2="300">
+      <stop offset="0" stop-color="#8628fa"/>
+      <stop offset="0.35" stop-color="#8051fa"/>
+      <stop offset="0.65" stop-color="#4586fb"/>
+      <stop offset="1" stop-color="#03b5fd"/>
+    </linearGradient>
+    <linearGradient id="a-tip" gradientUnits="userSpaceOnUse" x1="570" y1="330" x2="760" y2="510">
+      <stop offset="0" stop-color="#1735f5" stop-opacity="0"/>
+      <stop offset="0.75" stop-color="#1839f5" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#1731f5"/>
+    </linearGradient>
+    <linearGradient id="s" gradientUnits="userSpaceOnUse" x1="320" y1="870" x2="1060" y2="790">
+      <stop offset="0" stop-color="#5421e9"/>
+      <stop offset="0.3" stop-color="#1765fc"/>
+      <stop offset="0.52" stop-color="#039efd"/>
+      <stop offset="0.8" stop-color="#00d9fd"/>
+      <stop offset="1" stop-color="#00fcfd"/>
+    </linearGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="330" y1="779" x2="397" y2="901">
+      <stop offset="0" stop-color="#16054f" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#16054f" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="c" gradientUnits="userSpaceOnUse" x1="437" y1="551" x2="789" y2="806">
+      <stop offset="0" stop-color="#b7d5fa"/>
+      <stop offset="0.32" stop-color="#98bdf8"/>
+      <stop offset="0.65" stop-color="#4ca5f9"/>
+      <stop offset="1" stop-color="#0569f9"/>
+    </linearGradient>
+    <path id="shape-a" d="M126 949 L480 319 C501 281 533 261 572 261 C609 261 633 277 655 312 L780 506 Q781 508 777 508 H674 Q670 508 667 504 L585 373 Q574 359 565 374 L254 920 Q236 949 205 949 Z"/>
+    <radialGradient id="bg" cx="0" cy="0" r="1.3"><stop stop-color="#10032f"/><stop offset=".65" stop-color="#010019"/><stop offset="1" stop-color="#020625"/></radialGradient>
+  </defs>
+  <rect width="1254" height="1254" fill="url(#bg)"/>
+  <g id="monogram" transform="translate(-76 -118) scale(1.18)">
+    <path id="letter-s" fill="url(#s)" d="M1069 530 H850 C778 530 725 579 725 646 C725 711 774 759 842 759 H919 C950 759 968 779 968 805 C968 848 922 885 859 885 H480 C444 885 419 869 399 840 L345 757 L287 855 L339 933 C359 964 390 983 427 983 H893 C990 983 1069 909 1069 810 C1069 734 1015 676 938 676 H853 C831 676 815 662 815 644 C815 624 831 611 853 611 H1018 Q1021 611 1024 606 Z"/>
+    <path id="ribbon-fold" fill="url(#fold)" d="M345 757 L399 840 Q424 875 455 882 L376 960 Q354 950 339 933 L287 855 Z"/>
+    <use href="#shape-a" fill="url(#a)" id="letter-a"/>
+    <use href="#shape-a" fill="url(#a-tip)"/>
+    <path id="letter-c" fill="url(#c)" d="M753 532 H571 C484 532 417 591 417 680 C417 758 478 816 557 816 L818 813 L739 747 H572 C528 747 498 719 498 680 C498 639 529 609 573 609 H696 Z"/>
+  </g>
+</svg>
