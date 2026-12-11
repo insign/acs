@@ -1,6 +1,6 @@
 {
   "version": "ACS v1.8",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "records": [
     {
       "fc": 15.8,
@@ -307,7 +307,7 @@
       "delta_cost_fc": 6.970000000000001,
       "delta_acs_fc": 2.367625000000011,
       "sweet_spot_fc": 0,
-      "pareto_fc": 1,
+      "pareto_fc": 0,
       "acs_per_dollar_index": 5.8166210159362555,
       "marginal_acs_index": 0.5933897243107797,
       "elasticity_acs_index": 0.06407152851453819,
@@ -5594,6 +5594,498 @@
           "captured_on": "2026-12-10"
         }
       }
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "effort": "Low",
+      "fc": 23.3,
+      "accuracy": 58.7,
+      "anti": 48.8,
+      "hle": 45.9,
+      "tb_41": 48.5,
+      "tb_40": null,
+      "tb": 48.5,
+      "tb_version": "4.1",
+      "r": 65.41813333333333,
+      "acs": 40.86953333333334,
+      "elo": null,
+      "lcr": null,
+      "gdp": null,
+      "cost": null,
+      "tokens": null,
+      "approved": null,
+      "source": "https://www.benchleader.com/models/gpt-6-3-astra",
+      "date": "2026-12-11",
+      "release_date": "2026-12-11",
+      "frontier": false,
+      "missing_metrics": [],
+      "metric_updates": {
+        "fc": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "accuracy": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "anti": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "hle": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "tb_41": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        }
+      },
+      "tb_source": "https://www.benchleader.com/models/gpt-6-3-astra",
+      "tb_source_date": "2026-12-11",
+      "rechecked_on": "2026-12-11",
+      "rechecked_source": "https://www.benchleader.com/models/gpt-6-3-astra",
+      "aa_index_cost_usd": null,
+      "aa_index_cost_source": null,
+      "aa_index_cost_date": null,
+      "aa_index_cost_benchmark": null,
+      "aa_index_output_tokens_per_task": 3130,
+      "aa_index_output_tokens_source": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "efficiency_source": null,
+      "efficiency_source_date": null,
+      "efficiency_benchmark": null,
+      "acs_per_million_tokens": null,
+      "fc_per_million_tokens": null,
+      "fc_per_dollar": null,
+      "acs_per_dollar_fc": null,
+      "acs_per_dollar_index": null,
+      "marginal_acs_fc": null,
+      "elasticity_acs_fc": null,
+      "effort_from_fc": null,
+      "delta_cost_fc": null,
+      "delta_acs_fc": null,
+      "sweet_spot_fc": null,
+      "pareto_fc": null,
+      "marginal_acs_index": null,
+      "elasticity_acs_index": null,
+      "effort_from_index": null,
+      "delta_cost_index": null,
+      "delta_acs_index": null,
+      "sweet_spot_index": null,
+      "pareto_index": null
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "effort": "Medium",
+      "fc": 44.8,
+      "accuracy": 60.4,
+      "anti": 50,
+      "hle": 56.2,
+      "tb_41": 60.6,
+      "tb_40": null,
+      "tb": 60.6,
+      "tb_version": "4.1",
+      "r": 67,
+      "acs": 54.21,
+      "elo": null,
+      "lcr": null,
+      "gdp": null,
+      "cost": null,
+      "tokens": null,
+      "approved": null,
+      "source": "https://www.benchleader.com/models/gpt-6-3-astra",
+      "date": "2026-12-11",
+      "release_date": "2026-12-11",
+      "frontier": false,
+      "missing_metrics": [],
+      "metric_updates": {
+        "fc": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "accuracy": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "anti": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "hle": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "tb_41": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        }
+      },
+      "tb_source": "https://www.benchleader.com/models/gpt-6-3-astra",
+      "tb_source_date": "2026-12-11",
+      "rechecked_on": "2026-12-11",
+      "rechecked_source": "https://www.benchleader.com/models/gpt-6-3-astra",
+      "aa_index_cost_usd": null,
+      "aa_index_cost_source": null,
+      "aa_index_cost_date": null,
+      "aa_index_cost_benchmark": null,
+      "aa_index_output_tokens_per_task": 7940,
+      "aa_index_output_tokens_source": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "efficiency_source": null,
+      "efficiency_source_date": null,
+      "efficiency_benchmark": null,
+      "acs_per_million_tokens": null,
+      "fc_per_million_tokens": null,
+      "fc_per_dollar": null,
+      "acs_per_dollar_fc": null,
+      "acs_per_dollar_index": null,
+      "marginal_acs_fc": null,
+      "elasticity_acs_fc": null,
+      "effort_from_fc": null,
+      "delta_cost_fc": null,
+      "delta_acs_fc": null,
+      "sweet_spot_fc": null,
+      "pareto_fc": null,
+      "marginal_acs_index": null,
+      "elasticity_acs_index": null,
+      "effort_from_index": null,
+      "delta_cost_index": null,
+      "delta_acs_index": null,
+      "sweet_spot_index": null,
+      "pareto_index": null
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "effort": "High",
+      "fc": 45,
+      "accuracy": 62.8,
+      "anti": 47,
+      "hle": 66,
+      "tb_41": 64.1,
+      "tb_40": null,
+      "tb": 64.1,
+      "tb_version": "4.1",
+      "r": 68.628,
+      "acs": 57.016999999999996,
+      "elo": null,
+      "lcr": null,
+      "gdp": null,
+      "cost": null,
+      "tokens": null,
+      "approved": null,
+      "source": "https://www.benchleader.com/models/gpt-6-3-astra",
+      "date": "2026-12-11",
+      "release_date": "2026-12-11",
+      "frontier": false,
+      "missing_metrics": [],
+      "metric_updates": {
+        "fc": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "accuracy": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "anti": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "hle": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "tb_41": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        }
+      },
+      "tb_source": "https://www.benchleader.com/models/gpt-6-3-astra",
+      "tb_source_date": "2026-12-11",
+      "rechecked_on": "2026-12-11",
+      "rechecked_source": "https://www.benchleader.com/models/gpt-6-3-astra",
+      "aa_index_cost_usd": null,
+      "aa_index_cost_source": null,
+      "aa_index_cost_date": null,
+      "aa_index_cost_benchmark": null,
+      "aa_index_output_tokens_per_task": 14000,
+      "aa_index_output_tokens_source": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "efficiency_source": null,
+      "efficiency_source_date": null,
+      "efficiency_benchmark": null,
+      "acs_per_million_tokens": null,
+      "fc_per_million_tokens": null,
+      "fc_per_dollar": null,
+      "acs_per_dollar_fc": null,
+      "acs_per_dollar_index": null,
+      "marginal_acs_fc": null,
+      "elasticity_acs_fc": null,
+      "effort_from_fc": null,
+      "delta_cost_fc": null,
+      "delta_acs_fc": null,
+      "sweet_spot_fc": null,
+      "pareto_fc": null,
+      "marginal_acs_index": null,
+      "elasticity_acs_index": null,
+      "effort_from_index": null,
+      "delta_cost_index": null,
+      "delta_acs_index": null,
+      "sweet_spot_index": null,
+      "pareto_index": null
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "effort": "XHigh",
+      "fc": 44.6,
+      "accuracy": 65.2,
+      "anti": 41.8,
+      "hle": 69.1,
+      "tb_41": 66.7,
+      "tb_40": null,
+      "tb": 66.7,
+      "tb_version": "4.1",
+      "r": 70.0488,
+      "acs": 58.0722,
+      "elo": null,
+      "lcr": null,
+      "gdp": null,
+      "cost": null,
+      "tokens": null,
+      "approved": null,
+      "source": "https://www.benchleader.com/models/gpt-6-3-astra",
+      "date": "2026-12-11",
+      "release_date": "2026-12-11",
+      "frontier": false,
+      "missing_metrics": [],
+      "metric_updates": {
+        "fc": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "accuracy": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "anti": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "hle": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "tb_41": {
+          "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-1",
+          "captured_on": "2026-12-11"
+        }
+      },
+      "tb_source": "https://artificialanalysis.ai/evaluations/terminalbench-4-1",
+      "tb_source_date": "2026-12-11",
+      "rechecked_on": "2026-12-11",
+      "rechecked_source": "https://www.benchleader.com/models/gpt-6-3-astra",
+      "aa_index_cost_usd": null,
+      "aa_index_cost_source": null,
+      "aa_index_cost_date": null,
+      "aa_index_cost_benchmark": null,
+      "aa_index_output_tokens_per_task": 20200,
+      "aa_index_output_tokens_source": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "efficiency_source": null,
+      "efficiency_source_date": null,
+      "efficiency_benchmark": null,
+      "acs_per_million_tokens": null,
+      "fc_per_million_tokens": null,
+      "fc_per_dollar": null,
+      "acs_per_dollar_fc": null,
+      "acs_per_dollar_index": null,
+      "marginal_acs_fc": null,
+      "elasticity_acs_fc": null,
+      "effort_from_fc": null,
+      "delta_cost_fc": null,
+      "delta_acs_fc": null,
+      "sweet_spot_fc": null,
+      "pareto_fc": null,
+      "marginal_acs_index": null,
+      "elasticity_acs_index": null,
+      "effort_from_index": null,
+      "delta_cost_index": null,
+      "delta_acs_index": null,
+      "sweet_spot_index": null,
+      "pareto_index": null
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "effort": "Max",
+      "fc": 48.4,
+      "accuracy": 65.4,
+      "anti": 36,
+      "hle": 73.9,
+      "tb_41": 66.2,
+      "tb_40": null,
+      "tb": 66.2,
+      "tb_version": "4.1",
+      "r": 69.552,
+      "acs": 60.56800000000001,
+      "elo": null,
+      "lcr": null,
+      "gdp": null,
+      "cost": 7.78,
+      "tokens": null,
+      "approved": null,
+      "source": "https://www.benchleader.com/models/gpt-6-3-astra",
+      "date": "2026-12-11",
+      "release_date": "2026-12-11",
+      "frontier": false,
+      "missing_metrics": [],
+      "metric_updates": {
+        "fc": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "accuracy": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "anti": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "hle": {
+          "url": "https://www.benchleader.com/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "tb_41": {
+          "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-1",
+          "captured_on": "2026-12-11"
+        },
+        "cost": {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "captured_on": "2026-12-11"
+        },
+        "aa_index_cost_usd": {
+          "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        }
+      },
+      "tb_source": "https://artificialanalysis.ai/evaluations/terminalbench-4-1",
+      "tb_source_date": "2026-12-11",
+      "rechecked_on": "2026-12-11",
+      "rechecked_source": "https://www.benchleader.com/models/gpt-6-3-astra",
+      "aa_index_cost_usd": 6.13,
+      "aa_index_cost_source": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "aa_index_cost_date": "2026-12-11",
+      "aa_index_cost_benchmark": "AA Intelligence Index v5.0.2",
+      "aa_index_output_tokens_per_task": 44600,
+      "aa_index_output_tokens_source": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "efficiency_source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "efficiency_source_date": "2026-12-11",
+      "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0 (132 tasks)",
+      "acs_per_million_tokens": null,
+      "fc_per_million_tokens": null,
+      "fc_per_dollar": 6.221079691516709,
+      "acs_per_dollar_fc": 7.785089974293061,
+      "acs_per_dollar_index": 9.880587275693314,
+      "marginal_acs_fc": null,
+      "elasticity_acs_fc": null,
+      "effort_from_fc": null,
+      "delta_cost_fc": null,
+      "delta_acs_fc": null,
+      "sweet_spot_fc": null,
+      "pareto_fc": 1,
+      "marginal_acs_index": null,
+      "elasticity_acs_index": null,
+      "effort_from_index": null,
+      "delta_cost_index": null,
+      "delta_acs_index": null,
+      "sweet_spot_index": null,
+      "pareto_index": 1
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "effort": "Persistent",
+      "fc": 48.1,
+      "accuracy": 66.23,
+      "anti": 33.66,
+      "hle": 74.6,
+      "tb_41": 63.6,
+      "tb_40": null,
+      "tb": 63.6,
+      "tb_version": "4.1",
+      "r": 70.018994,
+      "acs": 60.4297485,
+      "elo": null,
+      "lcr": null,
+      "gdp": null,
+      "cost": null,
+      "tokens": null,
+      "approved": null,
+      "source": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "date": "2026-12-11",
+      "release_date": "2026-12-11",
+      "frontier": false,
+      "missing_metrics": [],
+      "metric_updates": {
+        "fc": {
+          "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "accuracy": {
+          "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "anti": {
+          "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "hle": {
+          "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "tb_41": {
+          "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        },
+        "aa_index_cost_usd": {
+          "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+          "captured_on": "2026-12-11"
+        }
+      },
+      "tb_source": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "tb_source_date": "2026-12-11",
+      "rechecked_on": "2026-12-11",
+      "rechecked_source": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "aa_index_cost_usd": 18.53,
+      "aa_index_cost_source": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "aa_index_cost_date": "2026-12-11",
+      "aa_index_cost_benchmark": "AA Intelligence Index v5.0.2",
+      "aa_index_output_tokens_per_task": 83500,
+      "aa_index_output_tokens_source": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "efficiency_source": null,
+      "efficiency_source_date": null,
+      "efficiency_benchmark": null,
+      "acs_per_million_tokens": null,
+      "fc_per_million_tokens": null,
+      "fc_per_dollar": null,
+      "acs_per_dollar_fc": null,
+      "acs_per_dollar_index": 3.2611844846195357,
+      "marginal_acs_fc": null,
+      "elasticity_acs_fc": null,
+      "effort_from_fc": null,
+      "delta_cost_fc": null,
+      "delta_acs_fc": null,
+      "sweet_spot_fc": null,
+      "pareto_fc": null,
+      "marginal_acs_index": null,
+      "elasticity_acs_index": null,
+      "effort_from_index": null,
+      "delta_cost_index": null,
+      "delta_acs_index": null,
+      "sweet_spot_index": null,
+      "pareto_index": 0
     }
   ],
   "score_weights": {
@@ -5608,7 +6100,8 @@
     "Gemini 4 Hydrogen": "#a855f7",
     "Claude Fable 5.2": "#16a34a",
     "GPT-6.2 Astra": "#ef4444",
-    "GPT-6.2 Sol": "#a66336"
+    "GPT-6.2 Sol": "#a66336",
+    "GPT-6.3 Astra": "#0ea5e9"
   },
   "watchlist": [],
   "efficiency_policy": {
@@ -5617,7 +6110,7 @@
     "sweet_spot_threshold": 0.95,
     "pareto": "ACS completo, não dominado globalmente por benchmark",
     "marginal": "Esforços observados com cobertura idêntica; divisão apenas com custo crescente",
-    "refresh_scope": "Parcial: 43 configurações rechecadas, 15 medições de tokens atualizadas no ranking ativo, 7 novas configurações (incluindo Muse Ember 1.1 Max). Curadoria: 7 modelos e 22 configurações retirados; 42 modelos e 100 configurações ativos.",
+    "refresh_scope": "Parcial: 43 configurações rechecadas, 15 medições de tokens atualizadas no ranking ativo, 7 novas configurações (incluindo Muse Ember 1.1 Max). Curadoria: 7 modelos e 22 configurações retirados; 42 modelos e 100 configurações ativos. Atualização 11/12/2026: GPT-6.3 Astra (Low a Max e Persistent), 43 modelos e 106 configurações ativas. Persistent não é um degrau de effort; custos e tokens FC faltantes permanecem nulos.",
     "approved": "Requer taxa binária de aprovação publicada",
     "tokens": "Entrada + resposta + raciocínio; cacheável é subconjunto da entrada"
   }
