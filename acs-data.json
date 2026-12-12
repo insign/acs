@@ -6304,9 +6304,8 @@
     "sweet_spot_threshold": 0.95,
     "pareto": "ACS completo, não dominado globalmente por benchmark",
     "marginal": "Esforços observados com cobertura idêntica; divisão apenas com custo crescente",
-    "refresh_scope": "Parcial: 43 configurações rechecadas, 15 medições de tokens atualizadas no ranking ativo, 7 novas configurações (incluindo Muse Ember 1.1 Max). Curadoria: 7 modelos e 22 configurações retirados; 42 modelos e 100 configurações ativos. Atualização 11/12/2026: GPT-6.3 Astra (Low a Max e Persistent), 43 modelos e 106 configurações ativas. Persistent não é um degrau de effort; custos e tokens FC faltantes permanecem nulos.",
+    "refresh_scope": "Parcial: 43 configurações rechecadas, 15 medições de tokens atualizadas no ranking ativo, 7 novas configurações (incluindo Muse Ember 1.1 Max). Curadoria: 7 modelos e 22 configurações retirados; 42 modelos e 100 configurações ativos. Atualização 11/12/2026: GPT-6.3 Astra (Low a Max e Persistent), 43 modelos e 106 configurações ativas. Persistent não é um degrau de effort; custos e tokens FC faltantes permanecem nulos. Atualização 12/12/2026: Beam 1.0 e Gemini 3.5 Flash-Lite; effort não informado; 45 modelos e 108 configurações ativas.",
     "approved": "Requer taxa binária de aprovação publicada",
-    "tokens": "Entrada + resposta + raciocínio; cacheável é subconjunto da entrada",
-    "scope": " Atualização 12/12/2026: Beam 1.0 e Gemini 3.5 Flash-Lite; effort não informado; 45 modelos e 108 configurações ativas."
+    "tokens": "Entrada + resposta + raciocínio; cacheável é subconjunto da entrada"
   }
 }
