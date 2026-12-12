@@ -1,6 +1,6 @@
 {
   "version": "ACS v1.8",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "records": [
     {
       "fc": 15.8,
@@ -6086,6 +6086,198 @@
       "delta_acs_index": null,
       "sweet_spot_index": null,
       "pareto_index": 0
+    },
+    {
+      "model": "Beam 1.0",
+      "lab": "Reflection",
+      "effort": "Não informado",
+      "fc": 5.1,
+      "accuracy": 30.7,
+      "anti": 59,
+      "hle": 12.8,
+      "tb_41": 3,
+      "tb_40": 3,
+      "tb": 3,
+      "tb_version": "4.1",
+      "r": 44.32900000000001,
+      "acs": 16.237250000000003,
+      "elo": 1177,
+      "lcr": 78,
+      "gdp": null,
+      "cost": 0.296,
+      "tokens": null,
+      "approved": null,
+      "source": "https://www.benchleader.com/models/reflection-beam",
+      "date": "2026-12-12",
+      "release_date": "2026-10-05",
+      "frontier": false,
+      "missing_metrics": [],
+      "metric_updates": {
+        "fc": {
+          "url": "https://www.benchleader.com/models/reflection-beam",
+          "captured_on": "2026-12-12"
+        },
+        "accuracy": {
+          "url": "https://www.benchleader.com/models/reflection-beam",
+          "captured_on": "2026-12-12"
+        },
+        "anti": {
+          "url": "https://www.benchleader.com/models/reflection-beam",
+          "captured_on": "2026-12-12"
+        },
+        "hle": {
+          "url": "https://www.benchleader.com/models/reflection-beam",
+          "captured_on": "2026-12-12"
+        },
+        "tb_41": {
+          "url": "https://www.benchleader.com/models/reflection-beam",
+          "captured_on": "2026-12-12"
+        },
+        "tb_40": {
+          "url": "https://www.benchleader.com/models/reflection-beam",
+          "captured_on": "2026-12-12"
+        },
+        "aa_index_cost_usd": {
+          "url": "https://www.benchleader.com/models/reflection-beam",
+          "captured_on": "2026-12-12"
+        },
+        "lcr": {
+          "url": "https://www.benchleader.com/models/reflection-beam",
+          "captured_on": "2026-12-12"
+        },
+        "elo": {
+          "url": "https://www.benchleader.com/models/reflection-beam",
+          "captured_on": "2026-12-12"
+        },
+        "cost": {
+          "url": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+          "captured_on": "2026-12-12"
+        }
+      },
+      "tb_source": "https://www.benchleader.com/models/reflection-beam",
+      "tb_source_date": "2026-12-12",
+      "rechecked_on": "2026-12-12",
+      "rechecked_source": "https://www.benchleader.com/models/reflection-beam",
+      "aa_index_cost_usd": 0.284,
+      "aa_index_cost_source": "https://www.benchleader.com/models/reflection-beam",
+      "aa_index_cost_date": "2026-12-12",
+      "aa_index_cost_benchmark": "AA Intelligence Index v5.0.2",
+      "efficiency_source": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+      "efficiency_source_date": "2026-12-12",
+      "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0 (132 tasks)",
+      "acs_per_million_tokens": null,
+      "fc_per_million_tokens": null,
+      "fc_per_dollar": 17.22972972972973,
+      "acs_per_dollar_fc": 54.85557432432434,
+      "acs_per_dollar_index": 57.173415492957766,
+      "marginal_acs_fc": null,
+      "elasticity_acs_fc": null,
+      "effort_from_fc": null,
+      "delta_cost_fc": null,
+      "delta_acs_fc": null,
+      "sweet_spot_fc": null,
+      "pareto_fc": 0,
+      "marginal_acs_index": null,
+      "elasticity_acs_index": null,
+      "effort_from_index": null,
+      "delta_cost_index": null,
+      "delta_acs_index": null,
+      "sweet_spot_index": null,
+      "pareto_index": 0
+    },
+    {
+      "model": "Gemini 3.5 Flash-Lite",
+      "lab": "Google",
+      "effort": "Não informado",
+      "fc": 6,
+      "accuracy": 26.5,
+      "anti": 73.3,
+      "hle": 9.9,
+      "tb_41": 1,
+      "tb_40": 1,
+      "tb": 1,
+      "tb_version": "4.1",
+      "r": 44.458499999999994,
+      "acs": 15.894625,
+      "elo": 998,
+      "lcr": 76,
+      "gdp": null,
+      "cost": null,
+      "tokens": null,
+      "approved": null,
+      "source": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
+      "date": "2026-12-12",
+      "release_date": "2026-07-21",
+      "frontier": false,
+      "missing_metrics": [],
+      "metric_updates": {
+        "fc": {
+          "url": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
+          "captured_on": "2026-12-12"
+        },
+        "accuracy": {
+          "url": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
+          "captured_on": "2026-12-12"
+        },
+        "anti": {
+          "url": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
+          "captured_on": "2026-12-12"
+        },
+        "hle": {
+          "url": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
+          "captured_on": "2026-12-12"
+        },
+        "tb_41": {
+          "url": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
+          "captured_on": "2026-12-12"
+        },
+        "tb_40": {
+          "url": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
+          "captured_on": "2026-12-12"
+        },
+        "aa_index_cost_usd": {
+          "url": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
+          "captured_on": "2026-12-12"
+        },
+        "lcr": {
+          "url": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
+          "captured_on": "2026-12-12"
+        },
+        "elo": {
+          "url": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
+          "captured_on": "2026-12-12"
+        }
+      },
+      "tb_source": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
+      "tb_source_date": "2026-12-12",
+      "rechecked_on": "2026-12-12",
+      "rechecked_source": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
+      "aa_index_cost_usd": 0.693,
+      "aa_index_cost_source": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
+      "aa_index_cost_date": "2026-12-12",
+      "aa_index_cost_benchmark": "AA Intelligence Index v5.0.2",
+      "efficiency_source": null,
+      "efficiency_source_date": null,
+      "efficiency_benchmark": null,
+      "acs_per_million_tokens": null,
+      "fc_per_million_tokens": null,
+      "fc_per_dollar": null,
+      "acs_per_dollar_fc": null,
+      "acs_per_dollar_index": 22.93596681096681,
+      "marginal_acs_fc": null,
+      "elasticity_acs_fc": null,
+      "effort_from_fc": null,
+      "delta_cost_fc": null,
+      "delta_acs_fc": null,
+      "sweet_spot_fc": null,
+      "pareto_fc": null,
+      "marginal_acs_index": null,
+      "elasticity_acs_index": null,
+      "effort_from_index": null,
+      "delta_cost_index": null,
+      "delta_acs_index": null,
+      "sweet_spot_index": null,
+      "pareto_index": 0
     }
   ],
   "score_weights": {
@@ -6101,7 +6293,9 @@
     "Claude Fable 5.2": "#16a34a",
     "GPT-6.2 Astra": "#ef4444",
     "GPT-6.2 Sol": "#a66336",
-    "GPT-6.3 Astra": "#0ea5e9"
+    "GPT-6.3 Astra": "#0ea5e9",
+    "Beam 1.0": "#64748b",
+    "Gemini 3.5 Flash-Lite": "#4285f4"
   },
   "watchlist": [],
   "efficiency_policy": {
@@ -6112,6 +6306,7 @@
     "marginal": "Esforços observados com cobertura idêntica; divisão apenas com custo crescente",
     "refresh_scope": "Parcial: 43 configurações rechecadas, 15 medições de tokens atualizadas no ranking ativo, 7 novas configurações (incluindo Muse Ember 1.1 Max). Curadoria: 7 modelos e 22 configurações retirados; 42 modelos e 100 configurações ativos. Atualização 11/12/2026: GPT-6.3 Astra (Low a Max e Persistent), 43 modelos e 106 configurações ativas. Persistent não é um degrau de effort; custos e tokens FC faltantes permanecem nulos.",
     "approved": "Requer taxa binária de aprovação publicada",
-    "tokens": "Entrada + resposta + raciocínio; cacheável é subconjunto da entrada"
+    "tokens": "Entrada + resposta + raciocínio; cacheável é subconjunto da entrada",
+    "scope": " Atualização 12/12/2026: Beam 1.0 e Gemini 3.5 Flash-Lite; effort não informado; 45 modelos e 108 configurações ativas."
   }
 }
