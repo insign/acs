@@ -1251,7 +1251,7 @@
           );
         });
 
-        const scoreGroups = [["ACS",["acs","fc","r","hle","tb","accuracy","anti"]],["Personality",["personality","faithfulness","ps_expressiveness","ps_transparency","ps_informativeness","ps_organization","ps_anti_slop","ps_warmth","ps_imagination","ps_conviction","personality_balance"]],["Compreensão documental",["gdp_pdf","mlcr","gdp_pdf_mean","lcr","gdp_pdf_surge","harvey_lab_aa"]],["Economia e eficiência",["tokens","cost","acs_per_dollar_fc","aa_index_cost_usd","acs_per_dollar_index"]]];
+        const scoreGroups = [["ACS",["acs","fc","r","hle","tb","accuracy","anti"]],["Personality",["personality","faithfulness","ps_expressiveness","ps_transparency","ps_informativeness","ps_organization","ps_anti_slop","ps_warmth","ps_imagination","ps_conviction","personality_balance"]],["Personality · AA original",["aa_ps_expressiveness","aa_ps_transparency","aa_ps_informativeness","aa_ps_organization","aa_ps_slop","aa_ps_warmth","aa_ps_imagination","aa_ps_conviction"]],["Compreensão documental",["gdp_pdf","mlcr","gdp_pdf_mean","lcr","gdp_pdf_surge","harvey_lab_aa"]],["Economia e eficiência",["tokens","cost","acs_per_dollar_fc","aa_index_cost_usd","acs_per_dollar_index"]]];
         const metricOptions = computed(() => scoreGroups.flatMap(([label, keys]) => [
           { label, value: '__group_' + keys[0], disable: true, group: true },
           ...keys.map(value => ({ value, label: info.value[value] }))
