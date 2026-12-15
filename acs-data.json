@@ -431,7 +431,74 @@
       "gdp_pdf_surge": 48.8,
       "harvey_lab_aa": 4.2,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 92.1,
+        "expressiveness": 89.4,
+        "organization": 84.2,
+        "informativeness": 92.1,
+        "warmth": 84.2,
+        "conviction": 65.7,
+        "imagination": 94.7,
+        "slop": 31.4
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": 33.4,
@@ -823,7 +890,50 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 64.4,
+        "organization": 31.4,
+        "warmth": 45.9,
+        "imagination": 36.6,
+        "slop": 15.5
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": 1.6,
@@ -1238,7 +1348,66 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": 3.3,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 63,
+        "expressiveness": 35.3,
+        "organization": 41.9,
+        "informativeness": 30,
+        "warmth": 41.9,
+        "conviction": 44.6,
+        "slop": 16.8
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": 7.1,
@@ -1601,7 +1770,74 @@
       "gdp_pdf_surge": 51.2,
       "harvey_lab_aa": 2.8,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 97.4,
+        "expressiveness": 73.6,
+        "organization": 82.8,
+        "informativeness": 84.2,
+        "warmth": 72.3,
+        "conviction": 51.2,
+        "imagination": 88.1,
+        "slop": 30
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": 8,
@@ -2054,7 +2290,74 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": 0.6,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 78.9,
+        "expressiveness": 77.6,
+        "organization": 52.5,
+        "informativeness": 77.6,
+        "warmth": 71,
+        "conviction": 60.4,
+        "imagination": 65.7,
+        "slop": 23.4
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": 21.8,
@@ -2286,7 +2589,74 @@
       "gdp_pdf_surge": 48.8,
       "harvey_lab_aa": 9.4,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 67,
+        "expressiveness": 74.9,
+        "organization": 43.2,
+        "informativeness": 47.2,
+        "warmth": 36.6,
+        "conviction": 80.2,
+        "imagination": 26.1,
+        "slop": 22.1
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        }
+      }
     },
     {
       "fc": 8.1,
@@ -2506,7 +2876,58 @@
       "gdp_pdf_surge": 44.2,
       "harvey_lab_aa": 0,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "expressiveness": 76.2,
+        "organization": 78.9,
+        "informativeness": 81.5,
+        "warmth": 57.8,
+        "conviction": 90.8,
+        "imagination": 30
+      },
+      "aa_personality_index_sources": {
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "High"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "High"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "High"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "High"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "High"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "High"
+        }
+      }
     },
     {
       "fc": 28.2,
@@ -2588,7 +3009,74 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 89.4,
+        "expressiveness": 51.2,
+        "organization": 92.1,
+        "informativeness": 73.6,
+        "warmth": 22.1,
+        "conviction": 93.4,
+        "imagination": 28.7,
+        "slop": 47.2
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": 20.8,
@@ -2893,7 +3381,74 @@
       "gdp_pdf_surge": 36.6,
       "harvey_lab_aa": 0.3,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 81.5,
+        "expressiveness": 96,
+        "organization": 40.6,
+        "informativeness": 65.7,
+        "warmth": 89.4,
+        "conviction": 89.4,
+        "imagination": 93.4,
+        "slop": 38
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": 23.4,
@@ -3104,7 +3659,66 @@
       "gdp_pdf_surge": 53,
       "harvey_lab_aa": 8.9,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 44.6,
+        "expressiveness": 71,
+        "organization": 72.3,
+        "informativeness": 98.7,
+        "warmth": 96,
+        "conviction": 82.8,
+        "imagination": 97.4
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": 13.3,
@@ -3228,7 +3842,66 @@
       },
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 40.6,
+        "expressiveness": 68.3,
+        "organization": 22.1,
+        "informativeness": 40.6,
+        "warmth": 86.8,
+        "imagination": 77.6,
+        "slop": 51.2
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "High"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "High"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "High"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "High"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "High"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "High"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "High"
+        }
+      }
     },
     {
       "fc": 13.6,
@@ -3363,7 +4036,58 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 48.5,
+        "organization": 45.9,
+        "informativeness": 35.3,
+        "warmth": 60.4,
+        "imagination": 76.2,
+        "slop": 65.7
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        }
+      }
     },
     {
       "fc": null,
@@ -4235,7 +4959,74 @@
       "gdp_pdf_surge": 51.8,
       "harvey_lab_aa": 7.2,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 82.8,
+        "expressiveness": 81.5,
+        "organization": 64.4,
+        "informativeness": 59.1,
+        "warmth": 81.5,
+        "conviction": 71,
+        "imagination": 71,
+        "slop": 18.2
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": 12,
@@ -4306,7 +5097,66 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 41.9,
+        "organization": 97.4,
+        "informativeness": 57.8,
+        "warmth": 39.3,
+        "conviction": 56.4,
+        "imagination": 34,
+        "slop": 55.1
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        }
+      }
     },
     {
       "fc": 25.4,
@@ -4371,7 +5221,50 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 69.6,
+        "warmth": 20.8,
+        "conviction": 32.7,
+        "imagination": 35.3,
+        "slop": 48.5
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        }
+      }
     },
     {
       "fc": 32.6629292929293,
@@ -4457,7 +5350,18 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": 2.2,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "conviction": 73.6
+      },
+      "aa_personality_index_sources": {
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Low"
+        }
+      }
     },
     {
       "fc": 46.559797979798,
@@ -4543,7 +5447,18 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": 8.1,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "slop": 1
+      },
+      "aa_personality_index_sources": {
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Medium"
+        }
+      }
     },
     {
       "fc": 47.1319444444444,
@@ -4724,7 +5639,26 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": 12.8,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "organization": 26.1,
+        "warmth": 67
+      },
+      "aa_personality_index_sources": {
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        }
+      }
     },
     {
       "fc": 45.3801767676768,
@@ -4829,7 +5763,34 @@
       "gdp_pdf_surge": 49.2,
       "harvey_lab_aa": 15,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 38,
+        "expressiveness": 63,
+        "imagination": 61.7
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": 31.3682323232323,
@@ -4915,7 +5876,18 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": 3.1,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "conviction": 78.9
+      },
+      "aa_personality_index_sources": {
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Low"
+        }
+      }
     },
     {
       "fc": 41.3984848484848,
@@ -5001,7 +5973,26 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": 5,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "expressiveness": 55.1,
+        "organization": 48.5
+      },
+      "aa_personality_index_sources": {
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Medium"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Medium"
+        }
+      }
     },
     {
       "fc": 40.224898989898996,
@@ -5180,7 +6171,26 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": 6.1,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "warmth": 59.1,
+        "slop": 7.6
+      },
+      "aa_personality_index_sources": {
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        }
+      }
     },
     {
       "fc": 44.3797727272727,
@@ -5287,7 +6297,34 @@
       "gdp_pdf_surge": 48.8,
       "harvey_lab_aa": 11.1,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 56.4,
+        "informativeness": 36.6,
+        "imagination": 57.8
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": 9.3,
@@ -5627,7 +6664,74 @@
       "gdp_pdf_surge": 54.2,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 53.8,
+        "expressiveness": 80.2,
+        "organization": 57.8,
+        "informativeness": 89.4,
+        "warmth": 74.9,
+        "conviction": 43.2,
+        "imagination": 60.4,
+        "slop": 67
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        }
+      }
     },
     {
       "fc": 26.9,
@@ -5975,7 +7079,74 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": 5.8,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 59.1,
+        "expressiveness": 90.8,
+        "organization": 76.2,
+        "informativeness": 86.8,
+        "warmth": 88.1,
+        "conviction": 35.3,
+        "imagination": 81.5,
+        "slop": 71
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        }
+      }
     },
     {
       "fc": 26.4,
@@ -6127,7 +7298,74 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": 0.8,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 73.6,
+        "expressiveness": 93.4,
+        "organization": 51.2,
+        "informativeness": 67,
+        "warmth": 85.5,
+        "conviction": 81.5,
+        "imagination": 84.2,
+        "slop": 40.6
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": 6.1,
@@ -6381,7 +7619,74 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 53,
+        "expressiveness": 36.9,
+        "organization": 95.1,
+        "informativeness": 49.3,
+        "warmth": 31.9,
+        "conviction": 70.3,
+        "imagination": 40.6,
+        "slop": 41.8
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        }
+      }
     },
     {
       "fc": 31.2,
@@ -6446,7 +7751,74 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 86.8,
+        "expressiveness": 94.7,
+        "organization": 86.8,
+        "informativeness": 90.8,
+        "warmth": 100,
+        "conviction": 88.1,
+        "imagination": 92.1,
+        "slop": 56.4
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        }
+      }
     },
     {
       "fc": 22,
@@ -6712,7 +8084,50 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "organization": 35.3,
+        "informativeness": 32.7,
+        "warmth": 38,
+        "imagination": 63,
+        "slop": 69.6
+      },
+      "aa_personality_index_sources": {
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        }
+      }
     },
     {
       "fc": 15.1,
@@ -6777,7 +8192,26 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 26.1,
+        "slop": 49.8
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Não informado"
+        }
+      }
     },
     {
       "fc": 22.6,
@@ -6921,7 +8355,66 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 55.1,
+        "expressiveness": 59.1,
+        "organization": 44.6,
+        "informativeness": 85.5,
+        "warmth": 92.1,
+        "conviction": 30,
+        "imagination": 96
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        }
+      }
     },
     {
       "model": "GLM 5.4",
@@ -7051,7 +8544,74 @@
       "gdp_pdf_surge": 41.4,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 80.2,
+        "expressiveness": 91.3,
+        "organization": 44.3,
+        "informativeness": 59.2,
+        "warmth": 87.6,
+        "conviction": 79,
+        "imagination": 81.4,
+        "slop": 44.3
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        }
+      }
     },
     {
       "model": "MiniMax M4",
@@ -7171,7 +8731,66 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 85,
+        "expressiveness": 37.3,
+        "organization": 93.7,
+        "informativeness": 63.7,
+        "conviction": 58.6,
+        "imagination": 22.3,
+        "slop": 33.6
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": 20,
@@ -9219,7 +10838,66 @@
       "pareto_index": 0,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "transparency": 94.9,
+        "expressiveness": 94.9,
+        "informativeness": 75.9,
+        "warmth": 81,
+        "conviction": 93.7,
+        "imagination": 94.9,
+        "slop": 34
+      },
+      "aa_personality_index_sources": {
+        "transparency": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "conviction": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis (Phaseo mirror)",
+          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+          "retrieved": "2026-12-15",
+          "snapshot": "2026-12-08",
+          "effort": "XHigh"
+        }
+      }
     },
     {
       "model": "DeepSeek V4.1 Flash-1214",
@@ -9411,7 +11089,10 @@
       "lcr": 59,
       "faithfulness": 17,
       "personality_traits_complete": 0,
-      "personality_complete": 0
+      "personality_complete": 0,
+      "aa_personality_index_values": 197,
+      "aa_personality_index_configurations": 34,
+      "aa_personality_indexes_complete": 13
     },
     "sources": {
       "traits": "https://artificialanalysis.ai/evaluations/aa-personalitybench/traits",
@@ -9420,8 +11101,9 @@
       "harvey": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
       "harvey_mirror": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
       "mlcr": "https://www.benchleader.com/benchmarks/aa_mlcr",
-      "lcr": "https://www.benchleader.com/benchmarks/aa_lcr"
+      "lcr": "https://www.benchleader.com/benchmarks/aa_lcr",
+      "indexes_mirror": "https://phaseo.app/benchmarks/aa-personalitybench-transparency"
     },
-    "collection_note": "Partial: public PersonalityBench charts do not expose numeric per-model trait percentiles in retrieved text; no full trait dataset acquired. Existing MLCR and LCR retained, exact-key Harvey matches collected, GPT-6.3 Astra Max MLCR added. Harvey uses headline gated all-pass, not raw criterion pass. DeepSeek unversioned, retired models and ambiguous model variants excluded. No effort imputation. Full PS requires all 30 traits and all three Faithfulness inputs."
+    "collection_note": "Partial: public PersonalityBench charts do not expose numeric per-model trait percentiles in retrieved text; no full trait dataset acquired. Existing MLCR and LCR retained, exact-key Harvey matches collected, GPT-6.3 Astra Max MLCR added. Harvey uses headline gated all-pass, not raw criterion pass. DeepSeek unversioned, retired models and ambiguous model variants excluded. No effort imputation. Full PS requires all 30 traits and all three Faithfulness inputs. Official AA aggregate indexes: partial Phaseo mirror snapshot 2026-12-08, best effort per index, exact matched model/effort only; kept separately from custom trait-derived groups. No raw traits inferred from indexes."
   }
 }
