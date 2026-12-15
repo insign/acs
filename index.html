@@ -517,7 +517,14 @@
                     map-options
                     options-dense
                     @update:model-value="onMetricChange"
-                  />
+                  >
+                    <template v-slot:option="scope">
+                      <q-item-label v-if="scope.opt.group" header class="q-py-sm text-weight-bold">{{ scope.opt.label }}</q-item-label>
+                      <q-item v-else v-bind="scope.itemProps">
+                        <q-item-section>{{ scope.opt.label }}</q-item-section>
+                      </q-item>
+                    </template>
+                  </q-select>
                 </div>
 
                 <div class="col-6 col-md-3">
@@ -1187,9 +1194,11 @@
           );
         });
 
-        const metricOptions = computed(() =>
-          Object.entries(info.value).filter(([value]) => value !== 'source').map(([value, label]) => ({ label, value }))
-        );
+        const scoreGroups = [["Qualidade",["acs","fc","r","hle","tb","accuracy","anti"]],["Compreensão documental",["gdp_pdf","mlcr","gdp_pdf_mean","lcr","gdp_pdf_surge"]],["Economia e eficiência",["tokens","cost","acs_per_dollar_fc","aa_index_cost_usd","acs_per_dollar_index"]]];
+        const metricOptions = computed(() => scoreGroups.flatMap(([label, keys]) => [
+          { label, value: '__group_' + keys[0], disable: true, group: true },
+          ...keys.map(value => ({ value, label: info.value[value] }))
+        ]));
 
         const xMetricOptions = computed(() => [
           { label: 'Custo FC / tarefa', value: 'cost' },
@@ -1578,7 +1587,7 @@
           }
           if (!saved || typeof saved !== 'object') return;
 
-          const validMetrics = new Set(metricOptions.value.map((m) => m.value));
+          const validMetrics = new Set(metricOptions.value.filter(m => !m.disable).map(m => m.value));
           const validLabs = new Set(allLabOptions.value);
           const validModels = new Set(allModelOptions.value);
           const validEfforts = new Set(allEffortOptions.value);
