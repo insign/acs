@@ -1448,16 +1448,13 @@
               .filter((r) => r.model === m)
               .sort((a, b) => EFFORT_ORDER.indexOf(a.effort) - EFFORT_ORDER.indexOf(b.effort));
 
+            // Connect consecutive measured, visible efforts even if the global axis has gaps.
+            // Missing efforts keep their axis spacing but never create synthetic points.
             if (state.mode === 'effort' && rr.length > 1) {
-              let seg = [];
-              for (let i = 0; i < rr.length; i++) {
-                if (i && efforts.indexOf(rr[i].effort) - efforts.indexOf(rr[i - 1].effort) > 1) {
-                  if (seg.length > 1) polylines.push({ color: colors[m], points: seg.join(' ') });
-                  seg = [];
-                }
-                seg.push(`${X(rr[i])},${Y(rr[i][k])}`);
-              }
-              if (seg.length > 1) polylines.push({ color: colors[m], points: seg.join(' ') });
+              polylines.push({
+                color: colors[m],
+                points: rr.map((r) => `${X(r)},${Y(r[k])}`).join(' ')
+              });
             }
 
             for (const r of rr) {
