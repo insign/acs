@@ -8206,6 +8206,390 @@
       "gdp_pdf": 13.6,
       "gdp_pdf_mean": 64,
       "gdp_pdf_surge": null
+    },
+    {
+      "model": "Qwen4-35B-A3B",
+      "lab": "Alibaba",
+      "effort": "Sem raciocínio",
+      "fc": 7.4,
+      "accuracy": 17.2,
+      "anti": 49.4,
+      "hle": 5.9,
+      "tb_41": 0.5,
+      "tb_40": null,
+      "tb": 0.5,
+      "tb_version": "4.1",
+      "r": 30.8344,
+      "acs": 12.2686,
+      "elo": null,
+      "lcr": null,
+      "gdp": null,
+      "cost": null,
+      "tokens": null,
+      "approved": null,
+      "source": "https://www.benchleader.com/models/qwen4-35b-a3b",
+      "date": "2026-12-15",
+      "release_date": "2026-12-04",
+      "frontier": false,
+      "missing_metrics": [],
+      "metric_updates": {
+        "fc": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "accuracy": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "anti": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "hle": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "tb_41": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "aa_index_cost_usd": {
+          "url": "https://aistats.jonathanrreed.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "gdp_pdf": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf (AA) all-pass rate"
+        }
+      },
+      "tb_source": "https://www.benchleader.com/models/qwen4-35b-a3b",
+      "tb_source_date": "2026-12-15",
+      "rechecked_on": "2026-12-15",
+      "rechecked_source": "https://www.benchleader.com/models/qwen4-35b-a3b",
+      "aa_index_cost_usd": 0.65,
+      "aa_index_cost_source": "https://aistats.jonathanrreed.com/models/qwen4-35b-a3b",
+      "aa_index_cost_date": "2026-12-15",
+      "aa_index_cost_benchmark": "AA Intelligence Index v5.0.2",
+      "efficiency_source": null,
+      "efficiency_source_date": null,
+      "efficiency_benchmark": null,
+      "acs_per_million_tokens": null,
+      "fc_per_million_tokens": null,
+      "fc_per_dollar": null,
+      "acs_per_dollar_fc": null,
+      "acs_per_dollar_index": 18.87476923076923,
+      "mlcr": null,
+      "gdp_pdf": 4.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null,
+      "marginal_acs_fc": null,
+      "elasticity_acs_fc": null,
+      "effort_from_fc": null,
+      "delta_cost_fc": null,
+      "delta_acs_fc": null,
+      "sweet_spot_fc": null,
+      "pareto_fc": null,
+      "marginal_acs_index": null,
+      "elasticity_acs_index": null,
+      "effort_from_index": null,
+      "delta_cost_index": null,
+      "delta_acs_index": null,
+      "sweet_spot_index": 0,
+      "pareto_index": 0
+    },
+    {
+      "model": "Qwen4-35B-A3B",
+      "lab": "Alibaba",
+      "effort": "Low",
+      "fc": 16.9,
+      "accuracy": 18.5,
+      "anti": 79.4,
+      "hle": 10.2,
+      "tb_41": 11.6,
+      "tb_40": null,
+      "tb": 11.6,
+      "tb_version": "4.1",
+      "r": 40.07033333333333,
+      "acs": 20.82258333333333,
+      "elo": null,
+      "lcr": null,
+      "gdp": null,
+      "cost": null,
+      "tokens": null,
+      "approved": null,
+      "source": "https://www.benchleader.com/models/qwen4-35b-a3b",
+      "date": "2026-12-15",
+      "release_date": "2026-12-04",
+      "frontier": false,
+      "missing_metrics": [],
+      "metric_updates": {
+        "fc": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "accuracy": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "anti": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "hle": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "tb_41": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "aa_index_cost_usd": {
+          "url": "https://aistats.jonathanrreed.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "gdp_pdf": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf (AA) all-pass rate"
+        }
+      },
+      "tb_source": "https://www.benchleader.com/models/qwen4-35b-a3b",
+      "tb_source_date": "2026-12-15",
+      "rechecked_on": "2026-12-15",
+      "rechecked_source": "https://www.benchleader.com/models/qwen4-35b-a3b",
+      "aa_index_cost_usd": 0.39,
+      "aa_index_cost_source": "https://aistats.jonathanrreed.com/models/qwen4-35b-a3b",
+      "aa_index_cost_date": "2026-12-15",
+      "aa_index_cost_benchmark": "AA Intelligence Index v5.0.2",
+      "efficiency_source": null,
+      "efficiency_source_date": null,
+      "efficiency_benchmark": null,
+      "acs_per_million_tokens": null,
+      "fc_per_million_tokens": null,
+      "fc_per_dollar": null,
+      "acs_per_dollar_fc": null,
+      "acs_per_dollar_index": 53.39123931623931,
+      "mlcr": null,
+      "gdp_pdf": 11,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null,
+      "marginal_acs_fc": null,
+      "elasticity_acs_fc": null,
+      "effort_from_fc": null,
+      "delta_cost_fc": null,
+      "delta_acs_fc": null,
+      "sweet_spot_fc": null,
+      "pareto_fc": null,
+      "marginal_acs_index": null,
+      "elasticity_acs_index": null,
+      "effort_from_index": "Sem raciocínio",
+      "delta_cost_index": -0.26,
+      "delta_acs_index": 8.553983333333331,
+      "sweet_spot_index": 1,
+      "pareto_index": 0
+    },
+    {
+      "model": "Qwen4-35B-A3B",
+      "lab": "Alibaba",
+      "effort": "High",
+      "fc": 15.9,
+      "accuracy": 19.3,
+      "anti": 80.1,
+      "hle": 9.9,
+      "tb_41": 11.1,
+      "tb_40": null,
+      "tb": 11.1,
+      "tb_version": "4.1",
+      "r": 40.8469,
+      "acs": 20.456725,
+      "elo": null,
+      "lcr": null,
+      "gdp": null,
+      "cost": null,
+      "tokens": null,
+      "approved": null,
+      "source": "https://www.benchleader.com/models/qwen4-35b-a3b",
+      "date": "2026-12-15",
+      "release_date": "2026-12-04",
+      "frontier": false,
+      "missing_metrics": [],
+      "metric_updates": {
+        "fc": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "accuracy": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "anti": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "hle": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "tb_41": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "aa_index_cost_usd": {
+          "url": "https://aistats.jonathanrreed.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "gdp_pdf": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf (AA) all-pass rate"
+        }
+      },
+      "tb_source": "https://www.benchleader.com/models/qwen4-35b-a3b",
+      "tb_source_date": "2026-12-15",
+      "rechecked_on": "2026-12-15",
+      "rechecked_source": "https://www.benchleader.com/models/qwen4-35b-a3b",
+      "aa_index_cost_usd": 0.41,
+      "aa_index_cost_source": "https://aistats.jonathanrreed.com/models/qwen4-35b-a3b",
+      "aa_index_cost_date": "2026-12-15",
+      "aa_index_cost_benchmark": "AA Intelligence Index v5.0.2",
+      "efficiency_source": null,
+      "efficiency_source_date": null,
+      "efficiency_benchmark": null,
+      "acs_per_million_tokens": null,
+      "fc_per_million_tokens": null,
+      "fc_per_dollar": null,
+      "acs_per_dollar_fc": null,
+      "acs_per_dollar_index": 49.89445121951219,
+      "mlcr": null,
+      "gdp_pdf": 13.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null,
+      "marginal_acs_fc": null,
+      "elasticity_acs_fc": null,
+      "effort_from_fc": null,
+      "delta_cost_fc": null,
+      "delta_acs_fc": null,
+      "sweet_spot_fc": null,
+      "pareto_fc": null,
+      "marginal_acs_index": -18.292916666666628,
+      "elasticity_acs_index": -0.34262019201908117,
+      "effort_from_index": "Low",
+      "delta_cost_index": 0.019999999999999962,
+      "delta_acs_index": -0.36585833333333184,
+      "sweet_spot_index": 0,
+      "pareto_index": 0
+    },
+    {
+      "model": "Qwen4-35B-A3B",
+      "lab": "Alibaba",
+      "effort": "XHigh",
+      "fc": 16.1,
+      "accuracy": 18.93,
+      "anti": 79.56,
+      "hle": 11.1,
+      "tb_41": 21.2,
+      "tb_40": null,
+      "tb": 21.2,
+      "tb_version": "4.1",
+      "r": 40.429764000000006,
+      "acs": 21.692441000000002,
+      "elo": null,
+      "lcr": null,
+      "gdp": null,
+      "cost": 0.547,
+      "tokens": null,
+      "approved": null,
+      "source": "https://www.benchleader.com/models/qwen4-35b-a3b",
+      "date": "2026-12-15",
+      "release_date": "2026-12-04",
+      "frontier": false,
+      "missing_metrics": [],
+      "metric_updates": {
+        "fc": {
+          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "accuracy": {
+          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "anti": {
+          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "hle": {
+          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "tb_41": {
+          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "aa_index_cost_usd": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15"
+        },
+        "gdp_pdf": {
+          "url": "https://www.benchleader.com/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "mlcr": {
+          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "MLCR-AA pass rate"
+        },
+        "cost": {
+          "url": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+          "captured_on": "2026-12-15"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
+        }
+      },
+      "tb_source": "https://www.benchleader.com/models/qwen4-35b-a3b",
+      "tb_source_date": "2026-12-15",
+      "rechecked_on": "2026-12-15",
+      "rechecked_source": "https://www.benchleader.com/models/qwen4-35b-a3b",
+      "aa_index_cost_usd": 0.552,
+      "aa_index_cost_source": "https://www.benchleader.com/models/qwen4-35b-a3b",
+      "aa_index_cost_date": "2026-12-15",
+      "aa_index_cost_benchmark": "AA Intelligence Index v5.0.2",
+      "efficiency_source": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+      "efficiency_source_date": "2026-12-15",
+      "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0",
+      "acs_per_million_tokens": null,
+      "fc_per_million_tokens": null,
+      "fc_per_dollar": 29.433272394881172,
+      "acs_per_dollar_fc": 39.657113345521026,
+      "acs_per_dollar_index": 39.29790036231884,
+      "mlcr": 5.6,
+      "gdp_pdf": 15.6,
+      "gdp_pdf_mean": 70.2,
+      "gdp_pdf_surge": null,
+      "marginal_acs_fc": null,
+      "elasticity_acs_fc": null,
+      "effort_from_fc": null,
+      "delta_cost_fc": null,
+      "delta_acs_fc": null,
+      "sweet_spot_fc": null,
+      "pareto_fc": 0,
+      "marginal_acs_index": 8.702225352112697,
+      "elasticity_acs_index": 0.1744126879725961,
+      "effort_from_index": "High",
+      "delta_cost_index": 0.14200000000000007,
+      "delta_acs_index": 1.2357160000000036,
+      "sweet_spot_index": 0,
+      "pareto_index": 0
     }
   ],
   "score_weights": {
