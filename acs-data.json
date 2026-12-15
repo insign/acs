@@ -1,6 +1,6 @@
 {
-  "version": "ACS v1.8",
-  "updated": "2026-12-12",
+  "version": "ACS v1.8.1",
+  "updated": "2026-12-15",
   "records": [
     {
       "fc": 15.8,
@@ -73,7 +73,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 19.4,
-      "gdp_pdf": 25.6
+      "gdp_pdf": 25.6,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 33.1,
@@ -149,7 +151,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 22.2,
-      "gdp_pdf": 25.6
+      "gdp_pdf": 25.6,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 35.9,
@@ -194,6 +198,12 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://theaggregate.ai/benchmark?slug=aa-gdp-pdf-criterion-pass-rate",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
       "aa_index_cost_usd": 3.46,
@@ -225,7 +235,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 15,
-      "gdp_pdf": 28.8
+      "gdp_pdf": 28.8,
+      "gdp_pdf_mean": 82.25,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 44.2,
@@ -301,7 +313,9 @@
       "sweet_spot_index": 1,
       "pareto_index": 0,
       "mlcr": 25,
-      "gdp_pdf": 26.6
+      "gdp_pdf": 26.6,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 46.9,
@@ -346,6 +360,12 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
       "aa_index_cost_usd": 10.04,
@@ -385,7 +405,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 27.8,
-      "gdp_pdf": 26.2
+      "gdp_pdf": 26.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": 48.8
     },
     {
       "fc": 33.4,
@@ -442,7 +464,9 @@
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
-      }
+      },
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 24.5,
@@ -499,7 +523,9 @@
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
-      }
+      },
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 34.5,
@@ -556,7 +582,9 @@
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
-      }
+      },
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 37.5,
@@ -613,7 +641,9 @@
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
-      }
+      },
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 36.9,
@@ -670,7 +700,9 @@
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
-      }
+      },
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 42.1,
@@ -739,9 +771,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
-      "gdp_pdf": 28.6
+      "gdp_pdf": 28.6,
+      "gdp_pdf_mean": 79.5,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 1.6,
@@ -801,7 +841,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 5.8
+      "gdp_pdf": 5.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 2.2,
@@ -861,7 +903,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 9
+      "gdp_pdf": 9,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 12.8,
@@ -921,7 +965,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 13.8
+      "gdp_pdf": 13.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 18.6,
@@ -984,7 +1030,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 18.2
+      "gdp_pdf": 18.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 18.4,
@@ -1047,7 +1095,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 18.6
+      "gdp_pdf": 18.6,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 25.2,
@@ -1110,9 +1160,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
-      "gdp_pdf": 22.8
+      "gdp_pdf": 22.8,
+      "gdp_pdf_mean": 73.9,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 7.1,
@@ -1172,7 +1230,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 16
+      "gdp_pdf": 16,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 11,
@@ -1232,7 +1292,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 20.2
+      "gdp_pdf": 20.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 25.7,
@@ -1295,7 +1357,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 25.2
+      "gdp_pdf": 25.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 35.6,
@@ -1356,9 +1420,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://theaggregate.ai/benchmark?slug=aa-gdp-pdf-criterion-pass-rate",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
-      "gdp_pdf": 24.6
+      "gdp_pdf": 24.6,
+      "gdp_pdf_mean": 80.6,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 41.9,
@@ -1427,9 +1499,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
-      "gdp_pdf": 25.8
+      "gdp_pdf": 25.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": 51.2
     },
     {
       "fc": 8,
@@ -1502,7 +1582,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 1,
       "mlcr": 12.2,
-      "gdp_pdf": 11.2
+      "gdp_pdf": 11.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 16.1,
@@ -1575,7 +1657,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 16.1,
-      "gdp_pdf": 15.2
+      "gdp_pdf": 15.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 23.2,
@@ -1651,7 +1735,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 15,
-      "gdp_pdf": 17.2
+      "gdp_pdf": 17.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 29.9,
@@ -1727,7 +1813,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 15,
-      "gdp_pdf": 18.2
+      "gdp_pdf": 18.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 34.9,
@@ -1772,6 +1860,12 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
       "aa_index_cost_usd": 0.41,
@@ -1811,7 +1905,9 @@
       "sweet_spot_index": 1,
       "pareto_index": 0,
       "mlcr": 35,
-      "gdp_pdf": 20.8
+      "gdp_pdf": 20.8,
+      "gdp_pdf_mean": 76.7,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 21.8,
@@ -1872,9 +1968,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
-      "gdp_pdf": 21.4
+      "gdp_pdf": 21.4,
+      "gdp_pdf_mean": 71.9,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 27.5,
@@ -1937,7 +2041,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 23.2
+      "gdp_pdf": 23.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 28.9,
@@ -2006,9 +2112,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
-      "gdp_pdf": 20
+      "gdp_pdf": 20,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": 48.8
     },
     {
       "fc": 8.1,
@@ -2068,7 +2182,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 18.6
+      "gdp_pdf": 18.6,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 16.5,
@@ -2126,9 +2242,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
-      "gdp_pdf": 22.8
+      "gdp_pdf": 22.8,
+      "gdp_pdf_mean": 75.9,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 18.7,
@@ -2191,9 +2315,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
-      "gdp_pdf": 21
+      "gdp_pdf": 21,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": 44.2
     },
     {
       "fc": 28.2,
@@ -2262,9 +2394,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
-      "gdp_pdf": 17.2
+      "gdp_pdf": 17.2,
+      "gdp_pdf_mean": 70.6,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 20.8,
@@ -2325,9 +2465,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
-      "gdp_pdf": 20.8
+      "gdp_pdf": 20.8,
+      "gdp_pdf_mean": 71.4,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 25.4,
@@ -2390,9 +2538,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://theaggregate.ai/benchmark?slug=aa-gdp-pdf-criterion-pass-rate",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
-      "gdp_pdf": 31.4
+      "gdp_pdf": 31.4,
+      "gdp_pdf_mean": 80.22,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 12.7,
@@ -2452,7 +2608,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 8.8
+      "gdp_pdf": 8.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 21.6,
@@ -2515,9 +2673,23 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
-      "gdp_pdf": 11.2
+      "gdp_pdf": 11.2,
+      "gdp_pdf_mean": 62.9,
+      "gdp_pdf_surge": 36.6
     },
     {
       "fc": 23.4,
@@ -2566,7 +2738,9 @@
       "sweet_spot_index": null,
       "pareto_index": null,
       "mlcr": null,
-      "gdp_pdf": null
+      "gdp_pdf": null,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": null,
@@ -2628,7 +2802,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 24.2
+      "gdp_pdf": 24.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 23.1,
@@ -2691,9 +2867,23 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
-      "gdp_pdf": 26.6
+      "gdp_pdf": 26.6,
+      "gdp_pdf_mean": 78.1,
+      "gdp_pdf_surge": 53
     },
     {
       "fc": 13.3,
@@ -2747,7 +2937,9 @@
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
-      }
+      },
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 15,
@@ -2793,7 +2985,23 @@
       "sweet_spot_index": null,
       "pareto_index": null,
       "mlcr": null,
-      "gdp_pdf": null
+      "gdp_pdf": null,
+      "gdp_pdf_mean": 71.2,
+      "gdp_pdf_surge": 32.8,
+      "metric_updates": {
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
+        }
+      }
     },
     {
       "fc": 13.6,
@@ -2853,7 +3061,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 18.6
+      "gdp_pdf": 18.6,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 24,
@@ -2918,7 +3128,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 19.2
+      "gdp_pdf": 19.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": null,
@@ -2969,7 +3181,9 @@
       "sweet_spot_index": null,
       "pareto_index": null,
       "mlcr": null,
-      "gdp_pdf": null
+      "gdp_pdf": null,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": null,
@@ -3034,7 +3248,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 2.8
+      "gdp_pdf": 2.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 27.9,
@@ -3103,9 +3319,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
-      "gdp_pdf": 30.6
+      "gdp_pdf": 30.6,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": 54.8
     },
     {
       "fc": 37.8,
@@ -3172,9 +3396,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://theaggregate.ai/benchmark?slug=aa-gdp-pdf-criterion-pass-rate",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
-      "gdp_pdf": 32.6
+      "gdp_pdf": 32.6,
+      "gdp_pdf_mean": 80.35,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 1.1,
@@ -3232,9 +3464,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
-      "gdp_pdf": 5
+      "gdp_pdf": 5,
+      "gdp_pdf_mean": 53.9,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 6.1,
@@ -3294,7 +3534,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 8
+      "gdp_pdf": 8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 38.4,
@@ -3361,7 +3603,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": null,
-      "gdp_pdf": 26.8
+      "gdp_pdf": 26.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 41.3,
@@ -3428,7 +3672,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": null,
-      "gdp_pdf": 23.8
+      "gdp_pdf": 23.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 49.1,
@@ -3504,7 +3750,9 @@
       "sweet_spot_index": 1,
       "pareto_index": 1,
       "mlcr": null,
-      "gdp_pdf": 21.8
+      "gdp_pdf": 21.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 47.6,
@@ -3571,7 +3819,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 1,
       "mlcr": null,
-      "gdp_pdf": 21.4
+      "gdp_pdf": 21.4,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 48.8,
@@ -3616,6 +3866,18 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://theaggregate.ai/benchmark?slug=aa-gdp-pdf-criterion-pass-rate",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
       "aa_index_cost_usd": 26.54,
@@ -3644,7 +3906,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 1,
       "mlcr": 43.9,
-      "gdp_pdf": 24.2
+      "gdp_pdf": 24.2,
+      "gdp_pdf_mean": 81.13,
+      "gdp_pdf_surge": 51.8
     },
     {
       "fc": 12,
@@ -3702,9 +3966,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
-      "gdp_pdf": 14.8
+      "gdp_pdf": 14.8,
+      "gdp_pdf_mean": 67.2,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 25.4,
@@ -3764,7 +4036,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 25.2
+      "gdp_pdf": 25.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 32.6629292929293,
@@ -3837,7 +4111,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 30.6,
-      "gdp_pdf": 28
+      "gdp_pdf": 28,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 46.559797979798,
@@ -3910,7 +4186,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 32.8,
-      "gdp_pdf": 28.4
+      "gdp_pdf": 28.4,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 47.1319444444444,
@@ -3983,7 +4261,9 @@
       "sweet_spot_index": 1,
       "pareto_index": 1,
       "mlcr": 35.6,
-      "gdp_pdf": 28.6
+      "gdp_pdf": 28.6,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 48.9513383838384,
@@ -4065,7 +4345,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 1,
       "mlcr": 37.8,
-      "gdp_pdf": 28
+      "gdp_pdf": 28,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 45.3801767676768,
@@ -4115,6 +4397,18 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://theaggregate.ai/benchmark?slug=aa-gdp-pdf-criterion-pass-rate",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
       "tb_source": "https://artificialanalysis.ai/models/comparisons/gpt-6-2-astra-vs-gpt-6-2-sol",
@@ -4145,7 +4439,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 39.4,
-      "gdp_pdf": 29.8
+      "gdp_pdf": 29.8,
+      "gdp_pdf_mean": 82.05,
+      "gdp_pdf_surge": 49.2
     },
     {
       "fc": 31.3682323232323,
@@ -4218,7 +4514,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 1,
       "mlcr": 32.2,
-      "gdp_pdf": 28.6
+      "gdp_pdf": 28.6,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 41.3984848484848,
@@ -4291,7 +4589,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 1,
       "mlcr": 31.7,
-      "gdp_pdf": 29.2
+      "gdp_pdf": 29.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 40.224898989898996,
@@ -4364,7 +4664,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 1,
       "mlcr": 33.9,
-      "gdp_pdf": 28.8
+      "gdp_pdf": 28.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 42.752348484848504,
@@ -4444,7 +4746,9 @@
       "sweet_spot_index": 1,
       "pareto_index": 1,
       "mlcr": 35,
-      "gdp_pdf": 28.4
+      "gdp_pdf": 28.4,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 44.3797727272727,
@@ -4489,6 +4793,18 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://theaggregate.ai/benchmark?slug=aa-gdp-pdf-criterion-pass-rate",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
       "aa_index_cost_usd": 1.01,
@@ -4526,7 +4842,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 1,
       "mlcr": 37.2,
-      "gdp_pdf": 30
+      "gdp_pdf": 30,
+      "gdp_pdf_mean": 82.38,
+      "gdp_pdf_surge": 48.8
     },
     {
       "fc": 9.3,
@@ -4599,7 +4917,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 22.2,
-      "gdp_pdf": 28.2
+      "gdp_pdf": 28.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 31.5,
@@ -4672,7 +4992,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 20,
-      "gdp_pdf": 32.8
+      "gdp_pdf": 32.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 36.3,
@@ -4717,6 +5039,12 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://theaggregate.ai/benchmark?slug=aa-gdp-pdf-criterion-pass-rate",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
       "aa_index_cost_usd": 1.87,
@@ -4745,7 +5073,9 @@
       "sweet_spot_index": 1,
       "pareto_index": 0,
       "mlcr": 27.2,
-      "gdp_pdf": 30
+      "gdp_pdf": 30,
+      "gdp_pdf_mean": 81.7,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 39,
@@ -4795,6 +5125,12 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
       "tb_source": "https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gemini-4-hydrogen",
@@ -4834,7 +5170,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 21.1,
-      "gdp_pdf": 27.6
+      "gdp_pdf": 27.6,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": 54.2
     },
     {
       "fc": 26.9,
@@ -4907,7 +5245,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 26.1,
-      "gdp_pdf": 31.4
+      "gdp_pdf": 31.4,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 36.9,
@@ -4987,7 +5327,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 30.6,
-      "gdp_pdf": 32.8
+      "gdp_pdf": 32.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 43.3,
@@ -5032,6 +5374,18 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://theaggregate.ai/benchmark?slug=aa-gdp-pdf-criterion-pass-rate",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
       "aa_index_cost_usd": 3.74,
@@ -5060,7 +5414,9 @@
       "sweet_spot_index": 1,
       "pareto_index": 0,
       "mlcr": 28.9,
-      "gdp_pdf": 33.4
+      "gdp_pdf": 33.4,
+      "gdp_pdf_mean": 83.16,
+      "gdp_pdf_surge": 53.4
     },
     {
       "fc": 44.4,
@@ -5142,7 +5498,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": 31.7,
-      "gdp_pdf": 28
+      "gdp_pdf": 28,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 26.4,
@@ -5202,7 +5560,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 26.2
+      "gdp_pdf": 26.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 17.2,
@@ -5260,9 +5620,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
-      "gdp_pdf": 15.4
+      "gdp_pdf": 15.4,
+      "gdp_pdf_mean": 71.5,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 6.1,
@@ -5316,7 +5684,9 @@
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
-      }
+      },
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 16.8,
@@ -5370,7 +5740,9 @@
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
-      }
+      },
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 26.6,
@@ -5423,8 +5795,16 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
-      }
+      },
+      "gdp_pdf_mean": 79.4,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 25.1,
@@ -5482,9 +5862,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
-      "gdp_pdf": 17.8
+      "gdp_pdf": 17.8,
+      "gdp_pdf_mean": 69.8,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 31.2,
@@ -5544,7 +5932,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 21.6
+      "gdp_pdf": 21.6,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 22,
@@ -5597,8 +5987,16 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
-      }
+      },
+      "gdp_pdf_mean": 76.7,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 27,
@@ -5656,9 +6054,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
-      "gdp_pdf": 22.8
+      "gdp_pdf": 22.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": 49.2
     },
     {
       "fc": 27.1,
@@ -5718,7 +6124,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 15.6
+      "gdp_pdf": 15.6,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 21.6,
@@ -5778,7 +6186,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 9
+      "gdp_pdf": 9,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 15.1,
@@ -5831,8 +6241,16 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
-      }
+      },
+      "gdp_pdf_mean": 69.7,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 22.6,
@@ -5892,7 +6310,9 @@
           "benchmark": "GDP.pdf (AA) all-pass rate"
         }
       },
-      "gdp_pdf": 9.2
+      "gdp_pdf": 9.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 7.6,
@@ -5950,9 +6370,17 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
-      "gdp_pdf": 18.6
+      "gdp_pdf": 18.6,
+      "gdp_pdf_mean": 75.6,
+      "gdp_pdf_surge": null
     },
     {
       "model": "GLM 5.4",
@@ -6010,6 +6438,18 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
       "source_date_type": "retrieved_on",
@@ -6065,7 +6505,9 @@
       "sweet_spot_index": 1,
       "pareto_index": 0,
       "mlcr": 20.6,
-      "gdp_pdf": 21.6
+      "gdp_pdf": 21.6,
+      "gdp_pdf_mean": 75.1,
+      "gdp_pdf_surge": 41.4
     },
     {
       "model": "MiniMax M4",
@@ -6180,7 +6622,9 @@
       "sweet_spot_index": 1,
       "pareto_index": 0,
       "mlcr": 33.9,
-      "gdp_pdf": 27.4
+      "gdp_pdf": 27.4,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "fc": 20,
@@ -6268,7 +6712,9 @@
       "sweet_spot_index": null,
       "pareto_index": null,
       "mlcr": null,
-      "gdp_pdf": 17.8
+      "gdp_pdf": 17.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "model": "MiniMax M4",
@@ -6362,7 +6808,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": null,
-      "gdp_pdf": 26.2
+      "gdp_pdf": 26.2,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "model": "MiniMax M4",
@@ -6421,6 +6869,12 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
       "tb_source": "https://artificialanalysis.ai/models/comparisons/minimax-m4-vs-glm-5-4",
@@ -6456,7 +6910,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": null,
-      "gdp_pdf": 28.2
+      "gdp_pdf": 28.2,
+      "gdp_pdf_mean": 78.6,
+      "gdp_pdf_surge": null
     },
     {
       "model": "MiniMax M4",
@@ -6550,7 +7006,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": null,
-      "gdp_pdf": 27
+      "gdp_pdf": 27,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "model": "MiniMax M4",
@@ -6644,7 +7102,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": null,
-      "gdp_pdf": 27
+      "gdp_pdf": 27,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "model": "GLM 5.4",
@@ -6738,7 +7198,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": null,
-      "gdp_pdf": 14.8
+      "gdp_pdf": 14.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "model": "GLM 5.4",
@@ -6832,7 +7294,9 @@
       "sweet_spot_index": 0,
       "pareto_index": 0,
       "mlcr": null,
-      "gdp_pdf": 20.4
+      "gdp_pdf": 20.4,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "model": "Muse Ember 1.1",
@@ -6930,10 +7394,18 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
       "mlcr": 22.8,
-      "gdp_pdf": 27.4
+      "gdp_pdf": 27.4,
+      "gdp_pdf_mean": 79.5,
+      "gdp_pdf_surge": null
     },
     {
       "model": "GPT-6.3 Astra",
@@ -7021,7 +7493,9 @@
       "sweet_spot_index": null,
       "pareto_index": null,
       "mlcr": null,
-      "gdp_pdf": 33.4
+      "gdp_pdf": 33.4,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "model": "GPT-6.3 Astra",
@@ -7109,7 +7583,9 @@
       "sweet_spot_index": null,
       "pareto_index": null,
       "mlcr": null,
-      "gdp_pdf": 32.4
+      "gdp_pdf": 32.4,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "model": "GPT-6.3 Astra",
@@ -7197,7 +7673,9 @@
       "sweet_spot_index": null,
       "pareto_index": null,
       "mlcr": null,
-      "gdp_pdf": 32
+      "gdp_pdf": 32,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "model": "GPT-6.3 Astra",
@@ -7250,6 +7728,12 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://theaggregate.ai/benchmark?slug=aa-gdp-pdf-criterion-pass-rate",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
       "tb_source": "https://artificialanalysis.ai/evaluations/terminalbench-4-1",
@@ -7285,7 +7769,9 @@
       "sweet_spot_index": null,
       "pareto_index": null,
       "mlcr": null,
-      "gdp_pdf": 33.2
+      "gdp_pdf": 33.2,
+      "gdp_pdf_mean": 83.39,
+      "gdp_pdf_surge": null
     },
     {
       "model": "GPT-6.3 Astra",
@@ -7346,6 +7832,12 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_surge": {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "captured_on": "2026-12-15",
+          "publisher": "Surge AI",
+          "benchmark": "GDP.pdf Surge v1.1"
         }
       },
       "tb_source": "https://artificialanalysis.ai/evaluations/terminalbench-4-1",
@@ -7381,7 +7873,9 @@
       "sweet_spot_index": null,
       "pareto_index": 1,
       "mlcr": null,
-      "gdp_pdf": 31.6
+      "gdp_pdf": 31.6,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": 55.3
     },
     {
       "model": "GPT-6.3 Astra",
@@ -7473,7 +7967,9 @@
       "sweet_spot_index": null,
       "pareto_index": 0,
       "mlcr": null,
-      "gdp_pdf": 32
+      "gdp_pdf": 32,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null
     },
     {
       "model": "Beam 1.0",
@@ -7552,6 +8048,12 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
       "tb_source": "https://www.benchleader.com/models/reflection-beam",
@@ -7585,7 +8087,9 @@
       "sweet_spot_index": null,
       "pareto_index": 0,
       "mlcr": 17.8,
-      "gdp_pdf": 11.6
+      "gdp_pdf": 11.6,
+      "gdp_pdf_mean": 62.1,
+      "gdp_pdf_surge": null
     },
     {
       "model": "Gemini 3.5 Flash-Lite",
@@ -7660,6 +8164,12 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass"
         }
       },
       "tb_source": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
@@ -7693,7 +8203,9 @@
       "sweet_spot_index": null,
       "pareto_index": 0,
       "mlcr": 10.6,
-      "gdp_pdf": 13.6
+      "gdp_pdf": 13.6,
+      "gdp_pdf_mean": 64,
+      "gdp_pdf_surge": null
     }
   ],
   "score_weights": {
@@ -7735,13 +8247,30 @@
       "definition": "Expert + compound pass rate"
     },
     "gdp_pdf": {
-      "label": "GDP.pdf (AA)",
+      "label": "GDP.pdf AA All-pass",
       "weight": 0,
       "unit": "%",
       "source": "https://artificialanalysis.ai/evaluations/gdp-pdf",
       "mirror": "https://www.benchleader.com/benchmarks/aa_gdp_pdf",
       "definition": "All-pass rate"
     },
-    "missing": "null: not confirmed at exact model and effort; no imputation"
+    "missing": "null: not confirmed at exact model and effort; no imputation",
+    "gdp_pdf_mean": {
+      "label": "GDP.pdf AA Mean Pass",
+      "weight": 0,
+      "unit": "%",
+      "source": "https://artificialanalysis.ai/evaluations/gdp-pdf",
+      "mirror": "https://theaggregate.ai/benchmark?slug=aa-gdp-pdf-criterion-pass-rate",
+      "definition": "Task-macro mean atomic-criterion pass rate",
+      "captured_on": "2026-12-15"
+    },
+    "gdp_pdf_surge": {
+      "label": "GDP.pdf Surge v1.1",
+      "weight": 0,
+      "unit": "%",
+      "source": "https://surgehq.ai/benchmarks/gdp-pdf",
+      "definition": "Official Surge leaderboard; distinct protocol, not comparable to AA all-pass",
+      "captured_on": "2026-12-15"
+    }
   }
 }
