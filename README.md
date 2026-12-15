@@ -50,6 +50,8 @@ Ausências: um grupo incompleto é nulo; Faithfulness exige os três benchmarks;
 
 ### Dados e cobertura
 
-Em 15/12/2026, o catálogo tem 47 modelos e 113 configurações. Importação parcial: Harvey 35, MLCR 79, LCR 59, Faithfulness completo 17; 197 valores de índices oficiais PersonalityBench em 34 configurações, 13 com todos os oito índices. Os índices são do espelho Phaseo (08/12/2026), com fonte por célula. Os 30 percentis individuais ainda não foram extraídos; portanto nenhum Personality completo foi calculado. A interface mantém esses resultados ausentes como nulos. Consulte os metadados `personality` e a proveniência em `acs-data.json`.
+Em 15/12/2026, o catálogo tem 47 modelos e 113 configurações. Importação parcial: Harvey 35, MLCR 79, LCR 59, Faithfulness completo 17; 201 valores de índices oficiais PersonalityBench em 34 configurações, 14 com todos os oito índices. Os índices são do espelho Phaseo (08/12/2026), com fonte por célula. Os 30 percentis individuais ainda não foram extraídos; portanto nenhum Personality completo foi calculado. A interface mantém esses resultados ausentes como nulos. Consulte os metadados `personality` e a proveniência em `acs-data.json`.
 
 Fontes: [PersonalityBench](https://artificialanalysis.ai/evaluations/aa-personalitybench/traits), [Harvey LAB-AA](https://artificialanalysis.ai/evaluations/harvey-lab-aa), [Phaseo](https://phaseo.app/benchmarks/aa-personalitybench-transparency).
+
+Teste de regressão: `node personality.test.js`.
