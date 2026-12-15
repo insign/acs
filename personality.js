@@ -109,14 +109,15 @@ function derivePersonality(row,groups,fw,inverted){
   out.faithfulness_coverage=faith.filter(([k])=>valid(row[k])).length;
   out.faithfulness=out.faithfulness_coverage===faith.length?faith.reduce((s,[k,w])=>s+w*row[k],0):null;
   const components=[...Object.entries(groups).map(([k,g])=>[out["ps_"+k],g.weight]),[out.faithfulness,.20]];
-  const complete=components.every(([v])=>valid(v));
-  out.personality_group_coverage=components.filter(([v])=>valid(v)).length;
+  // All group inputs were already validated; tolerate floating-point roundoff at 100.
+  const complete=components.every(([v])=>typeof v==="number"&&Number.isFinite(v)&&v>=0&&v<=100+1e-9);
+  out.personality_group_coverage=components.filter(([v])=>typeof v==="number"&&Number.isFinite(v)&&v>=0&&v<=100+1e-9).length;
   out.personality=out.personality_arithmetic=out.personality_geometric=out.personality_stddev=out.personality_balance=null;
   if(complete){
     const a=components.reduce((s,[v,w])=>s+w*v,0);
     const g=components.some(([v])=>v===0)?0:Math.exp(components.reduce((s,[v,w])=>s+w*Math.log(v),0));
     const sd=Math.sqrt(components.reduce((s,[v,w])=>s+w*(v-a)**2,0));
-    out.personality_arithmetic=a;out.personality_geometric=g;out.personality=.8*a+.2*g;
+    out.personality_arithmetic=Math.min(100,a);out.personality_geometric=Math.min(100,g);out.personality=Math.min(100,.8*a+.2*g);
     out.personality_stddev=sd;out.personality_balance=Math.max(0,100-2*sd);
   }
   return out;
