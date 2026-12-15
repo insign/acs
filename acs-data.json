@@ -8590,6 +8590,95 @@
       "delta_acs_index": 1.2357160000000036,
       "sweet_spot_index": 0,
       "pareto_index": 0
+    },
+    {
+      "model": "DeepSeek V4.1 Flash-1214",
+      "lab": "DeepSeek",
+      "effort": "Max",
+      "fc": 28.4,
+      "accuracy": 38.8,
+      "anti": 35.8,
+      "hle": 33.1,
+      "tb_41": 53,
+      "tb_40": null,
+      "tb": 53,
+      "tb_version": "4.1",
+      "r": 46.103199999999994,
+      "acs": 36.2258,
+      "elo": null,
+      "lcr": null,
+      "gdp": null,
+      "cost": null,
+      "tokens": null,
+      "approved": null,
+      "source": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
+      "date": "2026-12-15",
+      "release_date": "2026-12-14",
+      "frontier": false,
+      "missing_metrics": [],
+      "metric_updates": {
+        "fc": {
+          "url": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
+          "captured_on": "2026-12-15"
+        },
+        "accuracy": {
+          "url": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
+          "captured_on": "2026-12-15"
+        },
+        "anti": {
+          "url": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
+          "captured_on": "2026-12-15"
+        },
+        "hle": {
+          "url": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
+          "captured_on": "2026-12-15"
+        },
+        "tb_41": {
+          "url": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
+          "captured_on": "2026-12-15"
+        },
+        "aa_index_cost_usd": {
+          "url": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
+          "captured_on": "2026-12-15"
+        },
+        "gdp_pdf": {
+          "url": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
+          "captured_on": "2026-12-15",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf (AA) all-pass rate"
+        }
+      },
+      "tb_source": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
+      "tb_source_date": "2026-12-15",
+      "rechecked_on": "2026-12-15",
+      "rechecked_source": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
+      "aa_index_cost_usd": 0.857,
+      "aa_index_cost_source": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
+      "aa_index_cost_date": "2026-12-15",
+      "aa_index_cost_benchmark": "AA Intelligence Index v5.0.2",
+      "acs_per_million_tokens": null,
+      "fc_per_million_tokens": null,
+      "fc_per_dollar": null,
+      "acs_per_dollar_fc": null,
+      "acs_per_dollar_index": 42.270478413068844,
+      "mlcr": null,
+      "gdp_pdf": 22.8,
+      "gdp_pdf_mean": null,
+      "gdp_pdf_surge": null,
+      "marginal_acs_fc": null,
+      "elasticity_acs_fc": null,
+      "effort_from_fc": null,
+      "delta_cost_fc": null,
+      "delta_acs_fc": null,
+      "sweet_spot_fc": null,
+      "pareto_fc": null,
+      "marginal_acs_index": null,
+      "elasticity_acs_index": null,
+      "effort_from_index": null,
+      "delta_cost_index": null,
+      "delta_acs_index": null,
+      "sweet_spot_index": null,
+      "pareto_index": 0
     }
   ],
   "score_weights": {
