@@ -75,7 +75,10 @@
       "mlcr": 19.4,
       "gdp_pdf": 25.6,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 33.1,
@@ -153,7 +156,10 @@
       "mlcr": 22.2,
       "gdp_pdf": 25.6,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 35.9,
@@ -237,7 +243,10 @@
       "mlcr": 15,
       "gdp_pdf": 28.8,
       "gdp_pdf_mean": 82.25,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 44.2,
@@ -315,7 +324,10 @@
       "mlcr": 25,
       "gdp_pdf": 26.6,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 46.9,
@@ -366,6 +378,15 @@
           "captured_on": "2026-12-15",
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-09-22",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate",
+          "configuration_note": "AA Default Fallback; ACS existing model/effort identity"
         }
       },
       "aa_index_cost_usd": 10.04,
@@ -407,7 +428,10 @@
       "mlcr": 27.8,
       "gdp_pdf": 26.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": 48.8
+      "gdp_pdf_surge": 48.8,
+      "harvey_lab_aa": 4.2,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 33.4,
@@ -466,7 +490,10 @@
         }
       },
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 24.5,
@@ -525,7 +552,10 @@
         }
       },
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 34.5,
@@ -584,7 +614,10 @@
         }
       },
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 37.5,
@@ -643,7 +676,10 @@
         }
       },
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 36.9,
@@ -702,7 +738,10 @@
         }
       },
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 42.1,
@@ -781,7 +820,10 @@
       },
       "gdp_pdf": 28.6,
       "gdp_pdf_mean": 79.5,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 1.6,
@@ -843,7 +885,10 @@
       },
       "gdp_pdf": 5.8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 2.2,
@@ -905,7 +950,10 @@
       },
       "gdp_pdf": 9,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 12.8,
@@ -967,7 +1015,10 @@
       },
       "gdp_pdf": 13.8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 18.6,
@@ -1032,7 +1083,10 @@
       },
       "gdp_pdf": 18.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 18.4,
@@ -1097,7 +1151,10 @@
       },
       "gdp_pdf": 18.6,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 25.2,
@@ -1166,11 +1223,22 @@
           "captured_on": "2026-12-15",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf AA Mean Pass"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-09-22",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "gdp_pdf": 22.8,
       "gdp_pdf_mean": 73.9,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 3.3,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 7.1,
@@ -1232,7 +1300,10 @@
       },
       "gdp_pdf": 16,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 11,
@@ -1294,7 +1365,10 @@
       },
       "gdp_pdf": 20.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 25.7,
@@ -1359,7 +1433,10 @@
       },
       "gdp_pdf": 25.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 35.6,
@@ -1430,7 +1507,10 @@
       },
       "gdp_pdf": 24.6,
       "gdp_pdf_mean": 80.6,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 41.9,
@@ -1505,11 +1585,23 @@
           "captured_on": "2026-12-15",
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-09-28",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate",
+          "configuration_note": "AA Default Fallback; ACS existing model/effort identity"
         }
       },
       "gdp_pdf": 25.8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": 51.2
+      "gdp_pdf_surge": 51.2,
+      "harvey_lab_aa": 2.8,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 8,
@@ -1554,6 +1646,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-10-07",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "aa_index_cost_usd": 0.0438,
@@ -1584,7 +1684,10 @@
       "mlcr": 12.2,
       "gdp_pdf": 11.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 1.7,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 16.1,
@@ -1629,6 +1732,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-10-07",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "aa_index_cost_usd": 0.0918,
@@ -1659,7 +1770,10 @@
       "mlcr": 16.1,
       "gdp_pdf": 15.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 0.6,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 23.2,
@@ -1704,6 +1818,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-10-07",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "aa_index_cost_usd": 0.16,
@@ -1737,7 +1859,10 @@
       "mlcr": 15,
       "gdp_pdf": 17.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 1.1,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 29.9,
@@ -1782,6 +1907,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-10-07",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "aa_index_cost_usd": 0.25,
@@ -1815,7 +1948,10 @@
       "mlcr": 15,
       "gdp_pdf": 18.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 2.8,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 34.9,
@@ -1866,6 +2002,14 @@
           "captured_on": "2026-12-15",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf AA Mean Pass"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-10-07",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "aa_index_cost_usd": 0.41,
@@ -1907,7 +2051,10 @@
       "mlcr": 35,
       "gdp_pdf": 20.8,
       "gdp_pdf_mean": 76.7,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 0.6,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 21.8,
@@ -1978,7 +2125,10 @@
       },
       "gdp_pdf": 21.4,
       "gdp_pdf_mean": 71.9,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 27.5,
@@ -2043,7 +2193,10 @@
       },
       "gdp_pdf": 23.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 28.9,
@@ -2118,11 +2271,22 @@
           "captured_on": "2026-12-15",
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-09-21",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "gdp_pdf": 20,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": 48.8
+      "gdp_pdf_surge": 48.8,
+      "harvey_lab_aa": 9.4,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 8.1,
@@ -2184,7 +2348,10 @@
       },
       "gdp_pdf": 18.6,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 16.5,
@@ -2252,7 +2419,10 @@
       },
       "gdp_pdf": 22.8,
       "gdp_pdf_mean": 75.9,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 18.7,
@@ -2321,11 +2491,22 @@
           "captured_on": "2026-12-15",
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-09-02",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "gdp_pdf": 21,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": 44.2
+      "gdp_pdf_surge": 44.2,
+      "harvey_lab_aa": 0,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 28.2,
@@ -2404,7 +2585,10 @@
       },
       "gdp_pdf": 17.2,
       "gdp_pdf_mean": 70.6,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 20.8,
@@ -2475,7 +2659,10 @@
       },
       "gdp_pdf": 20.8,
       "gdp_pdf_mean": 71.4,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 25.4,
@@ -2548,7 +2735,10 @@
       },
       "gdp_pdf": 31.4,
       "gdp_pdf_mean": 80.22,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 12.7,
@@ -2610,7 +2800,10 @@
       },
       "gdp_pdf": 8.8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 21.6,
@@ -2685,11 +2878,22 @@
           "captured_on": "2026-12-15",
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-08-18",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "gdp_pdf": 11.2,
       "gdp_pdf_mean": 62.9,
-      "gdp_pdf_surge": 36.6
+      "gdp_pdf_surge": 36.6,
+      "harvey_lab_aa": 0.3,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 23.4,
@@ -2740,7 +2944,10 @@
       "mlcr": null,
       "gdp_pdf": null,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": null,
@@ -2804,7 +3011,10 @@
       },
       "gdp_pdf": 24.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 23.1,
@@ -2879,11 +3089,22 @@
           "captured_on": "2026-12-15",
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-09-02",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "gdp_pdf": 26.6,
       "gdp_pdf_mean": 78.1,
-      "gdp_pdf_surge": 53
+      "gdp_pdf_surge": 53,
+      "harvey_lab_aa": 8.9,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 13.3,
@@ -2939,7 +3160,10 @@
         }
       },
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 15,
@@ -3001,7 +3225,10 @@
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
         }
-      }
+      },
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 13.6,
@@ -3063,7 +3290,10 @@
       },
       "gdp_pdf": 18.6,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 24,
@@ -3130,7 +3360,10 @@
       },
       "gdp_pdf": 19.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": null,
@@ -3183,7 +3416,10 @@
       "mlcr": null,
       "gdp_pdf": null,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": null,
@@ -3250,7 +3486,10 @@
       },
       "gdp_pdf": 2.8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 27.9,
@@ -3325,11 +3564,22 @@
           "captured_on": "2026-12-15",
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-10-12",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "gdp_pdf": 30.6,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": 54.8
+      "gdp_pdf_surge": 54.8,
+      "harvey_lab_aa": 10,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 37.8,
@@ -3402,11 +3652,22 @@
           "captured_on": "2026-12-15",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf AA Mean Pass"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-10-12",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "gdp_pdf": 32.6,
       "gdp_pdf_mean": 80.35,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 13.1,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 1.1,
@@ -3474,7 +3735,10 @@
       },
       "gdp_pdf": 5,
       "gdp_pdf_mean": 53.9,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 6.1,
@@ -3536,7 +3800,10 @@
       },
       "gdp_pdf": 8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 38.4,
@@ -3575,6 +3842,15 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-09",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate",
+          "configuration_note": "AA Default Fallback; ACS existing model/effort identity"
         }
       },
       "aa_index_cost_usd": 3.1,
@@ -3605,7 +3881,10 @@
       "mlcr": null,
       "gdp_pdf": 26.8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 4.2,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 41.3,
@@ -3644,6 +3923,15 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-09",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate",
+          "configuration_note": "AA Default Fallback; ACS existing model/effort identity"
         }
       },
       "aa_index_cost_usd": 3.8,
@@ -3674,7 +3962,10 @@
       "mlcr": null,
       "gdp_pdf": 23.8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 6.4,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 49.1,
@@ -3713,6 +4004,15 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-09",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate",
+          "configuration_note": "AA Default Fallback; ACS existing model/effort identity"
         }
       },
       "aa_index_cost_usd": 9.08,
@@ -3752,7 +4052,10 @@
       "mlcr": null,
       "gdp_pdf": 21.8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 4.7,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 47.6,
@@ -3791,6 +4094,15 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-09",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate",
+          "configuration_note": "AA Default Fallback; ACS existing model/effort identity"
         }
       },
       "aa_index_cost_usd": 14.83,
@@ -3821,7 +4133,10 @@
       "mlcr": null,
       "gdp_pdf": 21.4,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 3.9,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 48.8,
@@ -3878,6 +4193,15 @@
           "captured_on": "2026-12-15",
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-09",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate",
+          "configuration_note": "AA Default Fallback; ACS existing model/effort identity"
         }
       },
       "aa_index_cost_usd": 26.54,
@@ -3908,7 +4232,10 @@
       "mlcr": 43.9,
       "gdp_pdf": 24.2,
       "gdp_pdf_mean": 81.13,
-      "gdp_pdf_surge": 51.8
+      "gdp_pdf_surge": 51.8,
+      "harvey_lab_aa": 7.2,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 12,
@@ -3976,7 +4303,10 @@
       },
       "gdp_pdf": 14.8,
       "gdp_pdf_mean": 67.2,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 25.4,
@@ -4038,7 +4368,10 @@
       },
       "gdp_pdf": 25.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 32.6629292929293,
@@ -4083,6 +4416,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-17",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "aa_index_cost_usd": 0.66,
@@ -4113,7 +4454,10 @@
       "mlcr": 30.6,
       "gdp_pdf": 28,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 2.2,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 46.559797979798,
@@ -4158,6 +4502,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-17",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "aa_index_cost_usd": 1.62,
@@ -4188,7 +4540,10 @@
       "mlcr": 32.8,
       "gdp_pdf": 28.4,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 8.1,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 47.1319444444444,
@@ -4233,6 +4588,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-17",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "aa_index_cost_usd": 2.07,
@@ -4263,7 +4626,10 @@
       "mlcr": 35.6,
       "gdp_pdf": 28.6,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 13.3,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 48.9513383838384,
@@ -4308,6 +4674,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-17",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "aa_index_cost_usd": 2.52,
@@ -4347,7 +4721,10 @@
       "mlcr": 37.8,
       "gdp_pdf": 28,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 12.8,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 45.3801767676768,
@@ -4409,6 +4786,14 @@
           "captured_on": "2026-12-15",
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-17",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "tb_source": "https://artificialanalysis.ai/models/comparisons/gpt-6-2-astra-vs-gpt-6-2-sol",
@@ -4441,7 +4826,10 @@
       "mlcr": 39.4,
       "gdp_pdf": 29.8,
       "gdp_pdf_mean": 82.05,
-      "gdp_pdf_surge": 49.2
+      "gdp_pdf_surge": 49.2,
+      "harvey_lab_aa": 15,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 31.3682323232323,
@@ -4486,6 +4874,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-17",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "aa_index_cost_usd": 0.18,
@@ -4516,7 +4912,10 @@
       "mlcr": 32.2,
       "gdp_pdf": 28.6,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 3.1,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 41.3984848484848,
@@ -4561,6 +4960,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-17",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "aa_index_cost_usd": 0.41,
@@ -4591,7 +4998,10 @@
       "mlcr": 31.7,
       "gdp_pdf": 29.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 5,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 40.224898989898996,
@@ -4636,6 +5046,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-17",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "aa_index_cost_usd": 0.56,
@@ -4666,7 +5084,10 @@
       "mlcr": 33.9,
       "gdp_pdf": 28.8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 5.8,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 42.752348484848504,
@@ -4716,6 +5137,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-17",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "tb_source": "https://artificialanalysis.ai/models/comparisons/gpt-6-2-astra-vs-gpt-6-2-sol",
@@ -4748,7 +5177,10 @@
       "mlcr": 35,
       "gdp_pdf": 28.4,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 6.1,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 44.3797727272727,
@@ -4805,6 +5237,14 @@
           "captured_on": "2026-12-15",
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-17",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "aa_index_cost_usd": 1.01,
@@ -4844,7 +5284,10 @@
       "mlcr": 37.2,
       "gdp_pdf": 30,
       "gdp_pdf_mean": 82.38,
-      "gdp_pdf_surge": 48.8
+      "gdp_pdf_surge": 48.8,
+      "harvey_lab_aa": 11.1,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 9.3,
@@ -4919,7 +5362,10 @@
       "mlcr": 22.2,
       "gdp_pdf": 28.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 31.5,
@@ -4994,7 +5440,10 @@
       "mlcr": 20,
       "gdp_pdf": 32.8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 36.3,
@@ -5075,7 +5524,10 @@
       "mlcr": 27.2,
       "gdp_pdf": 30,
       "gdp_pdf_mean": 81.7,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 39,
@@ -5172,7 +5624,10 @@
       "mlcr": 21.1,
       "gdp_pdf": 27.6,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": 54.2
+      "gdp_pdf_surge": 54.2,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 26.9,
@@ -5247,7 +5702,10 @@
       "mlcr": 26.1,
       "gdp_pdf": 31.4,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 36.9,
@@ -5329,7 +5787,10 @@
       "mlcr": 30.6,
       "gdp_pdf": 32.8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 43.3,
@@ -5416,7 +5877,10 @@
       "mlcr": 28.9,
       "gdp_pdf": 33.4,
       "gdp_pdf_mean": 83.16,
-      "gdp_pdf_surge": 53.4
+      "gdp_pdf_surge": 53.4,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 44.4,
@@ -5461,6 +5925,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-18",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "aa_index_cost_usd": 6.44,
@@ -5500,7 +5972,10 @@
       "mlcr": 31.7,
       "gdp_pdf": 28,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 5.8,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 26.4,
@@ -5558,11 +6033,22 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "gdp_pdf": 26.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 9.4,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 17.2,
@@ -5626,11 +6112,22 @@
           "captured_on": "2026-12-15",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf AA Mean Pass"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-08-26",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "gdp_pdf": 15.4,
       "gdp_pdf_mean": 71.5,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 0.8,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 6.1,
@@ -5686,7 +6183,10 @@
         }
       },
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 16.8,
@@ -5742,7 +6242,10 @@
         }
       },
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 26.6,
@@ -5804,7 +6307,10 @@
         }
       },
       "gdp_pdf_mean": 79.4,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 25.1,
@@ -5872,7 +6378,10 @@
       },
       "gdp_pdf": 17.8,
       "gdp_pdf_mean": 69.8,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 31.2,
@@ -5934,7 +6443,10 @@
       },
       "gdp_pdf": 21.6,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 22,
@@ -5996,7 +6508,10 @@
         }
       },
       "gdp_pdf_mean": 76.7,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 27,
@@ -6064,7 +6579,10 @@
       },
       "gdp_pdf": 22.8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": 49.2
+      "gdp_pdf_surge": 49.2,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 27.1,
@@ -6126,7 +6644,10 @@
       },
       "gdp_pdf": 15.6,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 21.6,
@@ -6188,7 +6709,10 @@
       },
       "gdp_pdf": 9,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 15.1,
@@ -6250,7 +6774,10 @@
         }
       },
       "gdp_pdf_mean": 69.7,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 22.6,
@@ -6308,11 +6835,22 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-11-23",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "gdp_pdf": 9.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 3.9,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 7.6,
@@ -6380,7 +6918,10 @@
       },
       "gdp_pdf": 18.6,
       "gdp_pdf_mean": 75.6,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "GLM 5.4",
@@ -6507,7 +7048,10 @@
       "mlcr": 20.6,
       "gdp_pdf": 21.6,
       "gdp_pdf_mean": 75.1,
-      "gdp_pdf_surge": 41.4
+      "gdp_pdf_surge": 41.4,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "MiniMax M4",
@@ -6624,7 +7168,10 @@
       "mlcr": 33.9,
       "gdp_pdf": 27.4,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "fc": 20,
@@ -6714,7 +7261,10 @@
       "mlcr": null,
       "gdp_pdf": 17.8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "MiniMax M4",
@@ -6810,7 +7360,10 @@
       "mlcr": null,
       "gdp_pdf": 26.2,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "MiniMax M4",
@@ -6912,7 +7465,10 @@
       "mlcr": null,
       "gdp_pdf": 28.2,
       "gdp_pdf_mean": 78.6,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "MiniMax M4",
@@ -7008,7 +7564,10 @@
       "mlcr": null,
       "gdp_pdf": 27,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "MiniMax M4",
@@ -7104,7 +7663,10 @@
       "mlcr": null,
       "gdp_pdf": 27,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "GLM 5.4",
@@ -7200,7 +7762,10 @@
       "mlcr": null,
       "gdp_pdf": 14.8,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "GLM 5.4",
@@ -7296,7 +7861,10 @@
       "mlcr": null,
       "gdp_pdf": 20.4,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "Muse Ember 1.1",
@@ -7405,7 +7973,10 @@
       "mlcr": 22.8,
       "gdp_pdf": 27.4,
       "gdp_pdf_mean": 79.5,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "GPT-6.3 Astra",
@@ -7495,7 +8066,10 @@
       "mlcr": null,
       "gdp_pdf": 33.4,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "GPT-6.3 Astra",
@@ -7585,7 +8159,10 @@
       "mlcr": null,
       "gdp_pdf": 32.4,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "GPT-6.3 Astra",
@@ -7675,7 +8252,10 @@
       "mlcr": null,
       "gdp_pdf": 32,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "GPT-6.3 Astra",
@@ -7771,7 +8351,10 @@
       "mlcr": null,
       "gdp_pdf": 33.2,
       "gdp_pdf_mean": 83.39,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "GPT-6.3 Astra",
@@ -7838,6 +8421,21 @@
           "captured_on": "2026-12-15",
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-12-11",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
+        },
+        "mlcr": {
+          "url": "https://www.benchleader.com/benchmarks/aa_mlcr",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-12-11",
+          "publisher": "Artificial Analysis",
+          "benchmark": "MLCR-AA pass rate"
         }
       },
       "tb_source": "https://artificialanalysis.ai/evaluations/terminalbench-4-1",
@@ -7872,10 +8470,13 @@
       "delta_acs_index": null,
       "sweet_spot_index": null,
       "pareto_index": 1,
-      "mlcr": null,
+      "mlcr": 41.1,
       "gdp_pdf": 31.6,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": 55.3
+      "gdp_pdf_surge": 55.3,
+      "harvey_lab_aa": 17.5,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "GPT-6.3 Astra",
@@ -7969,7 +8570,10 @@
       "mlcr": null,
       "gdp_pdf": 32,
       "gdp_pdf_mean": null,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "Beam 1.0",
@@ -8089,7 +8693,10 @@
       "mlcr": 17.8,
       "gdp_pdf": 11.6,
       "gdp_pdf_mean": 62.1,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "Gemini 3.5 Flash-Lite",
@@ -8170,6 +8777,14 @@
           "captured_on": "2026-12-15",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf AA Mean Pass"
+        },
+        "harvey_lab_aa": {
+          "url": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+          "primary_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "captured_on": "2026-12-15",
+          "published_on": "2026-07-21",
+          "publisher": "Artificial Analysis",
+          "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
         }
       },
       "tb_source": "https://www.benchleader.com/models/gemini-3-5-flash-lite",
@@ -8205,7 +8820,10 @@
       "mlcr": 10.6,
       "gdp_pdf": 13.6,
       "gdp_pdf_mean": 64,
-      "gdp_pdf_surge": null
+      "gdp_pdf_surge": null,
+      "harvey_lab_aa": 0,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "Qwen4-35B-A3B",
@@ -8297,7 +8915,10 @@
       "delta_cost_index": null,
       "delta_acs_index": null,
       "sweet_spot_index": 0,
-      "pareto_index": 0
+      "pareto_index": 0,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "Qwen4-35B-A3B",
@@ -8389,7 +9010,10 @@
       "delta_cost_index": -0.26,
       "delta_acs_index": 8.553983333333331,
       "sweet_spot_index": 1,
-      "pareto_index": 0
+      "pareto_index": 0,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "Qwen4-35B-A3B",
@@ -8481,7 +9105,10 @@
       "delta_cost_index": 0.019999999999999962,
       "delta_acs_index": -0.36585833333333184,
       "sweet_spot_index": 0,
-      "pareto_index": 0
+      "pareto_index": 0,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "Qwen4-35B-A3B",
@@ -8589,7 +9216,10 @@
       "delta_cost_index": 0.14200000000000007,
       "delta_acs_index": 1.2357160000000036,
       "sweet_spot_index": 0,
-      "pareto_index": 0
+      "pareto_index": 0,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     },
     {
       "model": "DeepSeek V4.1 Flash-1214",
@@ -8678,7 +9308,10 @@
       "delta_cost_index": null,
       "delta_acs_index": null,
       "sweet_spot_index": null,
-      "pareto_index": 0
+      "pareto_index": 0,
+      "harvey_lab_aa": null,
+      "personality_traits": {},
+      "aa_personality_indexes": {}
     }
   ],
   "score_weights": {
@@ -8745,5 +9378,50 @@
       "definition": "Official Surge leaderboard; distinct protocol, not comparable to AA all-pass",
       "captured_on": "2026-12-15"
     }
+  },
+  "personality": {
+    "version": "Personality v1.0",
+    "updated": "2026-12-15",
+    "trait_scale": "AA published trait percentiles 1–100 (not Elo); raw traits, no estimated ranks",
+    "group_weights": {
+      "faithfulness": 0.2,
+      "expressiveness": 0.2,
+      "transparency": 0.16,
+      "informativeness": 0.12,
+      "organization": 0.12,
+      "anti_slop": 0.08,
+      "warmth": 0.06,
+      "imagination": 0.04,
+      "conviction": 0.02
+    },
+    "blend": {
+      "arithmetic": 0.8,
+      "geometric": 0.2
+    },
+    "faithfulness_weights": {
+      "mlcr": 0.5,
+      "harvey_lab_aa": 0.3,
+      "lcr": 0.2
+    },
+    "coverage": {
+      "configurations": 113,
+      "models": 47,
+      "harvey_lab_aa": 35,
+      "mlcr": 79,
+      "lcr": 59,
+      "faithfulness": 17,
+      "personality_traits_complete": 0,
+      "personality_complete": 0
+    },
+    "sources": {
+      "traits": "https://artificialanalysis.ai/evaluations/aa-personalitybench/traits",
+      "indexes": "https://artificialanalysis.ai/evaluations/aa-personalitybench/indexes",
+      "methodology": "https://artificialanalysis.ai/methodology/aa-personalitybench",
+      "harvey": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+      "harvey_mirror": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
+      "mlcr": "https://www.benchleader.com/benchmarks/aa_mlcr",
+      "lcr": "https://www.benchleader.com/benchmarks/aa_lcr"
+    },
+    "collection_note": "Partial: public PersonalityBench charts do not expose numeric per-model trait percentiles in retrieved text; no full trait dataset acquired. Existing MLCR and LCR retained, exact-key Harvey matches collected, GPT-6.3 Astra Max MLCR added. Harvey uses headline gated all-pass, not raw criterion pass. DeepSeek unversioned, retired models and ambiguous model variants excluded. No effort imputation. Full PS requires all 30 traits and all three Faithfulness inputs."
   }
 }
