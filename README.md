@@ -55,3 +55,7 @@ Em 15/12/2026, o catálogo tem 47 modelos e 113 configurações. Importação pa
 Fontes: [PersonalityBench](https://artificialanalysis.ai/evaluations/aa-personalitybench/traits), [Harvey LAB-AA](https://artificialanalysis.ai/evaluations/harvey-lab-aa), [Phaseo](https://phaseo.app/benchmarks/aa-personalitybench-transparency).
 
 Teste de regressão: `node personality.test.js`.
+
+### Coleta complementar e scores provisórios (15/12/2026)
+
+O seletor Personality oferece também `personality_aa_provisional` (8 índices oficiais AA + Faithfulness completo, pesos originais dos grupos, combinação 80/20) e `personality_aa_communication` (8 índices AA, sem Faithfulness, com os pesos fixos divididos por 0,8). Ambos exigem todos os oito índices, com Slop invertido; não substituem o Personality v1.0 dos 30 traços. Cobertura: 205 índices em 35 configurações, 14 com os oito; 7 com score provisório completo e 17 com Faithfulness. O espelho [Priors](https://www.mypriors.com/benchmarks/aa-personality-expressiveness) fornece ainda 240 valores Elo arredondados de 8 configurações, expostos nas colunas `pt_elo_*`. Não são percentis e não foram utilizados para calcular os grupos personalizados. A população completa de Elo/percentis da AA continua necessária para a fórmula definitiva.
