@@ -95,7 +95,7 @@ function derive(row) {
   out.personality_trait_coverage=traits.filter(k=>out['pt_'+k]!==null).length;
   return out;
 }
-const api={WEIGHTS,FAITHFULNESS_WEIGHTS,traits,derive};
+const api={version:'1.1.1',WEIGHTS,FAITHFULNESS_WEIGHTS,traits,derive};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 else root.ACSPersonality=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
