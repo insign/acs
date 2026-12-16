@@ -498,6 +498,44 @@
           "snapshot": "2026-12-08",
           "effort": "Max"
         }
+      },
+      "personality_trait_elo": {
+        "lexically_varied": 1623,
+        "eloquent": 1280,
+        "literate": 1058,
+        "natural_sounding": 1085,
+        "metaphorical": 1444,
+        "structured": 1007,
+        "scannable": 1200,
+        "bottom_line_summary": 945.7,
+        "answer_first": 968.9,
+        "information_dense": 1808,
+        "evidence_based": 1674,
+        "resource_specific": 1602,
+        "actionable_guidance": 1201,
+        "pragmatic": 1223,
+        "truthful": 1045,
+        "admits_uncertainty": 909.8,
+        "disclaims_assumptions": 895.9,
+        "flags_nuances": 1126,
+        "sycophantic": 979.7,
+        "friendly": 1077,
+        "humorous": 1359,
+        "sincere": 1196,
+        "emotionally_intelligent": 1087,
+        "direct": 790.9,
+        "confident": 1110,
+        "opinionated": 1134,
+        "constructive_pushback": 1253,
+        "creative": 1493,
+        "open_ended": 925.3,
+        "slop": 1061
+      },
+      "personality_trait_elo_source": {
+        "publisher": "Artificial Analysis (Priors mirror)",
+        "url": "https://www.mypriors.com/benchmarks/aa-personality-expressiveness",
+        "captured_on": "2026-12-15",
+        "note": "Displayed Elo values rounded by mirror; not official percentiles. Claude models matched by model and effort (AA Default Fallback)."
       }
     },
     {
@@ -2664,6 +2702,44 @@
           "snapshot": "2026-12-08",
           "effort": "XHigh"
         }
+      },
+      "personality_trait_elo": {
+        "lexically_varied": 1269,
+        "eloquent": 1299,
+        "literate": 1017,
+        "natural_sounding": 1104,
+        "metaphorical": 1175,
+        "structured": 800.1,
+        "scannable": 826.4,
+        "bottom_line_summary": 888.2,
+        "answer_first": 1033,
+        "information_dense": 1103,
+        "evidence_based": 781.9,
+        "resource_specific": 1181,
+        "actionable_guidance": 1004,
+        "pragmatic": 1119,
+        "truthful": 759.4,
+        "admits_uncertainty": 747.1,
+        "disclaims_assumptions": 690.1,
+        "flags_nuances": 894.1,
+        "sycophantic": 698,
+        "friendly": 697.3,
+        "humorous": 878.6,
+        "sincere": 1260,
+        "emotionally_intelligent": 842.2,
+        "direct": 1121,
+        "confident": 1261,
+        "opinionated": 1045,
+        "constructive_pushback": 1099,
+        "creative": 960.8,
+        "open_ended": 617.9,
+        "slop": 909
+      },
+      "personality_trait_elo_source": {
+        "publisher": "Artificial Analysis (Priors mirror)",
+        "url": "https://www.mypriors.com/benchmarks/aa-personality-expressiveness",
+        "captured_on": "2026-12-15",
+        "note": "Displayed Elo values rounded by mirror; not official percentiles. Claude models matched by model and effort (AA Default Fallback)."
       }
     },
     {
@@ -3084,6 +3160,44 @@
           "snapshot": "2026-12-08",
           "effort": "Max"
         }
+      },
+      "personality_trait_elo": {
+        "lexically_varied": 1078,
+        "eloquent": 1069,
+        "literate": 909.3,
+        "natural_sounding": 772.3,
+        "metaphorical": 1171,
+        "structured": 859,
+        "scannable": 1058,
+        "bottom_line_summary": 1145,
+        "answer_first": 981.5,
+        "information_dense": 1458,
+        "evidence_based": 880.5,
+        "resource_specific": 1564,
+        "actionable_guidance": 1437,
+        "pragmatic": 997.8,
+        "truthful": 785.4,
+        "admits_uncertainty": 946,
+        "disclaims_assumptions": 846.3,
+        "flags_nuances": 1148,
+        "sycophantic": 852.5,
+        "friendly": 662.7,
+        "humorous": 895.2,
+        "sincere": 734.9,
+        "emotionally_intelligent": 646.5,
+        "direct": 918.5,
+        "confident": 1333,
+        "opinionated": 1171,
+        "constructive_pushback": 1304,
+        "creative": 1020,
+        "open_ended": 587.8,
+        "slop": 1314
+      },
+      "personality_trait_elo_source": {
+        "publisher": "Artificial Analysis (Priors mirror)",
+        "url": "https://www.mypriors.com/benchmarks/aa-personality-expressiveness",
+        "captured_on": "2026-12-15",
+        "note": "Displayed Elo values rounded by mirror; not official percentiles. Claude models matched by model and effort (AA Default Fallback)."
       }
     },
     {
@@ -4319,7 +4433,45 @@
       "gdp_pdf_surge": 54.8,
       "harvey_lab_aa": 10,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {},
+      "personality_trait_elo": {
+        "lexically_varied": 1438,
+        "eloquent": 1453,
+        "literate": 786.5,
+        "natural_sounding": 1206,
+        "metaphorical": 1529,
+        "structured": 936.4,
+        "scannable": 1180,
+        "bottom_line_summary": 1064,
+        "answer_first": 911.3,
+        "information_dense": 1548,
+        "evidence_based": 1403,
+        "resource_specific": 1710,
+        "actionable_guidance": 1655,
+        "pragmatic": 1427,
+        "truthful": 775.4,
+        "admits_uncertainty": 719,
+        "disclaims_assumptions": 775.1,
+        "flags_nuances": 1097,
+        "sycophantic": 1085,
+        "friendly": 1334,
+        "humorous": 1385,
+        "sincere": 1032,
+        "emotionally_intelligent": 1310,
+        "direct": 567.1,
+        "confident": 1295,
+        "opinionated": 1233,
+        "constructive_pushback": 1295,
+        "creative": 1420,
+        "open_ended": 925.5,
+        "slop": 1550
+      },
+      "personality_trait_elo_source": {
+        "publisher": "Artificial Analysis (Priors mirror)",
+        "url": "https://www.mypriors.com/benchmarks/aa-personality-expressiveness",
+        "captured_on": "2026-12-15",
+        "note": "Displayed Elo values rounded by mirror; not official percentiles. Claude models matched by model and effort (AA Default Fallback)."
+      }
     },
     {
       "fc": 37.8,
@@ -5042,6 +5194,44 @@
           "snapshot": "2026-12-08",
           "effort": "Max"
         }
+      },
+      "personality_trait_elo": {
+        "lexically_varied": 1187,
+        "eloquent": 1242,
+        "literate": 1066,
+        "natural_sounding": 1278,
+        "metaphorical": 1214,
+        "structured": 941.4,
+        "scannable": 1104,
+        "bottom_line_summary": 790.5,
+        "answer_first": 1045,
+        "information_dense": 1346,
+        "evidence_based": 1194,
+        "resource_specific": 1278,
+        "actionable_guidance": 849.5,
+        "pragmatic": 1089,
+        "truthful": 917.2,
+        "admits_uncertainty": 795.8,
+        "disclaims_assumptions": 891.3,
+        "flags_nuances": 932.6,
+        "sycophantic": 892.7,
+        "friendly": 1050,
+        "humorous": 1133,
+        "sincere": 1293,
+        "emotionally_intelligent": 1056,
+        "direct": 998.5,
+        "confident": 1026,
+        "opinionated": 1173,
+        "constructive_pushback": 1172,
+        "creative": 1162,
+        "open_ended": 897.6,
+        "slop": 834.5
+      },
+      "personality_trait_elo_source": {
+        "publisher": "Artificial Analysis (Priors mirror)",
+        "url": "https://www.mypriors.com/benchmarks/aa-personality-expressiveness",
+        "captured_on": "2026-12-15",
+        "note": "Displayed Elo values rounded by mirror; not official percentiles. Claude models matched by model and effort (AA Default Fallback)."
       }
     },
     {
@@ -6356,6 +6546,44 @@
           "snapshot": "2026-12-08",
           "effort": "Max"
         }
+      },
+      "personality_trait_elo": {
+        "lexically_varied": 863.8,
+        "eloquent": 970,
+        "literate": 873.4,
+        "natural_sounding": 1311,
+        "metaphorical": 955.8,
+        "structured": 778.4,
+        "scannable": 611.6,
+        "bottom_line_summary": 853.8,
+        "answer_first": 1064,
+        "information_dense": 946,
+        "evidence_based": 1050,
+        "resource_specific": 926.7,
+        "actionable_guidance": 834.5,
+        "pragmatic": 1160,
+        "truthful": 972.1,
+        "admits_uncertainty": 685.6,
+        "disclaims_assumptions": 861.8,
+        "flags_nuances": 700.7,
+        "sycophantic": 1018,
+        "friendly": 784,
+        "humorous": 982,
+        "sincere": 1213,
+        "emotionally_intelligent": 883.4,
+        "direct": 1274,
+        "confident": 1101,
+        "opinionated": 967.3,
+        "constructive_pushback": 838.1,
+        "creative": 1149,
+        "open_ended": 737.5,
+        "slop": 497.4
+      },
+      "personality_trait_elo_source": {
+        "publisher": "Artificial Analysis (Priors mirror)",
+        "url": "https://www.mypriors.com/benchmarks/aa-personality-expressiveness",
+        "captured_on": "2026-12-15",
+        "note": "Displayed Elo values rounded by mirror; not official percentiles. Claude models matched by model and effort (AA Default Fallback)."
       }
     },
     {
@@ -7178,6 +7406,44 @@
           "snapshot": "2026-12-08",
           "effort": "XHigh"
         }
+      },
+      "personality_trait_elo": {
+        "lexically_varied": 1439,
+        "eloquent": 1297,
+        "literate": 1017,
+        "natural_sounding": 937.9,
+        "metaphorical": 1781,
+        "structured": 1044,
+        "scannable": 1264,
+        "bottom_line_summary": 917.9,
+        "answer_first": 821.1,
+        "information_dense": 1431,
+        "evidence_based": 1239,
+        "resource_specific": 1657,
+        "actionable_guidance": 1342,
+        "pragmatic": 1219,
+        "truthful": 769.3,
+        "admits_uncertainty": 606.5,
+        "disclaims_assumptions": 859.8,
+        "flags_nuances": 1048,
+        "sycophantic": 1071,
+        "friendly": 1172,
+        "humorous": 1393,
+        "sincere": 805.3,
+        "emotionally_intelligent": 1197,
+        "direct": 398.4,
+        "confident": 1165,
+        "opinionated": 951.2,
+        "constructive_pushback": 1209,
+        "creative": 1431,
+        "open_ended": 806.2,
+        "slop": 1648
+      },
+      "personality_trait_elo_source": {
+        "publisher": "Artificial Analysis (Priors mirror)",
+        "url": "https://www.mypriors.com/benchmarks/aa-personality-expressiveness",
+        "captured_on": "2026-12-15",
+        "note": "Displayed Elo values rounded by mirror; not official percentiles. Claude models matched by model and effort (AA Default Fallback)."
       }
     },
     {
@@ -10127,7 +10393,76 @@
       "gdp_pdf_surge": 55.3,
       "harvey_lab_aa": 17.5,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "expressiveness": 59.9,
+        "transparency": 44.6,
+        "informativeness": 38.7,
+        "warmth": 77.6
+      },
+      "personality_trait_elo": {
+        "lexically_varied": 933.4,
+        "eloquent": 1120,
+        "literate": 862.3,
+        "natural_sounding": 1417,
+        "metaphorical": 979.4,
+        "structured": 812.2,
+        "scannable": 673.2,
+        "bottom_line_summary": 758.1,
+        "answer_first": 1041,
+        "information_dense": 922.5,
+        "evidence_based": 1060,
+        "resource_specific": 919.2,
+        "actionable_guidance": 978.3,
+        "pragmatic": 1156,
+        "truthful": 897.7,
+        "admits_uncertainty": 668,
+        "disclaims_assumptions": 805.3,
+        "flags_nuances": 615,
+        "sycophantic": 1021,
+        "friendly": 971,
+        "humorous": 1102,
+        "sincere": 1264,
+        "emotionally_intelligent": 1130,
+        "direct": 1144,
+        "confident": 1082,
+        "opinionated": 1157,
+        "constructive_pushback": 815.4,
+        "creative": 1357,
+        "open_ended": 886,
+        "slop": 501.4
+      },
+      "personality_trait_elo_source": {
+        "publisher": "Artificial Analysis (Priors mirror)",
+        "url": "https://www.mypriors.com/benchmarks/aa-personality-expressiveness",
+        "captured_on": "2026-12-15",
+        "note": "Displayed Elo values rounded by mirror; not official percentiles. Claude models matched by model and effort (AA Default Fallback)."
+      },
+      "aa_personality_index_sources": {
+        "expressiveness": {
+          "publisher": "Artificial Analysis (Priors mirror)",
+          "url": "https://www.mypriors.com/benchmarks/aa-personality-expressiveness",
+          "captured_on": "2026-12-15",
+          "effort": "Max"
+        },
+        "transparency": {
+          "publisher": "Artificial Analysis (Priors mirror)",
+          "url": "https://www.mypriors.com/benchmarks/aa-personality-transparency",
+          "captured_on": "2026-12-15",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis (Priors mirror)",
+          "url": "https://www.mypriors.com/benchmarks/aa-personality-informativeness",
+          "captured_on": "2026-12-15",
+          "effort": "Max"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis (Priors mirror)",
+          "url": "https://www.mypriors.com/benchmarks/aa-personality-warmth",
+          "captured_on": "2026-12-15",
+          "effort": "Max"
+        }
+      }
     },
     {
       "model": "GPT-6.3 Astra",
@@ -11122,9 +11457,12 @@
       "faithfulness": 17,
       "personality_traits_complete": 0,
       "personality_complete": 0,
-      "aa_personality_index_values": 201,
-      "aa_personality_index_configurations": 34,
-      "aa_personality_indexes_complete": 14
+      "aa_personality_index_values": 205,
+      "aa_personality_index_configurations": 35,
+      "aa_personality_indexes_complete": 14,
+      "personality_aa_provisional": 7,
+      "personality_trait_elo_complete": 8,
+      "personality_trait_elo_values": 240
     },
     "sources": {
       "traits": "https://artificialanalysis.ai/evaluations/aa-personalitybench/traits",
@@ -11134,8 +11472,9 @@
       "harvey_mirror": "https://www.benchleader.com/benchmarks/aa_harvey_lab",
       "mlcr": "https://www.benchleader.com/benchmarks/aa_mlcr",
       "lcr": "https://www.benchleader.com/benchmarks/aa_lcr",
-      "indexes_mirror": "https://phaseo.app/benchmarks/aa-personalitybench-transparency"
+      "indexes_mirror": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+      "trait_elo_mirror": "https://www.mypriors.com/benchmarks/aa-personality-expressiveness"
     },
-    "collection_note": "Partial: public PersonalityBench charts do not expose numeric per-model trait percentiles in retrieved text; no full trait dataset acquired. Existing MLCR and LCR retained, exact-key Harvey matches collected, GPT-6.3 Astra Max MLCR added. Harvey uses headline gated all-pass, not raw criterion pass. DeepSeek unversioned, retired models and ambiguous model variants excluded. No effort imputation. Full PS requires all 30 traits and all three Faithfulness inputs. Official AA aggregate indexes: partial Phaseo mirror snapshot 2026-12-08, best effort per index, exact matched model/effort only; kept separately from custom trait-derived groups. No raw traits inferred from indexes."
+    "collection_note": "Partial: public PersonalityBench charts do not expose numeric per-model trait percentiles in retrieved text; no full trait dataset acquired. Existing MLCR and LCR retained, exact-key Harvey matches collected, GPT-6.3 Astra Max MLCR added. Harvey uses headline gated all-pass, not raw criterion pass. DeepSeek unversioned, retired models and ambiguous model variants excluded. No effort imputation. Full PS requires all 30 traits and all three Faithfulness inputs. Official AA aggregate indexes: partial Phaseo mirror snapshot 2026-12-08, best effort per index, exact matched model/effort only; kept separately from custom trait-derived groups. No raw traits inferred from indexes.; 15 Dec: Priors provides 30 rounded Elo ratings for 8 exact matched configurations. Stored as Elo only, since the full AA percentile population is unavailable. Provisional score uses all eight official indexes with original group weights and complete Faithfulness; communication-only excludes Faithfulness and normalizes the fixed eight weights to 100%."
   }
 }
