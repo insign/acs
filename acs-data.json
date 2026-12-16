@@ -3920,7 +3920,82 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "conviction": 51,
+        "expressiveness": 22,
+        "imagination": 8,
+        "informativeness": 48,
+        "organization": 81,
+        "slop": 37,
+        "transparency": 27,
+        "warmth": 9
+      },
+      "aa_personality_index_sources": {
+        "conviction": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "transparency": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        }
+      }
     },
     {
       "fc": 25.4,
@@ -4428,7 +4503,82 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "conviction": 28,
+        "expressiveness": 18,
+        "imagination": 46,
+        "informativeness": 45,
+        "organization": 71,
+        "slop": 84,
+        "transparency": 48,
+        "warmth": 41
+      },
+      "aa_personality_index_sources": {
+        "conviction": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/qwen3-8-max",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/qwen3-8-max",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/qwen3-8-max",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/qwen3-8-max",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/qwen3-8-max",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/qwen3-8-max",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        },
+        "transparency": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/qwen3-8-max",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/qwen3-8-max",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": null,
@@ -5125,65 +5275,146 @@
       "harvey_lab_aa": null,
       "personality_traits": {},
       "aa_personality_indexes": {
-        "transparency": 48.5,
-        "organization": 45.9,
-        "informativeness": 35.3,
-        "warmth": 60.4,
-        "imagination": 76.2,
-        "slop": 65.7,
-        "expressiveness": 30
+        "conviction": 17,
+        "expressiveness": 28,
+        "imagination": 72,
+        "informativeness": 31,
+        "organization": 45,
+        "slop": 67,
+        "transparency": 45,
+        "warmth": 58
       },
       "aa_personality_index_sources": {
-        "transparency": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
-          "effort": "Não informado"
-        },
-        "organization": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
-          "effort": "Não informado"
-        },
-        "informativeness": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
-          "effort": "Não informado"
-        },
-        "warmth": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
-          "effort": "Não informado"
-        },
-        "imagination": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
-          "effort": "Não informado"
-        },
-        "slop": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
+        "conviction": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
           "effort": "Não informado"
         },
         "expressiveness": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "transparency": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
           "effort": "Não informado"
         }
-      }
+      },
+      "aa_personality_history": [
+        {
+          "indexes": {
+            "transparency": 48.5,
+            "organization": 45.9,
+            "informativeness": 35.3,
+            "warmth": 60.4,
+            "imagination": 76.2,
+            "slop": 65.7,
+            "expressiveness": 30
+          },
+          "sources": {
+            "transparency": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "Não informado"
+            },
+            "organization": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "Não informado"
+            },
+            "informativeness": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "Não informado"
+            },
+            "warmth": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "Não informado"
+            },
+            "imagination": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "Não informado"
+            },
+            "slop": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "Não informado"
+            },
+            "expressiveness": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "Não informado"
+            }
+          },
+          "archived_on": "2026-12-15"
+        }
+      ]
     },
     {
       "fc": null,
@@ -5671,7 +5902,82 @@
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "conviction": 14,
+        "expressiveness": 6,
+        "imagination": 3,
+        "informativeness": 75,
+        "organization": 14,
+        "slop": 92,
+        "transparency": 10,
+        "warmth": 1
+      },
+      "aa_personality_index_sources": {
+        "conviction": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Thinking"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Thinking"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Thinking"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Thinking"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Thinking"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Thinking"
+        },
+        "transparency": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Thinking"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Thinking"
+        }
+      }
     },
     {
       "fc": 6.1,
@@ -10253,7 +10559,82 @@
       "gdp_pdf_surge": 49.2,
       "harvey_lab_aa": null,
       "personality_traits": {},
-      "aa_personality_indexes": {}
+      "aa_personality_indexes": {
+        "conviction": 53,
+        "expressiveness": 74,
+        "imagination": 91,
+        "informativeness": 91,
+        "organization": 57,
+        "slop": 74,
+        "transparency": 36,
+        "warmth": 95
+      },
+      "aa_personality_index_sources": {
+        "conviction": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-ember",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        },
+        "expressiveness": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-ember",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        },
+        "imagination": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-ember",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-ember",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-ember",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-ember",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        },
+        "transparency": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-ember",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-ember",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Max"
+        }
+      }
     },
     {
       "fc": 27.1,
@@ -10384,49 +10765,130 @@
       "harvey_lab_aa": null,
       "personality_traits": {},
       "aa_personality_indexes": {
-        "organization": 35.3,
-        "informativeness": 32.7,
-        "warmth": 38,
-        "imagination": 63,
-        "slop": 69.6
+        "conviction": 9,
+        "expressiveness": 15,
+        "imagination": 60,
+        "informativeness": 29,
+        "organization": 34,
+        "slop": 72,
+        "transparency": 20,
+        "warmth": 38
       },
       "aa_personality_index_sources": {
-        "organization": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
+        "conviction": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
           "effort": "Não informado"
         },
-        "informativeness": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
-          "effort": "Não informado"
-        },
-        "warmth": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
+        "expressiveness": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
           "effort": "Não informado"
         },
         "imagination": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
           "effort": "Não informado"
         },
         "slop": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "transparency": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "Não informado"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
           "effort": "Não informado"
         }
-      }
+      },
+      "aa_personality_history": [
+        {
+          "indexes": {
+            "organization": 35.3,
+            "informativeness": 32.7,
+            "warmth": 38,
+            "imagination": 63,
+            "slop": 69.6
+          },
+          "sources": {
+            "organization": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "Não informado"
+            },
+            "informativeness": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "Não informado"
+            },
+            "warmth": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "Não informado"
+            },
+            "imagination": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "Não informado"
+            },
+            "slop": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-slop",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "Não informado"
+            }
+          },
+          "archived_on": "2026-12-15"
+        }
+      ]
     },
     {
       "fc": 15.1,
@@ -10736,65 +11198,146 @@
       "harvey_lab_aa": null,
       "personality_traits": {},
       "aa_personality_indexes": {
-        "transparency": 55.1,
-        "expressiveness": 59.1,
-        "organization": 44.6,
-        "informativeness": 85.5,
-        "warmth": 92.1,
-        "conviction": 30,
-        "imagination": 96
+        "conviction": 27,
+        "expressiveness": 56,
+        "imagination": 97,
+        "informativeness": 86,
+        "organization": 44,
+        "slop": 88,
+        "transparency": 53,
+        "warmth": 90
       },
       "aa_personality_index_sources": {
-        "transparency": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
+        "conviction": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-spark-open",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
           "effort": "XHigh"
         },
         "expressiveness": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
-          "effort": "XHigh"
-        },
-        "organization": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
-          "effort": "XHigh"
-        },
-        "informativeness": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
-          "effort": "XHigh"
-        },
-        "warmth": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
-          "effort": "XHigh"
-        },
-        "conviction": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-spark-open",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
           "effort": "XHigh"
         },
         "imagination": {
-          "publisher": "Artificial Analysis (Phaseo mirror)",
-          "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
-          "retrieved": "2026-12-15",
-          "snapshot": "2026-12-08",
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-spark-open",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "XHigh"
+        },
+        "informativeness": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-spark-open",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "XHigh"
+        },
+        "organization": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-spark-open",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "XHigh"
+        },
+        "slop": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-spark-open",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "XHigh"
+        },
+        "transparency": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-spark-open",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
+          "effort": "XHigh"
+        },
+        "warmth": {
+          "publisher": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-spark-open",
+          "captured_on": "2026-12-15",
+          "section": "FAQ — evaluated benchmarks",
+          "precision": "rounded integer percentile",
           "effort": "XHigh"
         }
-      }
+      },
+      "aa_personality_history": [
+        {
+          "indexes": {
+            "transparency": 55.1,
+            "expressiveness": 59.1,
+            "organization": 44.6,
+            "informativeness": 85.5,
+            "warmth": 92.1,
+            "conviction": 30,
+            "imagination": 96
+          },
+          "sources": {
+            "transparency": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "XHigh"
+            },
+            "expressiveness": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-expressiveness",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "XHigh"
+            },
+            "organization": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-organization",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "XHigh"
+            },
+            "informativeness": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-informativeness",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "XHigh"
+            },
+            "warmth": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-warmth",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "XHigh"
+            },
+            "conviction": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-conviction",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "XHigh"
+            },
+            "imagination": {
+              "publisher": "Artificial Analysis (Phaseo mirror)",
+              "url": "https://phaseo.app/benchmarks/aa-personalitybench-imagination",
+              "retrieved": "2026-12-15",
+              "snapshot": "2026-12-08",
+              "effort": "XHigh"
+            }
+          },
+          "archived_on": "2026-12-15"
+        }
+      ]
     },
     {
       "model": "GLM 5.4",
@@ -14086,14 +14629,14 @@
       "lcr": 59,
       "faithfulness": 17,
       "personality_traits_complete": 0,
-      "personality_complete": 33,
-      "aa_personality_index_values": 292,
-      "aa_personality_index_configurations": 42,
-      "aa_personality_indexes_complete": 33,
+      "personality_complete": 40,
+      "aa_personality_index_values": 329,
+      "aa_personality_index_configurations": 46,
+      "aa_personality_indexes_complete": 40,
       "personality_trait_elo_complete": 8,
       "personality_trait_elo_values": 240,
       "personality_faithfulness": 11,
-      "aa_personality_primary_complete": 33
+      "aa_personality_primary_complete": 40
     },
     "sources": {
       "traits": "https://artificialanalysis.ai/evaluations/aa-personalitybench/traits",
@@ -14106,7 +14649,7 @@
       "indexes_mirror": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
       "trait_elo_mirror": "https://www.mypriors.com/benchmarks/aa-personality-expressiveness"
     },
-    "collection_note": "Partial index collection from Phaseo (2026-12-08) and Priors, with per-cell provenance; exact model/effort only. Personality uses all eight official indexes independently of Faithfulness. Combined score requires both. Raw trait Elo and percentiles remain available for inspection, not scoring. Existing MLCR, LCR and Harvey values preserved; no missing-data imputation. 2026-12-15: primary AA per-model FAQ refresh, eight rounded published percentiles per configuration from the same page; prior values and provenance archived in aa_personality_history. Other efforts remain unchanged.",
+    "collection_note": "Partial index collection from Phaseo (2026-12-08) and Priors, with per-cell provenance; exact model/effort only. Personality uses all eight official indexes independently of Faithfulness. Combined score requires both. Raw trait Elo and percentiles remain available for inspection, not scoring. Existing MLCR, LCR and Harvey values preserved; no missing-data imputation. 2026-12-15: primary AA per-model FAQ refresh, eight rounded published percentiles per configuration from the same page; prior values and provenance archived in aa_personality_history. Other efforts remain unchanged. Second FAQ batch checked remaining model families; complete primary results for 40 families. Seven still lack verified complete indexes.",
     "index_scale": "AA official index percentiles 1–100; Slop inverted once",
     "combined_weights": {
       "personality": 0.8,
