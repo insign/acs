@@ -11425,19 +11425,18 @@
     }
   },
   "personality": {
-    "version": "Personality v1.0",
+    "version": "Personality v1.1",
     "updated": "2026-12-15",
     "trait_scale": "AA published trait percentiles 1–100 (not Elo); raw traits, no estimated ranks",
     "group_weights": {
-      "faithfulness": 0.2,
-      "expressiveness": 0.2,
-      "transparency": 0.16,
-      "informativeness": 0.12,
-      "organization": 0.12,
-      "anti_slop": 0.08,
-      "warmth": 0.06,
-      "imagination": 0.04,
-      "conviction": 0.02
+      "expressiveness": 0.25,
+      "transparency": 0.2,
+      "informativeness": 0.15,
+      "organization": 0.15,
+      "slop": 0.1,
+      "warmth": 0.075,
+      "imagination": 0.05,
+      "conviction": 0.025
     },
     "blend": {
       "arithmetic": 0.8,
@@ -11456,13 +11455,13 @@
       "lcr": 59,
       "faithfulness": 17,
       "personality_traits_complete": 0,
-      "personality_complete": 0,
+      "personality_complete": 14,
       "aa_personality_index_values": 205,
       "aa_personality_index_configurations": 35,
       "aa_personality_indexes_complete": 14,
-      "personality_aa_provisional": 7,
       "personality_trait_elo_complete": 8,
-      "personality_trait_elo_values": 240
+      "personality_trait_elo_values": 240,
+      "personality_faithfulness": 7
     },
     "sources": {
       "traits": "https://artificialanalysis.ai/evaluations/aa-personalitybench/traits",
@@ -11475,6 +11474,11 @@
       "indexes_mirror": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
       "trait_elo_mirror": "https://www.mypriors.com/benchmarks/aa-personality-expressiveness"
     },
-    "collection_note": "Partial: public PersonalityBench charts do not expose numeric per-model trait percentiles in retrieved text; no full trait dataset acquired. Existing MLCR and LCR retained, exact-key Harvey matches collected, GPT-6.3 Astra Max MLCR added. Harvey uses headline gated all-pass, not raw criterion pass. DeepSeek unversioned, retired models and ambiguous model variants excluded. No effort imputation. Full PS requires all 30 traits and all three Faithfulness inputs. Official AA aggregate indexes: partial Phaseo mirror snapshot 2026-12-08, best effort per index, exact matched model/effort only; kept separately from custom trait-derived groups. No raw traits inferred from indexes.; 15 Dec: Priors provides 30 rounded Elo ratings for 8 exact matched configurations. Stored as Elo only, since the full AA percentile population is unavailable. Provisional score uses all eight official indexes with original group weights and complete Faithfulness; communication-only excludes Faithfulness and normalizes the fixed eight weights to 100%."
+    "collection_note": "Partial index collection from Phaseo (2026-12-08) and Priors, with per-cell provenance; exact model/effort only. Personality uses all eight official indexes independently of Faithfulness. Combined score requires both. Raw trait Elo and percentiles remain available for inspection, not scoring. Existing MLCR, LCR and Harvey values preserved; no missing-data imputation.",
+    "index_scale": "AA official index percentiles 1–100; Slop inverted once",
+    "combined_weights": {
+      "personality": 0.8,
+      "faithfulness": 0.2
+    }
   }
 }
