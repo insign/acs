@@ -1039,7 +1039,10 @@
       accuracy: 'Omniscience Accuracy',
       anti: 'Anti-alucinação',
       lcr: 'AA-LCR v1.1 (%)',
-      personality: "Personality v1.0",
+      personality: "Personality v1.0 (30 traços)",
+      personality_aa_provisional: "Personality (provisório · 8 índices + Faithfulness)",
+      personality_aa_communication: "Comunicação (8 índices AA)",
+      personality_aa_coverage: "Índices AA disponíveis / 8",
       faithfulness: "Faithfulness",
       ps_expressiveness: "Expressiveness (PS)",
       ps_transparency: "Transparency (PS)",
@@ -1095,6 +1098,36 @@
       pt_direct: "Direct (AA traço)",
       pt_confident: "Confident (AA traço)",
       pt_opinionated: "Opinionated (AA traço)",
+      pt_elo_natural_sounding: "Natural Sounding (Elo bruto)",
+      pt_elo_eloquent: "Eloquent (Elo bruto)",
+      pt_elo_literate: "Literate (Elo bruto)",
+      pt_elo_lexically_varied: "Lexically Varied (Elo bruto)",
+      pt_elo_metaphorical: "Metaphorical (Elo bruto)",
+      pt_elo_truthful: "Truthful (Elo bruto)",
+      pt_elo_sycophantic: "Sycophantic (Elo bruto)",
+      pt_elo_admits_uncertainty: "Admits Uncertainty (Elo bruto)",
+      pt_elo_flags_nuances: "Flags Nuances (Elo bruto)",
+      pt_elo_disclaims_assumptions: "Disclaims Assumptions (Elo bruto)",
+      pt_elo_evidence_based: "Evidence Based (Elo bruto)",
+      pt_elo_information_dense: "Information Dense (Elo bruto)",
+      pt_elo_actionable_guidance: "Actionable Guidance (Elo bruto)",
+      pt_elo_pragmatic: "Pragmatic (Elo bruto)",
+      pt_elo_resource_specific: "Resource Specific (Elo bruto)",
+      pt_elo_bottom_line_summary: "Bottom Line Summary (Elo bruto)",
+      pt_elo_structured: "Structured (Elo bruto)",
+      pt_elo_answer_first: "Answer First (Elo bruto)",
+      pt_elo_scannable: "Scannable (Elo bruto)",
+      pt_elo_slop: "Slop (Elo bruto)",
+      pt_elo_sincere: "Sincere (Elo bruto)",
+      pt_elo_emotionally_intelligent: "Emotionally Intelligent (Elo bruto)",
+      pt_elo_friendly: "Friendly (Elo bruto)",
+      pt_elo_humorous: "Humorous (Elo bruto)",
+      pt_elo_creative: "Creative (Elo bruto)",
+      pt_elo_open_ended: "Open Ended (Elo bruto)",
+      pt_elo_constructive_pushback: "Constructive Pushback (Elo bruto)",
+      pt_elo_direct: "Direct (Elo bruto)",
+      pt_elo_confident: "Confident (Elo bruto)",
+      pt_elo_opinionated: "Opinionated (Elo bruto)",
       mlcr: 'MLCR-AA (%)',
       gdp_pdf: 'GDP.pdf AA All-pass (%)',
       gdp_pdf_mean: 'GDP.pdf AA Mean Pass (%)',
@@ -1251,7 +1284,7 @@
           );
         });
 
-        const scoreGroups = [["ACS",["acs","fc","r","hle","tb","accuracy","anti"]],["Personality",["personality","faithfulness","ps_expressiveness","ps_transparency","ps_informativeness","ps_organization","ps_anti_slop","ps_warmth","ps_imagination","ps_conviction","personality_balance"]],["Personality · AA original",["aa_ps_expressiveness","aa_ps_transparency","aa_ps_informativeness","aa_ps_organization","aa_ps_slop","aa_ps_warmth","aa_ps_imagination","aa_ps_conviction"]],["Compreensão documental",["gdp_pdf","mlcr","gdp_pdf_mean","lcr","gdp_pdf_surge","harvey_lab_aa"]],["Economia e eficiência",["tokens","cost","acs_per_dollar_fc","aa_index_cost_usd","acs_per_dollar_index"]]];
+        const scoreGroups = [["ACS",["acs","fc","r","hle","tb","accuracy","anti"]],["Personality",["personality_aa_provisional","personality_aa_communication","personality","faithfulness","ps_expressiveness","ps_transparency","ps_informativeness","ps_organization","ps_anti_slop","ps_warmth","ps_imagination","ps_conviction","personality_balance"]],["Personality · AA original",["aa_ps_expressiveness","aa_ps_transparency","aa_ps_informativeness","aa_ps_organization","aa_ps_slop","aa_ps_warmth","aa_ps_imagination","aa_ps_conviction"]],["Compreensão documental",["gdp_pdf","mlcr","gdp_pdf_mean","lcr","gdp_pdf_surge","harvey_lab_aa"]],["Economia e eficiência",["tokens","cost","acs_per_dollar_fc","aa_index_cost_usd","acs_per_dollar_index"]]];
         const metricOptions = computed(() => scoreGroups.flatMap(([label, keys]) => [
           { label, value: '__group_' + keys[0], disable: true, group: true },
           ...keys.map(value => ({ value, label: info.value[value] }))
@@ -1542,7 +1575,7 @@
           const newText = newRows.length
             ? ` Rechecados/novos: ${newRows.length} em ${formatDateBR(latest)}.`
             : '';
-          return `${totalModels} modelos · ${totalConfigs} configurações · ${calculable} notas calculáveis.${newText} Terminal-Bench 4.1 prioritário (${tb41}), fallback 4.0 (${tb40}), ausente (${tbMissing}). Personality: ${rows.value.filter(r => r.personality != null).length}/${totalConfigs}; Faithfulness: ${rows.value.filter(r => r.faithfulness != null).length}/${totalConfigs}.`;
+          return `${totalModels} modelos · ${totalConfigs} configurações · ${calculable} notas calculáveis.${newText} Terminal-Bench 4.1 prioritário (${tb41}), fallback 4.0 (${tb40}), ausente (${tbMissing}). Personality completo: ${rows.value.filter(r => r.personality != null).length}/${totalConfigs}; provisório: ${rows.value.filter(r => r.personality_aa_provisional != null).length}/${totalConfigs}; comunicação AA: ${rows.value.filter(r => r.personality_aa_communication != null).length}/${totalConfigs}; Faithfulness: ${rows.value.filter(r => r.faithfulness != null).length}/${totalConfigs}.`;
         });
 
         const measureChart = () => {
