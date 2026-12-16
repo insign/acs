@@ -639,7 +639,7 @@
                     >
                       <template v-if="chartData.empty">
                         <text :x="chartData.width / 2" :y="chartData.height / 2" text-anchor="middle">
-                          {{ state.metric === 'personality' ? 'Personality: faltam índices oficiais AA para os filtros selecionados' : 'Sem dados para os filtros selecionados' }}
+                          Sem dados nos filtros atuais
                         </text>
                       </template>
                       <template v-else>
@@ -761,7 +761,7 @@
                   <div>
                     <h2 class="text-subtitle1 text-weight-bold q-my-none">Ranking</h2>
                     <div id="count" class="text-caption acs-muted">
-                      {{ filteredRows.length }} configurações · {{ visibleModelCount }} modelos
+                      {{ filteredRows.length }} configurações · {{ visibleModelCount }} modelos · {{ measuredCount }} com score medido
                     </div>
                   </div>
                   <div class="row items-center q-gutter-sm">
@@ -1004,7 +1004,7 @@
   <script src="https://cdn.jsdelivr.net/npm/vue@3.5.47/dist/vue.global.prod.js" integrity="sha384-W2ojk88ZUPvbiuvpgICaVwPJaPCQ75znd7mMIK7bXKpHI77z7qd+ExTAvIcuXJug" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/quasar@2.36.0/dist/quasar.umd.prod.js" integrity="sha384-6S8+JmRVFWfnrDqEZSFsjj0LJt+003a3OhUSnV7iHDRRlNQTdPkxA0kFakUVtuHp" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/quasar@2.36.0/dist/lang/pt-BR.umd.prod.js" integrity="sha384-ZayQC1vsfwyHA1iLXQWeeyOabQDmm2uXhHKvjaROCJ2uok3FT6erbJlrfJKTMu6m" crossorigin="anonymous"></script>
-  <script src="./personality.js"></script>
+  <script src="./personality.js?v=1.1.1"></script>
   <script>
     'use strict';
 
@@ -1387,6 +1387,7 @@
         });
 
         const visibleModelCount = computed(() => new Set(filteredRows.value.map((r) => r.model)).size);
+        const measuredCount = computed(() => filteredRows.value.filter(r => Number.isFinite(r[state.metric])).length);
 
         const visibleMetricCols = computed(() => [...new Set(['acs', state.metric, ...state.columns])].filter((k) => k !== 'source'));
 
@@ -1425,12 +1426,12 @@
           });
         };
 
-        const chartYKey = computed(() => (state.mode === 'effort' ? state.metric : 'acs'));
+        const chartYKey = computed(() => state.metric);
 
         const chartTitle = computed(() =>
           state.mode === 'effort'
             ? info.value[state.metric]
-            : `ACS × ${info.value[state.x]}`
+            : `${info.value[state.metric]} × ${info.value[state.x]}`
         );
 
         const chartCandidates = computed(() => {
@@ -1545,7 +1546,7 @@
                 cy: Y(r[k]),
                 color: colors[m],
                 sweetSpot: state.mode === 'effort' && !scoreGroups[1][1].includes(state.metric) && isSweetSpot(r),
-                pareto: state.mode === 'efficiency' && (state.x === 'cost' ? r.pareto_fc === 1 : state.x === 'aa_index_cost_usd' && r.pareto_index === 1),
+                pareto: state.mode === 'efficiency' && state.metric === 'acs' && (state.x === 'cost' ? r.pareto_fc === 1 : state.x === 'aa_index_cost_usd' && r.pareto_index === 1),
                 ariaLabel: `${r.model} ${r.effort} ${fmt(r[k], k)}${state.mode === 'effort' && !scoreGroups[1][1].includes(state.metric) && isSweetSpot(r) ? ' · Ponto doce' : ''}`
               });
             }
@@ -1798,11 +1799,19 @@
           window.addEventListener('resize', onWindowResize);
 
           try {
-            const res = await fetch('acs-data.json', { cache: 'no-store' });
+            const res = await fetch('acs-data.json?v=1.1.1', { cache: 'no-store' });
             if (!res.ok) throw new Error('HTTP ' + res.status);
             const parsed = await res.json();
             rawData.value = parsed;
-            rows.value = (parsed.records || []).map((r, idx) => ({ ...r, ...ACSPersonality.derive(r), _id: idx }));
+            // The JSON snapshot contains calculated scores. Recompute only with the matching
+            // formula version; a stale/unavailable JS asset must never erase published values.
+            const calculator = window.ACSPersonality;
+            const compatible = calculator?.version === '1.1.1' && typeof calculator.derive === 'function';
+            const materialized = parsed.personality?.materialized_version === '1.1.1';
+            if (!compatible && !materialized) throw new Error('Versão dos dados Personality incompatível. Recarregue a página.');
+            rows.value = (parsed.records || []).map((r, idx) => ({
+              ...r, ...(compatible ? calculator.derive(r) : {}), _id: idx
+            }));
             restoreState();
             document.title = `Agent Coding Score ${subtitleText.value}`;
           } catch (err) {
@@ -1853,6 +1862,7 @@
           selectVisible,
           selectVisibleColumns,
           filteredRows,
+          measuredCount,
           visibleModelCount,
           tableColumns,
           sortTableRows,
