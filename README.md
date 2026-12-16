@@ -53,3 +53,7 @@ Personality exige os oito índices e não depende de Faithfulness; Faithfulness 
 Fontes: [PersonalityBench](https://artificialanalysis.ai/evaluations/aa-personalitybench/indexes), [Phaseo](https://phaseo.app/benchmarks/aa-personalitybench-transparency), [Priors](https://www.mypriors.com/benchmarks/aa-personality-expressiveness), [Harvey LAB-AA](https://artificialanalysis.ai/evaluations/harvey-lab-aa).
 
 Teste: `node personality.test.js`.
+
+### Publicação dos scores
+
+Desde a revisão técnica 1.1.1, `acs-data.json` também contém as notas calculadas e os campos derivados, gerados por `personality.js`. O navegador recalcula somente com a versão compatível da fórmula e usa os valores materializados se o script estiver indisponível ou desatualizado. URLs dos assets são versionadas. A fórmula e os pesos de Personality v1.1 não foram alterados.
