@@ -1,6 +1,6 @@
 {
   "version": "ACS v1.8.1",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "records": [
     {
       "fc": 15.8,
@@ -389,7 +389,7 @@
       "delta_cost_fc": 0.7800000000000002,
       "delta_acs_fc": 2.698175000000006,
       "sweet_spot_fc": 0,
-      "pareto_fc": 1,
+      "pareto_fc": 0,
       "acs_per_dollar_index": 14.492466281310213,
       "marginal_acs_index": 2.6714603960396106,
       "elasticity_acs_index": 0.13794864283365788,
@@ -549,7 +549,7 @@
       "delta_cost_fc": 4,
       "delta_acs_fc": 5.887316666666656,
       "sweet_spot_fc": 1,
-      "pareto_fc": 1,
+      "pareto_fc": 0,
       "acs_per_dollar_index": 9.261363636363635,
       "marginal_acs_index": 2.2730952380952343,
       "elasticity_acs_index": 0.15684668116334796,
@@ -8263,7 +8263,7 @@
       "anti": 71.8,
       "elo": null,
       "lcr": null,
-      "cost": null,
+      "cost": 1.09,
       "tokens": null,
       "approved": null,
       "model": "Mistral Large 4",
@@ -8280,15 +8280,15 @@
       "frontier": false,
       "acs_per_million_tokens": null,
       "fc_per_million_tokens": null,
-      "fc_per_dollar": null,
-      "acs_per_dollar_fc": null,
+      "fc_per_dollar": 13.761467889908255,
+      "acs_per_dollar_fc": 21.667584097859326,
       "marginal_acs_fc": null,
       "elasticity_acs_fc": null,
       "effort_from_fc": null,
       "delta_cost_fc": null,
       "delta_acs_fc": null,
       "sweet_spot_fc": null,
-      "pareto_fc": null,
+      "pareto_fc": 0,
       "acs_per_dollar_index": null,
       "marginal_acs_index": null,
       "elasticity_acs_index": null,
@@ -8297,8 +8297,8 @@
       "delta_acs_index": null,
       "sweet_spot_index": null,
       "pareto_index": null,
-      "mlcr": null,
-      "gdp_pdf": null,
+      "mlcr": 17.8,
+      "gdp_pdf": 17.6,
       "gdp_pdf_mean": 71.2,
       "gdp_pdf_surge": 32.8,
       "metric_updates": {
@@ -8313,6 +8313,26 @@
           "captured_on": "2026-12-15",
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
+        },
+        "mlcr": {
+          "url": "https://artificialanalysis.ai/models/mistral-large-4/",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "MLCR-AA pass rate"
+        },
+        "gdp_pdf": {
+          "url": "https://artificialanalysis.ai/models/mistral-large-4/",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA All-pass"
+        },
+        "cost": {
+          "url": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "FrontierCode-AA 2.0 USD/task",
+          "mirror": "BenchSift",
+          "precision": "as displayed"
         }
       },
       "harvey_lab_aa": null,
@@ -8473,7 +8493,7 @@
       "personality_geometric": 41.56071671460745,
       "personality_arithmetic": 46.95,
       "personality": 45.87214334292149,
-      "faithfulness_coverage": 0,
+      "faithfulness_coverage": 1,
       "faithfulness": null,
       "personality_faithfulness": null,
       "pt_natural_sounding": null,
@@ -8536,7 +8556,10 @@
       "pt_elo_confident": null,
       "pt_opinionated": null,
       "pt_elo_opinionated": null,
-      "personality_trait_coverage": 0
+      "personality_trait_coverage": 0,
+      "cost_source": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+      "cost_source_date": "2026-12-16",
+      "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0 (132 tasks)"
     },
     {
       "fc": 13.6,
@@ -9487,7 +9510,7 @@
       "anti": 69.5,
       "elo": null,
       "lcr": 69,
-      "cost": null,
+      "cost": 1.3,
       "tokens": null,
       "approved": null,
       "model": "Nemotron 3.5 Super VL",
@@ -9504,15 +9527,15 @@
       "frontier": false,
       "acs_per_million_tokens": null,
       "fc_per_million_tokens": null,
-      "fc_per_dollar": null,
-      "acs_per_dollar_fc": null,
+      "fc_per_dollar": 4.692307692307692,
+      "acs_per_dollar_fc": 11.052948717948718,
       "marginal_acs_fc": null,
       "elasticity_acs_fc": null,
       "effort_from_fc": null,
       "delta_cost_fc": null,
       "delta_acs_fc": null,
       "sweet_spot_fc": null,
-      "pareto_fc": null,
+      "pareto_fc": 0,
       "acs_per_dollar_index": null,
       "marginal_acs_index": null,
       "elasticity_acs_index": null,
@@ -9534,6 +9557,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "cost": {
+          "url": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "FrontierCode-AA 2.0 USD/task",
+          "mirror": "BenchSift",
+          "precision": "as displayed"
         }
       },
       "gdp_pdf": 8,
@@ -9695,7 +9726,10 @@
       "pt_elo_confident": null,
       "pt_opinionated": null,
       "pt_elo_opinionated": null,
-      "personality_trait_coverage": 0
+      "personality_trait_coverage": 0,
+      "cost_source": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+      "cost_source_date": "2026-12-16",
+      "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0 (132 tasks)"
     },
     {
       "fc": 38.4,
@@ -11017,7 +11051,7 @@
       "anti": 73.3,
       "elo": 1630,
       "lcr": 83.3,
-      "cost": null,
+      "cost": 1.26,
       "tokens": null,
       "approved": null,
       "model": "Inkling 2 Small",
@@ -11034,15 +11068,15 @@
       "frontier": false,
       "acs_per_million_tokens": null,
       "fc_per_million_tokens": null,
-      "fc_per_dollar": null,
-      "acs_per_dollar_fc": null,
+      "fc_per_dollar": 20.158730158730158,
+      "acs_per_dollar_fc": 24.621997354497353,
       "marginal_acs_fc": null,
       "elasticity_acs_fc": null,
       "effort_from_fc": null,
       "delta_cost_fc": null,
       "delta_acs_fc": null,
       "sweet_spot_fc": null,
-      "pareto_fc": null,
+      "pareto_fc": 0,
       "acs_per_dollar_index": null,
       "marginal_acs_index": null,
       "elasticity_acs_index": null,
@@ -11064,6 +11098,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "cost": {
+          "url": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "FrontierCode-AA 2.0 USD/task",
+          "mirror": "BenchSift",
+          "precision": "as displayed"
         }
       },
       "gdp_pdf": 25.2,
@@ -11282,7 +11324,10 @@
       "pt_elo_confident": null,
       "pt_opinionated": null,
       "pt_elo_opinionated": null,
-      "personality_trait_coverage": 0
+      "personality_trait_coverage": 0,
+      "cost_source": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+      "cost_source_date": "2026-12-16",
+      "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0 (132 tasks)"
     },
     {
       "fc": 32.6629292929293,
@@ -11810,7 +11855,7 @@
       "anti": 42.27642276422764,
       "elo": null,
       "lcr": null,
-      "cost": null,
+      "cost": 3.75,
       "tokens": 3381986.6136363638,
       "approved": null,
       "model": "GPT-6.2 Astra",
@@ -11852,6 +11897,14 @@
           "published_on": "2026-11-17",
           "publisher": "Artificial Analysis",
           "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
+        },
+        "cost": {
+          "url": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "FrontierCode-AA 2.0 USD/task",
+          "mirror": "BenchSift",
+          "precision": "as displayed"
         }
       },
       "aa_index_cost_usd": 2.52,
@@ -11871,15 +11924,15 @@
       "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0 (132 tasks)",
       "acs_per_million_tokens": 17.759874502785646,
       "fc_per_million_tokens": 14.474137238291776,
-      "fc_per_dollar": null,
-      "acs_per_dollar_fc": null,
+      "fc_per_dollar": 13.053690235690238,
+      "acs_per_dollar_fc": 16.016975420875422,
       "marginal_acs_fc": null,
       "elasticity_acs_fc": null,
       "effort_from_fc": null,
       "delta_cost_fc": null,
       "delta_acs_fc": null,
       "sweet_spot_fc": null,
-      "pareto_fc": null,
+      "pareto_fc": 1,
       "acs_per_dollar_index": 23.834784852493186,
       "marginal_acs_index": 3.7909988776655865,
       "elasticity_acs_index": 0.1344701137327805,
@@ -11992,7 +12045,9 @@
       "pt_elo_confident": null,
       "pt_opinionated": null,
       "pt_elo_opinionated": null,
-      "personality_trait_coverage": 0
+      "personality_trait_coverage": 0,
+      "cost_source": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+      "cost_source_date": "2026-12-16"
     },
     {
       "fc": 45.3801767676768,
@@ -13011,7 +13066,7 @@
       "anti": 44.56993918331885,
       "elo": null,
       "lcr": null,
-      "cost": null,
+      "cost": 1.3,
       "tokens": 4613135.946969697,
       "approved": null,
       "model": "GPT-6.2 Sol",
@@ -13065,6 +13120,14 @@
           "published_on": "2026-11-17",
           "publisher": "Artificial Analysis",
           "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
+        },
+        "cost": {
+          "url": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "FrontierCode-AA 2.0 USD/task",
+          "mirror": "BenchSift",
+          "precision": "as displayed"
         }
       },
       "aa_index_cost_usd": 1.01,
@@ -13084,15 +13147,15 @@
       "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0 (132 tasks)",
       "acs_per_million_tokens": 12.055623701516588,
       "fc_per_million_tokens": 9.62030454715412,
-      "fc_per_dollar": null,
-      "acs_per_dollar_fc": null,
+      "fc_per_dollar": 34.13828671328669,
+      "acs_per_dollar_fc": 42.78017773892773,
       "marginal_acs_fc": null,
       "elasticity_acs_fc": null,
       "effort_from_fc": null,
       "delta_cost_fc": null,
       "delta_acs_fc": null,
       "sweet_spot_fc": null,
-      "pareto_fc": null,
+      "pareto_fc": 1,
       "acs_per_dollar_index": 55.06359510951094,
       "marginal_acs_index": 5.27039141414139,
       "elasticity_acs_index": 0.06377425069711105,
@@ -13332,7 +13395,9 @@
       "pt_elo_confident": 1101,
       "pt_opinionated": null,
       "pt_elo_opinionated": 967.3,
-      "personality_trait_coverage": 0
+      "personality_trait_coverage": 0,
+      "cost_source": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+      "cost_source_date": "2026-12-16"
     },
     {
       "fc": 9.3,
@@ -13820,7 +13885,7 @@
       "anti": 91.5,
       "elo": null,
       "lcr": null,
-      "cost": null,
+      "cost": 4.47,
       "tokens": 28158084.734848484,
       "approved": null,
       "model": "Gemini 4 Hydrogen",
@@ -13865,6 +13930,14 @@
           "captured_on": "2026-12-15",
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
+        },
+        "cost": {
+          "url": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "FrontierCode-AA 2.0 USD/task",
+          "mirror": "BenchSift",
+          "precision": "as displayed"
         }
       },
       "tb_source": "https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gemini-4-hydrogen",
@@ -13886,15 +13959,15 @@
       "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0 (132 tasks)",
       "acs_per_million_tokens": 1.8189935672936886,
       "fc_per_million_tokens": 1.3850373833037566,
-      "fc_per_dollar": null,
-      "acs_per_dollar_fc": null,
+      "fc_per_dollar": 8.724832214765101,
+      "acs_per_dollar_fc": 11.458473154362416,
       "marginal_acs_fc": null,
       "elasticity_acs_fc": null,
       "effort_from_fc": null,
       "delta_cost_fc": null,
       "delta_acs_fc": null,
       "sweet_spot_fc": null,
-      "pareto_fc": null,
+      "pareto_fc": 0,
       "acs_per_dollar_index": 16.208662974683545,
       "marginal_acs_index": 1.7854715762273892,
       "elasticity_acs_index": 0.06825627370008354,
@@ -14136,7 +14209,9 @@
       "pt_elo_confident": null,
       "pt_opinionated": null,
       "pt_elo_opinionated": null,
-      "personality_trait_coverage": 0
+      "personality_trait_coverage": 0,
+      "cost_source": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+      "cost_source_date": "2026-12-16"
     },
     {
       "fc": 26.9,
@@ -14637,7 +14712,7 @@
       "anti": 85.6,
       "elo": null,
       "lcr": null,
-      "cost": null,
+      "cost": 8.65,
       "tokens": 18729012.856060605,
       "approved": null,
       "model": "Gemini 4 Neon",
@@ -14679,6 +14754,14 @@
           "published_on": "2026-11-18",
           "publisher": "Artificial Analysis",
           "benchmark": "Harvey LAB-AA v1.1 hallucination-gated all-pass rate"
+        },
+        "cost": {
+          "url": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "FrontierCode-AA 2.0 USD/task",
+          "mirror": "BenchSift",
+          "precision": "as displayed"
         }
       },
       "aa_index_cost_usd": 6.44,
@@ -14698,15 +14781,15 @@
       "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0 (132 tasks)",
       "acs_per_million_tokens": 3.1343171750598064,
       "fc_per_million_tokens": 2.3706535064731082,
-      "fc_per_dollar": null,
-      "acs_per_dollar_fc": null,
+      "fc_per_dollar": 5.132947976878612,
+      "acs_per_dollar_fc": 6.786435452793834,
       "marginal_acs_fc": null,
       "elasticity_acs_fc": null,
       "effort_from_fc": null,
       "delta_cost_fc": null,
       "delta_acs_fc": null,
       "sweet_spot_fc": null,
-      "pareto_fc": null,
+      "pareto_fc": 0,
       "acs_per_dollar_index": 9.115320910973086,
       "marginal_acs_index": 0.5239320987654349,
       "elasticity_acs_index": 0.03420444664083918,
@@ -14986,7 +15069,9 @@
       "pt_elo_confident": 1165,
       "pt_opinionated": null,
       "pt_elo_opinionated": 951.2,
-      "personality_trait_coverage": 0
+      "personality_trait_coverage": 0,
+      "cost_source": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+      "cost_source_date": "2026-12-16"
     },
     {
       "fc": 26.4,
@@ -16248,7 +16333,7 @@
       "anti": 10.9,
       "elo": null,
       "lcr": null,
-      "cost": null,
+      "cost": 1.39,
       "tokens": null,
       "approved": null,
       "model": "Hy4",
@@ -16265,15 +16350,15 @@
       "frontier": false,
       "acs_per_million_tokens": null,
       "fc_per_million_tokens": null,
-      "fc_per_dollar": null,
-      "acs_per_dollar_fc": null,
+      "fc_per_dollar": 22.44604316546763,
+      "acs_per_dollar_fc": 26.85191846522782,
       "marginal_acs_fc": null,
       "elasticity_acs_fc": null,
       "effort_from_fc": null,
       "delta_cost_fc": null,
       "delta_acs_fc": null,
       "sweet_spot_fc": null,
-      "pareto_fc": null,
+      "pareto_fc": 0,
       "acs_per_dollar_index": null,
       "marginal_acs_index": null,
       "elasticity_acs_index": null,
@@ -16295,10 +16380,26 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "gdp_pdf_mean": {
+          "url": "https://atlas.village.dev/benchmarks/gdp-pdf-mean-criteria-artificial-analysis?tab=scores",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "GDP.pdf AA Mean Pass",
+          "mirror": "Atlas",
+          "snapshot": "2026-12-12"
+        },
+        "cost": {
+          "url": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "FrontierCode-AA 2.0 USD/task",
+          "mirror": "BenchSift",
+          "precision": "as displayed"
         }
       },
       "gdp_pdf": 21.6,
-      "gdp_pdf_mean": null,
+      "gdp_pdf_mean": 74.4,
       "gdp_pdf_surge": null,
       "harvey_lab_aa": null,
       "personality_traits": {},
@@ -16529,7 +16630,10 @@
       "pt_elo_confident": null,
       "pt_opinionated": null,
       "pt_elo_opinionated": null,
-      "personality_trait_coverage": 0
+      "personality_trait_coverage": 0,
+      "cost_source": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+      "cost_source_date": "2026-12-16",
+      "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0 (132 tasks)"
     },
     {
       "fc": 22,
@@ -16908,7 +17012,7 @@
       "accuracy": 27.2,
       "anti": 47.8,
       "elo": 1616,
-      "lcr": null,
+      "lcr": 74.3,
       "cost": null,
       "tokens": null,
       "approved": null,
@@ -16956,6 +17060,12 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "lcr": {
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "AA-LCR v1.1"
         }
       },
       "gdp_pdf": 9,
@@ -17103,7 +17213,7 @@
       "personality_geometric": 24.03242224877704,
       "personality_arithmetic": 26.175000000000004,
       "personality": 25.746484449755414,
-      "faithfulness_coverage": 1,
+      "faithfulness_coverage": 2,
       "faithfulness": null,
       "personality_faithfulness": null,
       "pt_natural_sounding": null,
@@ -17770,6 +17880,14 @@
           "captured_on": "2026-12-15",
           "publisher": "Surge AI",
           "benchmark": "GDP.pdf Surge v1.1"
+        },
+        "cost": {
+          "url": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "FrontierCode-AA 2.0 USD/task",
+          "mirror": "BenchSift",
+          "precision": "as displayed"
         }
       },
       "source_date_type": "retrieved_on",
@@ -17777,7 +17895,7 @@
       "source_note": "AA primary model page; GDPval-AA v2.1 not verified; no efficiency imputation.",
       "anti": 88.06,
       "elo": null,
-      "cost": null,
+      "cost": 3.25,
       "tokens": 10813354.856060605,
       "approved": null,
       "date": "2026-12-05",
@@ -17807,15 +17925,15 @@
       "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0 (132 tasks)",
       "acs_per_million_tokens": 3.3898513139168935,
       "fc_per_million_tokens": 2.607886301279998,
-      "fc_per_dollar": null,
-      "acs_per_dollar_fc": null,
+      "fc_per_dollar": 8.676923076923076,
+      "acs_per_dollar_fc": 11.278666205128205,
       "marginal_acs_fc": null,
       "elasticity_acs_fc": null,
       "effort_from_fc": null,
       "delta_cost_fc": null,
       "delta_acs_fc": null,
       "sweet_spot_fc": null,
-      "pareto_fc": null,
+      "pareto_fc": 0,
       "acs_per_dollar_index": 7.2156821194225715,
       "marginal_acs_index": 3.151497284644194,
       "elasticity_acs_index": 0.33498489465070663,
@@ -18057,7 +18175,9 @@
       "pt_elo_confident": null,
       "pt_opinionated": null,
       "pt_elo_opinionated": null,
-      "personality_trait_coverage": 0
+      "personality_trait_coverage": 0,
+      "cost_source": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+      "cost_source_date": "2026-12-16"
     },
     {
       "model": "MiniMax M4",
@@ -18115,6 +18235,14 @@
           "captured_on": "2026-12-12",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "cost": {
+          "url": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "FrontierCode-AA 2.0 USD/task",
+          "mirror": "BenchSift",
+          "precision": "as displayed"
         }
       },
       "source_date_type": "retrieved_on",
@@ -18122,7 +18250,7 @@
       "source_note": "AA primary model page; GDPval-AA v2.1 not verified; no efficiency imputation. AA effort not stated; BenchLeader distinguishes max on other benchmarks.",
       "anti": 58.39,
       "elo": null,
-      "cost": null,
+      "cost": 1.7,
       "tokens": 24309162.992424242,
       "approved": null,
       "date": "2026-12-05",
@@ -18154,15 +18282,15 @@
       "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0 (132 tasks)",
       "acs_per_million_tokens": 1.738842321713821,
       "fc_per_million_tokens": 1.3533991281498676,
-      "fc_per_dollar": null,
-      "acs_per_dollar_fc": null,
+      "fc_per_dollar": 19.352941176470587,
+      "acs_per_dollar_fc": 24.864589068627453,
       "marginal_acs_fc": null,
       "elasticity_acs_fc": null,
       "effort_from_fc": null,
       "delta_cost_fc": null,
       "delta_acs_fc": null,
       "sweet_spot_fc": null,
-      "pareto_fc": null,
+      "pareto_fc": 0,
       "acs_per_dollar_index": 24.29298931992337,
       "marginal_acs_index": null,
       "elasticity_acs_index": null,
@@ -18396,7 +18524,9 @@
       "pt_elo_confident": null,
       "pt_opinionated": null,
       "pt_elo_opinionated": null,
-      "personality_trait_coverage": 0
+      "personality_trait_coverage": 0,
+      "cost_source": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+      "cost_source_date": "2026-12-16"
     },
     {
       "fc": 20,
@@ -22483,7 +22613,7 @@
       "elo": null,
       "lcr": null,
       "gdp": null,
-      "cost": null,
+      "cost": 0.457,
       "tokens": null,
       "approved": null,
       "source": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
@@ -22521,6 +22651,20 @@
           "captured_on": "2026-12-15",
           "publisher": "Artificial Analysis",
           "benchmark": "GDP.pdf (AA) all-pass rate"
+        },
+        "mlcr": {
+          "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "MLCR-AA pass rate"
+        },
+        "cost": {
+          "url": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+          "captured_on": "2026-12-16",
+          "publisher": "Artificial Analysis",
+          "benchmark": "FrontierCode-AA 2.0 USD/task",
+          "mirror": "BenchSift",
+          "precision": "as displayed"
         }
       },
       "tb_source": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
@@ -22533,10 +22677,10 @@
       "aa_index_cost_benchmark": "AA Intelligence Index v5.0.2",
       "acs_per_million_tokens": null,
       "fc_per_million_tokens": null,
-      "fc_per_dollar": null,
-      "acs_per_dollar_fc": null,
+      "fc_per_dollar": 62.14442013129102,
+      "acs_per_dollar_fc": 79.26870897155361,
       "acs_per_dollar_index": 42.270478413068844,
-      "mlcr": null,
+      "mlcr": 32.2,
       "gdp_pdf": 22.8,
       "gdp_pdf_mean": null,
       "gdp_pdf_surge": null,
@@ -22546,7 +22690,7 @@
       "delta_cost_fc": null,
       "delta_acs_fc": null,
       "sweet_spot_fc": null,
-      "pareto_fc": null,
+      "pareto_fc": 0,
       "marginal_acs_index": null,
       "elasticity_acs_index": null,
       "effort_from_index": null,
@@ -22647,7 +22791,7 @@
       "personality_geometric": 58.15181732881472,
       "personality_arithmetic": 63.625,
       "personality": 62.53036346576295,
-      "faithfulness_coverage": 0,
+      "faithfulness_coverage": 1,
       "faithfulness": null,
       "personality_faithfulness": null,
       "pt_natural_sounding": null,
@@ -22710,7 +22854,10 @@
       "pt_elo_confident": null,
       "pt_opinionated": null,
       "pt_elo_opinionated": null,
-      "personality_trait_coverage": 0
+      "personality_trait_coverage": 0,
+      "cost_source": "https://benchsift.nxtaigen.com/benchmarks/frontiercode",
+      "cost_source_date": "2026-12-16",
+      "efficiency_benchmark": "Artificial Analysis FrontierCode 2.0 (132 tasks)"
     }
   ],
   "score_weights": {
@@ -22737,7 +22884,7 @@
     "sweet_spot_threshold": 0.95,
     "pareto": "ACS completo, não dominado globalmente por benchmark",
     "marginal": "Esforços observados com cobertura idêntica; divisão apenas com custo crescente",
-    "refresh_scope": "Parcial: 43 configurações rechecadas, 15 medições de tokens atualizadas no ranking ativo, 7 novas configurações (incluindo Muse Ember 1.1 Max). Curadoria: 7 modelos e 22 configurações retirados; 42 modelos e 100 configurações ativos. Atualização 11/12/2026: GPT-6.3 Astra (Low a Max e Persistent), 43 modelos e 106 configurações ativas. Persistent não é um degrau de effort; custos e tokens FC faltantes permanecem nulos. Atualização 12/12/2026: Beam 1.0 e Gemini 3.5 Flash-Lite; effort não informado; 45 modelos e 108 configurações ativas. Curadoria 15/12/2026: cinco famílias excluídas integralmente; 42 modelos e 108 configurações ativos; Pareto recalculado.",
+    "refresh_scope": "Parcial: 43 configurações rechecadas, 15 medições de tokens atualizadas no ranking ativo, 7 novas configurações (incluindo Muse Ember 1.1 Max). Curadoria: 7 modelos e 22 configurações retirados; 42 modelos e 100 configurações ativos. Atualização 11/12/2026: GPT-6.3 Astra (Low a Max e Persistent), 43 modelos e 106 configurações ativas. Persistent não é um degrau de effort; custos e tokens FC faltantes permanecem nulos. Atualização 12/12/2026: Beam 1.0 e Gemini 3.5 Flash-Lite; effort não informado; 45 modelos e 108 configurações ativas. Curadoria 15/12/2026: cinco famílias excluídas integralmente; 42 modelos e 108 configurações ativos; Pareto recalculado. Atualização parcial 16/12/2026: preenchimento de lacunas com correspondência exata; custos FrontierCode 2.0 (BenchSift), MLCR-AA, GDP.pdf All-pass, AA-LCR e Mean Pass; sem alteração de ACS ou pesos.",
     "approved": "Requer taxa binária de aprovação publicada",
     "tokens": "Entrada + resposta + raciocínio; cacheável é subconjunto da entrada"
   },
@@ -22780,7 +22927,7 @@
   },
   "personality": {
     "version": "Personality v1.1",
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "trait_scale": "AA published trait percentiles 1–100 (not Elo); raw traits, no estimated ranks",
     "group_weights": {
       "expressiveness": 0.25,
@@ -22805,8 +22952,8 @@
       "configurations": 108,
       "models": 42,
       "harvey_lab_aa": 33,
-      "mlcr": 75,
-      "lcr": 57,
+      "mlcr": 77,
+      "lcr": 58,
       "faithfulness": 16,
       "personality_traits_complete": 0,
       "personality_complete": 40,
@@ -22829,7 +22976,7 @@
       "indexes_mirror": "https://phaseo.app/benchmarks/aa-personalitybench-transparency",
       "trait_elo_mirror": "https://www.mypriors.com/benchmarks/aa-personality-expressiveness"
     },
-    "collection_note": "Partial index collection from Phaseo (2026-12-08) and Priors, with per-cell provenance; exact model/effort only. Personality uses all eight official indexes independently of Faithfulness. Combined score requires both. Raw trait Elo and percentiles remain available for inspection, not scoring. Existing MLCR, LCR and Harvey values preserved; no missing-data imputation. 2026-12-15: primary AA per-model FAQ refresh, eight rounded published percentiles per configuration from the same page; prior values and provenance archived in aa_personality_history. Other efforts remain unchanged. Second FAQ batch checked remaining model families; complete primary results for 40 families. Among active model families, two still lack verified complete indexes.",
+    "collection_note": "Partial index collection from Phaseo (2026-12-08) and Priors, with per-cell provenance; exact model/effort only. Personality uses all eight official indexes independently of Faithfulness. Combined score requires both. Raw trait Elo and percentiles remain available for inspection, not scoring. Existing MLCR, LCR and Harvey values preserved; no missing-data imputation. 2026-12-15: primary AA per-model FAQ refresh, eight rounded published percentiles per configuration from the same page; prior values and provenance archived in aa_personality_history. Other efforts remain unchanged. Second FAQ batch checked remaining model families; complete primary results for 40 families. Among active model families, two still lack verified complete indexes. 2026-12-16: MLCR/LCR pendentes confirmados em páginas primárias AA; cobertura e Faithfulness recalculadas.",
     "index_scale": "AA official index percentiles 1–100; Slop inverted once",
     "combined_weights": {
       "personality": 0.8,
