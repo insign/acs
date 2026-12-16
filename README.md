@@ -14,7 +14,24 @@ python3 -m http.server
 # http://localhost:8000/
 ```
 
-## ACS v1.8 (10/12/2026)
+## ACS v1.9 (16/12/2026)
+
+| Métrica | Peso | Sem MLCR |
+|---|---:|---:|
+| FrontierCode 2.0 | 20% | 22,22% |
+| AA-Briefcase v1.1 | 20% | 22,22% |
+| Confiabilidade | 20% | 22,22% |
+| HLE-Diamond | 20% | 22,22% |
+| Terminal-Bench 4.1 (fallback 4.0) | 10% | 11,11% |
+| MLCR-AA | 10% | — |
+
+Briefcase usa o Elo geral publicado, convertido por `clamp((Elo - 500)/2000, 0, 1) * 100`, conforme a [metodologia AA](https://artificialanalysis.ai/methodology/intelligence-benchmarking). Elo bruto e normalizado disponíveis no JSON e no gráfico. Snapshot de 16/12/2026, sem misturar esforços ou imputar resultados. Se faltar apenas MLCR, a soma ponderada das cinco métricas é dividida por 0,90; se faltar qualquer métrica obrigatória, ACS é nulo. Confiabilidade mantém a fórmula anterior. GDP.pdf, GDPval, Personality, Faithfulness, custos e tokens permanecem independentes.
+
+Cobertura: 106/108 Briefcase; 77/108 MLCR; 105/108 ACS calculáveis (75 completos e 30 com redistribuição). O valor anterior está em `acs_v18_1`; `acs_coverage`, `missing_metrics` e `effective_score_weights` registram a cobertura e os pesos efetivos. Qwen3.8 Max (Max) e Mistral Large 4 (High) não receberam Elo sem confirmação exata. As demais lacunas mantêm nulo. Pareto exige cobertura completa; eficiência e sweet spot recalculados conforme as regras anteriores.
+
+Recalcular dados materializados: `node acs-score.js`. Testar: `node acs-score.js --test`. O arquivo `acs-data.json` permanece a fonte de dados do site.
+
+## Histórico: ACS v1.8 (10/12/2026)
 
 - 45% FrontierCode 2.0, 25% confiabilidade, 20% HLE-Diamond, 10% Terminal-Bench (4.1 preferencial, 4.0 fallback). GDPval histórico fora da fórmula.
 - Eficiência: ACS/US$, ME, elasticidade, Sweet Spot (95%), Pareto e ACS por milhão de tokens. Custos FC e AA Index separados. Custo por aprovação só com taxa binária verificada.
