@@ -124,6 +124,18 @@
       opacity: 0.82;
     }
 
+    .pareto-frontier {
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-dasharray: 6 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      opacity: 0.8;
+      pointer-events: none;
+      vector-effect: non-scaling-stroke;
+    }
+
     .point {
       cursor: pointer;
       outline: none;
@@ -673,6 +685,14 @@
                           class="series"
                           :stroke="seg.color"
                           :points="seg.points"
+                        />
+
+                        <polyline
+                          v-if="chartData.paretoLine"
+                          class="pareto-frontier"
+                          :points="chartData.paretoLine"
+                          role="img"
+                          aria-label="Fronteira de Pareto global (pontos visíveis)"
                         />
 
                         <g v-if="ruler.visible" aria-hidden="true" pointer-events="none">
@@ -1463,7 +1483,7 @@
 
           const visibleChartRows = chartCandidates.value.filter((r) => !state.hidden.has(r.model));
           if (!visibleChartRows.length) {
-            return { viewBox, width: W, height: H, pad, empty: true, yTicks: [], xTicks: [], polylines: [], points: [] };
+            return { viewBox, width: W, height: H, pad, empty: true, yTicks: [], xTicks: [], polylines: [], points: [], paretoLine: '' };
           }
 
           const ys = visibleChartRows.map((r) => r[k]);
@@ -1554,7 +1574,14 @@
             }
           }
 
-          return { viewBox, width: W, height: H, pad, empty: false, yTicks, xTicks, polylines, points };
+          // Join only measured, visible members of the global Pareto frontier.
+          // Filtering never promotes a dominated configuration to the frontier.
+          const paretoPoints = points.filter(p => p.pareto)
+            .sort((a, b) => a.cx - b.cx || b.cy - a.cy);
+          const paretoCoords = [...new Set(paretoPoints.map(p => `${p.cx},${p.cy}`))];
+          const paretoLine = paretoCoords.length > 1 ? paretoCoords.join(' ') : '';
+
+          return { viewBox, width: W, height: H, pad, empty: false, yTicks, xTicks, polylines, points, paretoLine };
         });
 
         const footerSummary = computed(() => {
