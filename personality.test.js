@@ -22,3 +22,5 @@ const mixed=derive({...row(80),mlcr:50,harvey_lab_aa:50,lcr:50});approx(mixed.pe
 const raw=derive({personality_trait_elo:{truthful:1200},personality_traits:{truthful:79}});assert.equal(raw.pt_elo_truthful,1200);assert.equal(raw.pt_truthful,79);assert.equal(raw.personality,null);
 assert.equal(derive({aa_personality_indexes:{slop:8}}).ps_anti_slop,93);
 console.log('Personality tests passed');
+
+assert.equal(require('./personality.js').version, '1.1.1');
