@@ -48,7 +48,7 @@ Personality exige os oito índices e não depende de Faithfulness; Faithfulness 
 
 ### Cobertura
 
-113 configurações: 14 com Personality, 17 com Faithfulness, 7 com ambas. 205 valores de índices em 35 configurações; 240 valores Elo de 8 configurações. Coleta parcial, sem estimar dados ausentes. Consulte as fontes por célula em `acs-data.json`.
+113 configurações: 40 com Personality, 17 com Faithfulness, 11 com ambas. 329 valores de índices em 46 configurações; 240 valores Elo de 8 configurações. Os oito índices de 40 modelos foram obtidos diretamente das FAQs de cada modelo na Artificial Analysis (percentis inteiros publicados); valores anteriores preservados em histórico. Coleta parcial por esforço, sem estimar dados ausentes. Consulte as fontes por célula em `acs-data.json`.
 
 Fontes: [PersonalityBench](https://artificialanalysis.ai/evaluations/aa-personalitybench/indexes), [Phaseo](https://phaseo.app/benchmarks/aa-personalitybench-transparency), [Priors](https://www.mypriors.com/benchmarks/aa-personality-expressiveness), [Harvey LAB-AA](https://artificialanalysis.ai/evaluations/harvey-lab-aa).
 
