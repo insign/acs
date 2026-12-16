@@ -35,3 +35,7 @@ python3 -m http.server
 ## Pós-mudança
 
 Conferir deploy `success` no Pages, `https://acs-1yn.pages.dev/` 200 e `https://acs.helio.me/` 200.
+
+## Curadoria permanente (16/12/2026)
+
+Não reincluir `GPT-6.2 Astra` nem `DeepSeek V4.1 Flash-1017` nos registros, salvo nova instrução explícita do usuário. Foram removidos do JSON, não apenas ocultados no frontend.
