@@ -27,13 +27,13 @@ python3 -m http.server
 
 Briefcase usa o Elo geral publicado, convertido por `clamp((Elo - 500)/2000, 0, 1) * 100`, conforme a [metodologia AA](https://artificialanalysis.ai/methodology/intelligence-benchmarking). Elo bruto e normalizado disponíveis no JSON e no gráfico. Snapshot de 16/12/2026, sem misturar esforços ou imputar resultados. Se faltar apenas MLCR, a soma ponderada das cinco métricas é dividida por 0,90; se faltar qualquer métrica obrigatória, ACS é nulo. Confiabilidade mantém a fórmula anterior. GDP.pdf, GDPval, Personality, Faithfulness, custos e tokens permanecem independentes.
 
-Cobertura: 98/100 Briefcase; 71/100 MLCR; 97/100 ACS calculáveis (69 completos e 28 com redistribuição). O valor anterior está em `acs_v18_1`; `acs_coverage`, `missing_metrics` e `effective_score_weights` registram a cobertura e os pesos efetivos. Qwen3.8 Max (Max) e Mistral Large 4 (High) não receberam Elo sem confirmação exata. As demais lacunas mantêm nulo. Pareto exige cobertura completa; eficiência e sweet spot recalculados conforme as regras anteriores.
+Cobertura: 97/99 Briefcase; 71/99 MLCR; 96/99 ACS calculáveis (69 completos e 27 com redistribuição). O valor anterior está em `acs_v18_1`; `acs_coverage`, `missing_metrics` e `effective_score_weights` registram a cobertura e os pesos efetivos. Qwen3.8 Max (Max) e Mistral Large 4 (High) não receberam Elo sem confirmação exata. As demais lacunas mantêm nulo. Pareto exige cobertura completa; eficiência e sweet spot recalculados conforme as regras anteriores.
 
 Recalcular dados materializados: `node acs-score.js`. Testar: `node acs-score.js --test`. O arquivo `acs-data.json` permanece a fonte de dados do site.
 
 ### Curadoria e apresentação (16/12/2026)
 
-GPT-6.2 Astra e DeepSeek V4.1 Flash-1017 removidos dos dados ativos (8 configurações); não reincluir automaticamente. A base contém 40 modelos e 100 configurações. O padrão para novos visitantes e para redefinição de filtros é: Claude Fable 5.2, GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5, GPT-6.2 Sol, DeepSeek V4.1 Flash-1214. Preferências existentes são preservadas quando válidas. Astra 6.3 usa branco no escuro e preto no claro; Sol 6.2 usa amarelo; Neon usa vermelho.
+GPT-6.2 Astra e DeepSeek V4.1 Flash-1017 removidos dos dados ativos (8 configurações); não reincluir automaticamente. O effort Persistent também foi removido permanentemente, sem reinclusão automática. A base contém 40 modelos e 99 configurações. O padrão para novos visitantes e para redefinição de filtros é: Claude Fable 5.2, GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5, GPT-6.2 Sol, DeepSeek V4.1 Flash-1214. Preferências existentes são preservadas quando válidas. Astra 6.3 usa branco no escuro e preto no claro; Sol 6.2 usa amarelo; Neon usa vermelho.
 
 ## Histórico: ACS v1.8 (10/12/2026)
 
@@ -69,7 +69,7 @@ Personality exige os oito índices e não depende de Faithfulness; Faithfulness 
 
 ### Cobertura
 
-100 configurações de 40 modelos: 38 com Personality, 16 com Faithfulness, 11 com ambas. 309 valores de índices em 41 configurações; 210 valores Elo de 7 configurações completas. Os oito índices de 38 configurações foram obtidos diretamente das FAQs de cada modelo na Artificial Analysis (percentis inteiros publicados); valores anteriores preservados em histórico. Coleta parcial por esforço, sem estimar dados ausentes. Consulte as fontes por célula em `acs-data.json`.
+99 configurações de 40 modelos: 38 com Personality, 16 com Faithfulness, 11 com ambas. 309 valores de índices em 41 configurações; 210 valores Elo de 7 configurações completas. Os oito índices de 38 configurações foram obtidos diretamente das FAQs de cada modelo na Artificial Analysis (percentis inteiros publicados); valores anteriores preservados em histórico. Coleta parcial por esforço, sem estimar dados ausentes. Consulte as fontes por célula em `acs-data.json`.
 
 Fontes: [PersonalityBench](https://artificialanalysis.ai/evaluations/aa-personalitybench/indexes), [Phaseo](https://phaseo.app/benchmarks/aa-personalitybench-transparency), [Priors](https://www.mypriors.com/benchmarks/aa-personality-expressiveness), [Harvey LAB-AA](https://artificialanalysis.ai/evaluations/harvey-lab-aa).
 
