@@ -120,6 +120,26 @@ function derivePersonality(row,groups,fw,inverted){
     out.personality_arithmetic=Math.min(100,a);out.personality_geometric=Math.min(100,g);out.personality=Math.min(100,.8*a+.2*g);
     out.personality_stddev=sd;out.personality_balance=Math.max(0,100-2*sd);
   }
+  // Separate provisional metrics: official aggregate percentiles, not our 30-trait score.
+  // No missing-index reweighting. Communication-only intentionally excludes Faithfulness.
+  const aa = Object.entries(groups).map(([name,g])=>{
+    const v=out["aa_ps_"+(name==="anti_slop"?"slop":name)];
+    return [v==null?null:name==="anti_slop"?101-v:v,g.weight];
+  });
+  const blend=(items,total)=>{
+    if(!items.every(([v])=>valid(v)))return null;
+    const a=items.reduce((s,[v,w])=>s+w*v/total,0);
+    const geo=items.some(([v])=>v===0)?0:Math.exp(items.reduce((s,[v,w])=>s+w/total*Math.log(v),0));
+    return Math.min(100,.8*a+.2*geo);
+  };
+  out.personality_aa_coverage=aa.filter(([v])=>valid(v)).length;
+  out.personality_aa_communication=blend(aa,.8);
+  out.personality_aa_provisional=blend([...aa,[out.faithfulness,.2]],1);
+  // Raw Elo is not a percentile. Keep it available for inspection, never substitute it.
+  for(const key of all){
+    const v=row.personality_trait_elo?.[key];
+    out["pt_elo_"+key]=typeof v==="number"&&Number.isFinite(v)?v:null;
+  }
   return out;
 }
 const derive = row => derivePersonality(row,GROUPS,FAITHFULNESS_WEIGHTS,INVERTED);
