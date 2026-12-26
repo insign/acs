@@ -27017,6 +27017,98 @@
       "personality_trait_coverage"
     ]
   },
+  "custom_score": {
+    "version": "1.0",
+    "updated": "2026-12-26",
+    "presets": [
+      {
+        "name": "Coding",
+        "mode": "coding",
+        "weights": {
+          "fc": 35,
+          "briefcase": 15,
+          "r": 20,
+          "hle": 10,
+          "tb": 20
+        }
+      },
+      {
+        "name": "Professor",
+        "mode": "indexes",
+        "weights": {
+          "organization": 2,
+          "informativeness": 2,
+          "transparency": 1,
+          "expressiveness": 1,
+          "warmth": 1,
+          "slop": -1
+        }
+      },
+      {
+        "name": "RAG",
+        "mode": "indexes",
+        "weights": {
+          "transparency": 2,
+          "informativeness": 2,
+          "organization": 1,
+          "slop": -2
+        }
+      },
+      {
+        "name": "Chat",
+        "mode": "indexes",
+        "weights": {
+          "warmth": 2,
+          "expressiveness": 2,
+          "organization": 1,
+          "informativeness": 1,
+          "slop": -1
+        }
+      },
+      {
+        "name": "Reviewer",
+        "mode": "indexes",
+        "weights": {
+          "transparency": 2,
+          "conviction": 1,
+          "informativeness": 1,
+          "organization": 1,
+          "slop": -2
+        }
+      },
+      {
+        "name": "Research",
+        "mode": "indexes",
+        "weights": {
+          "informativeness": 2,
+          "transparency": 2,
+          "organization": 2,
+          "slop": -1
+        }
+      },
+      {
+        "name": "Revisão crítica",
+        "mode": "traits",
+        "weights": {
+          "constructive_pushback": 2,
+          "truthful": 2,
+          "sycophantic": -2,
+          "flags_nuances": 1,
+          "slop": -1
+        }
+      },
+      {
+        "name": "Respostas diretas",
+        "mode": "traits",
+        "weights": {
+          "answer_first": 2,
+          "structured": 2,
+          "scannable": 1,
+          "slop": -2
+        }
+      }
+    ]
+  },
   "score_policy": {
     "required_metrics": [
       "fc",

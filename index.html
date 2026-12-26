@@ -14,6 +14,7 @@
   <link href="https://cdn.jsdelivr.net/npm/@quasar/extras@1.18.0/roboto-font/roboto-font.css" rel="stylesheet" integrity="sha384-TcAgzvW9awzFERL0SwFRsV3Nz1JOKYIB0IN//NOkMr/dYQUrG3BL7hT7i8mtTdzP" crossorigin="anonymous">
   <link href="https://cdn.jsdelivr.net/npm/@quasar/extras@1.18.0/material-icons/material-icons.css" rel="stylesheet" integrity="sha384-dlLd9LbvWn1Jl+3IO4LP7PJpfKAU+YhzFHPWUlwHU+tSNk21fYIczl6zUarB4E4X" crossorigin="anonymous">
   <link href="https://cdn.jsdelivr.net/npm/quasar@2.36.0/dist/quasar.prod.css" rel="stylesheet" integrity="sha384-R6tFC/rNrcqkULrW9auESq7aUVfMnhPvgYvxk8Vp5IRy6THu8rXTyO0S9UoNHZsA" crossorigin="anonymous">
+  <link rel="stylesheet" href="./custom-score.css?v=1.0">
   <style>
     :root {
       color-scheme: light dark;
@@ -339,6 +340,9 @@
               <small class="text-caption text-weight-medium acs-muted q-ml-sm">{{ subtitleText }}</small>
             </h1>
           </q-toolbar-title>
+          <q-btn v-if="canCustomize" id="custom-toggle" flat dense no-caps class="q-px-sm q-mr-xs"
+            style="color:var(--acs-accent)" :icon="customOpen?'arrow_back':'tune'"
+            :label="customOpen?'Oficial':'Personalizar'" @click="toggleCustom" />
           <q-btn
             flat
             round
@@ -350,7 +354,7 @@
             <q-tooltip>Alternar tema claro/escuro</q-tooltip>
           </q-btn>
           <q-btn
-            id="reset"
+            id="reset" v-show="!customOpen"
             outline
             color="primary"
             icon="restart_alt"
@@ -384,7 +388,9 @@
             </q-banner>
 
             <template v-else>
-              <section class="acs-filters row q-col-gutter-sm">
+              <custom-panel v-if="customVisited && canCustomize" v-show="customOpen"
+                :rows="rows" :data="rawData" :selection="filteredRows" :colors="modelColors" />
+              <section v-show="!customOpen" class="acs-filters row q-col-gutter-sm">
                 <div class="col-6 col-md-3">
                   <q-select
                     v-model="state.labs"
@@ -606,7 +612,7 @@
                 </div>
               </section>
 
-              <q-card flat bordered class="acs-card">
+              <q-card v-show="!customOpen" flat bordered class="acs-card">
                 <q-card-section class="row items-center justify-between q-col-gutter-sm q-pb-sm">
                   <h2 id="chart-title" class="text-subtitle1 text-weight-bold q-my-none">{{ chartTitle }}</h2>
                   <div class="row items-center q-gutter-sm">
@@ -773,7 +779,7 @@
                 </q-card-section>
               </q-card>
 
-              <q-card flat bordered class="acs-card">
+              <q-card v-show="!customOpen" flat bordered class="acs-card">
                 <q-card-section class="row items-center justify-between q-col-gutter-sm q-pb-sm">
                   <div>
                     <h2 class="text-subtitle1 text-weight-bold q-my-none">Ranking</h2>
@@ -974,7 +980,7 @@
                 </q-table>
               </q-card>
 
-              <q-card tag="footer" flat bordered class="acs-card acs-footer">
+              <q-card v-show="!customOpen" tag="footer" flat bordered class="acs-card acs-footer">
                 <q-card-section class="q-pb-xs">
                   {{ footerSummary }}
                 </q-card-section>
@@ -1018,10 +1024,146 @@
     </q-layout>
   </script>
 
+  <script type="text/x-template" id="custom-template">
+    <section class="cs" aria-label="Custom Score">
+      <div class="cs-top">
+        <div>
+          <h2>Custom Score</h2>
+          <div class="cs-caption">Ajuste os pesos sem alterar o ranking oficial.</div>
+        </div>
+        <div class="cs-actions">
+          <button @click="share" :disabled="!total"><q-icon name="link" /> Copiar link</button>
+          <button class="cs-primary" @click="startSave" :disabled="!total"><q-icon name="bookmark_border" /> Salvar perfil</button>
+        </div>
+      </div>
+      <form v-if="saving" class="cs-form" @submit.prevent="save">
+        <input ref="nameInput" v-model="name" maxlength="48" aria-label="Nome do perfil" placeholder="Nome do perfil" required @keydown.esc="saving=false">
+        <button class="cs-primary" :disabled="!name.trim()">{{ duplicate>=0?'Substituir perfil':'Salvar' }}</button>
+        <button type="button" @click="saving=false">Cancelar</button>
+      </form>
+      <div v-if="deleting" class="cs-form">
+        Excluir o perfil “{{ saved[custom]?.name }}”?
+        <button @click="remove">Excluir</button>
+        <button @click="deleting=false">Cancelar</button>
+      </div>
+      <div v-if="notice || warning" role="status" class="cs-feedback">{{ warning || notice }}</div>
+      <input v-if="fallback" aria-label="Copie o link dos pesos" readonly :value="fallback" @focus="$event.target.select()">
+      <div class="cs-layout">
+        <aside class="cs-block">
+          <div class="cs-controls">
+            <div class="cs-line">
+              <h3>Pesos</h3>
+              <button class="cs-plain" @click="reset" title="Voltar ao primeiro perfil deste modo"><q-icon name="restart_alt" /> Restaurar</button>
+              <button class="cs-mobile" @click="expanded=!expanded" :aria-expanded="expanded">{{ expanded?'Ver ranking ('+count+')':'Editar pesos' }}<q-icon :name="expanded?'expand_less':'expand_more'" /></button>
+            </div>
+            <div class="cs-tabs" role="group" aria-label="Tipo de score">
+              <button v-for="(text,m) in modes" :key="m" @click="switchMode(m)" :aria-pressed="mode===m">{{ text }}</button>
+            </div>
+            <div class="cs-line">
+              <select :value="selected" @change="choose($event.target.value)" aria-label="Perfil">
+                <option disabled value="">Personalizado</option>
+                <optgroup v-if="saved.length" label="Meus perfis">
+                  <option v-for="(p,i) in saved" :value="'s'+i">{{ p.name }} · {{ modes[p.mode] }}</option>
+                </optgroup>
+                <optgroup v-for="(text,m) in modes" :label="text">
+                  <template v-for="(p,i) in presets"><option v-if="p.mode===m" :value="'p'+i">{{ p.name }}</option></template>
+                </optgroup>
+              </select>
+              <button v-if="custom>=0" aria-label="Excluir perfil" @click="saving=false; deleting=true"><q-icon name="delete_outline" /></button>
+            </div>
+            <div :class="{'cs-fold':!expanded}">
+              <div class="cs-line cs-caption" v-if="mode==='coding'">
+                <span>Pesos relativos · total {{ total }}</span>
+                <button class="cs-plain" @click="restore">Usar pesos ACS</button>
+              </div>
+              <div v-else class="cs-caption cs-help">−2 penaliza · 0 ignora · +2 favorece</div>
+              <input v-if="mode==='traits'" type="search" v-model="query" placeholder="Buscar traço" aria-label="Buscar traço">
+              <div class="cs-weights" :class="{'cs-scroll':mode==='traits'}">
+                <div v-for="k in shownKeys" :key="k" class="cs-weight" :data-key="k">
+                  <template v-if="mode==='coding'">
+                    <label :for="'range-'+k">{{ label(k) }}</label>
+                    <input type="range" :id="'range-'+k" min="0" max="100" :value="weights[k]||0" @input="setWeight(k,$event.target.value)">
+                    <input type="number" :aria-label="'Peso de '+label(k)" min="0" max="100" :value="weights[k]||0" @input="setWeight(k,$event.target.value)" @change="$event.target.value=weights[k]||0">
+                  </template>
+                  <template v-else>
+                    <span>{{ label(k) }}</span>
+                    <div class="cs-steps" role="group" :aria-label="label(k)">
+                      <button v-for="n in [-2,-1,0,1,2]" :key="n" @click="setWeight(k,n)" :aria-label="label(k)+' '+n"
+                        :aria-pressed="(weights[k]||0)===n" :class="n<0?'cs-neg':n>0?'cs-pos':'cs-neutral'">{{ n>0?'+'+n:n }}</button>
+                    </div>
+                  </template>
+                </div>
+                <p v-if="!shownKeys.length" class="cs-caption">Nenhum traço encontrado.</p>
+              </div>
+              <div class="cs-line cs-bottom">
+                <span class="cs-caption">{{ active.length }} em uso</span>
+                <button class="cs-plain" v-if="mode!=='coding'" @click="fill(true)">Todos +1</button>
+                <button class="cs-plain" @click="fill(false)">Zerar</button>
+              </div>
+            </div>
+          </div>
+          <details class="cs-method">
+            <summary>Como a nota é calculada</summary>
+            <p v-if="mode==='coding'">Média ponderada das métricas de 0 a 100. Os pesos são normalizados. Aqui o MLCR, se selecionado, é obrigatório, mesmo com os pesos do ACS.</p>
+            <p v-else-if="mode==='indexes'">Média dos percentis dos índices selecionados, ponderada pela intensidade. Peso negativo usa 101 menos a nota. Para reduzir texto genérico, use Slop negativo.</p>
+            <p v-else>Percentil local de 1 a 100 da média ponderada dos Elo padronizados por traço. Pesos negativos invertem a direção. A população do ACS difere da usada pelo AA.</p>
+            <p>Só entram configurações com todos os valores escolhidos. Os filtros preservam as posições globais. A variação de posição compara apenas quem tem ambas as notas, em relação a {{ baseline }}.</p>
+          </details>
+        </aside>
+        <div class="cs-block cs-results">
+          <div class="cs-controls">
+            <div class="cs-line cs-summary">
+              <div>
+                <h3>Ranking personalizado</h3>
+                <div role="status" class="cs-caption">{{ count }} de {{ rows.length }} configurações com nota · {{ mode==='traits'?'percentil local':'escala de 0 a 100' }}</div>
+              </div>
+              <input v-model="search" type="search" placeholder="Modelo, empresa ou esforço" aria-label="Filtrar ranking personalizado">
+            </div>
+            <div class="cs-line cs-options">
+              <label><input type="checkbox" v-model="selectedOnly"> Filtros do ACS</label>
+              <label><input type="checkbox" v-model="showMissing"> Incluir sem nota</label>
+            </div>
+          </div>
+          <div v-if="!total" class="cs-empty">Defina pelo menos um peso para comparar modelos.</div>
+          <div v-else-if="!visible.length" class="cs-empty">
+            {{ count?'Nenhum resultado para estes filtros.':'Dados insuficientes para essa combinação. Reduza os critérios.' }}
+            <button v-if="count" @click="search='';selectedOnly=false">Limpar filtros</button>
+          </div>
+          <div v-else class="cs-table" ref="list">
+            <table aria-label="Classificação personalizada">
+              <thead><tr>
+                <th scope="col">#</th><th scope="col">Modelo / esforço</th>
+                <th v-for="(title,k) in {official:baseline,position:'Custom',change:'Δ pos.'}" scope="col"
+                  :aria-sort="order!==k?'none':reverse?'ascending':'descending'">
+                  <button @click="sort(k)" :title="k==='change'?'Variação de posição em relação a '+baseline:'Ordenar por '+title">
+                    {{ order===k?(reverse?'↑':'↓'):'' }} {{ title }}
+                  </button>
+                </th>
+              </tr></thead>
+              <tbody><tr v-for="x in visible" :key="x.row._id">
+                <td>{{ x.position ?? '—' }}</td>
+                <td><div class="cs-model"><i :style="{background:colors[x.row.model]}"></i><div>
+                  <strong>{{ x.row.model }}</strong>
+                  <div class="cs-caption">{{ x.row.lab }}<template v-if="x.row.effort!=='Não informado'"> · {{ x.row.effort }}</template></div>
+                  <div class="cs-caption" v-if="x.missing.length">Falta {{ x.missing.map(label).join(', ') }}</div>
+                </div></div></td>
+                <td>{{ fmt(x.official) }}</td>
+                <td class="cs-score"><span class="cs-track" v-if="x.score!=null"><i :style="{width:x.score+'%'}"></i></span>{{ fmt(x.score) }}</td>
+                <td :class="x.change>0?'cs-up':x.change<0?'cs-down':''">{{ x.change==null?'—':x.change>0?'↑ '+x.change:x.change<0?'↓ '+(-x.change):'=' }}</td>
+              </tr></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </script>
+
   <script src="https://cdn.jsdelivr.net/npm/vue@3.5.47/dist/vue.global.prod.js" integrity="sha384-W2ojk88ZUPvbiuvpgICaVwPJaPCQ75znd7mMIK7bXKpHI77z7qd+ExTAvIcuXJug" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/quasar@2.36.0/dist/quasar.umd.prod.js" integrity="sha384-6S8+JmRVFWfnrDqEZSFsjj0LJt+003a3OhUSnV7iHDRRlNQTdPkxA0kFakUVtuHp" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/quasar@2.36.0/dist/lang/pt-BR.umd.prod.js" integrity="sha384-ZayQC1vsfwyHA1iLXQWeeyOabQDmm2uXhHKvjaROCJ2uok3FT6erbJlrfJKTMu6m" crossorigin="anonymous"></script>
   <script src="./personality.js?v=1.1.1"></script>
+  <script src="./custom-score.js?v=1.0"></script>
+  <script src="./custom-panel.js?v=1.0"></script>
   <script>
     'use strict';
 
@@ -1220,6 +1362,22 @@
         const rawData = ref({ version: '', updated: '', records: [], model_colors: {} });
         const rows = ref([]);
         let storageReady = false;
+        const canCustomize = computed(() => Boolean(window.CustomPanel && window.ACSPersonality?.traits &&
+          rawData.value.custom_score?.version === '1.0'));
+        const customVisited = ref(false);
+        const customOpen = ref(false);
+        const syncCustom = () => {
+          customOpen.value = canCustomize.value && /^#custom(?:=|$)/.test(location.hash);
+          if (customOpen.value) customVisited.value = true;
+          nextTick(() => {
+            if (!customOpen.value) measureChart();
+            window.scrollTo(0, 0);
+          });
+        };
+        const toggleCustom = () => {
+          history.pushState(null, '', customOpen.value ? location.pathname + location.search : '#custom');
+          syncCustom();
+        };
 
         const state = reactive({
           metric: 'acs',
@@ -1828,7 +1986,7 @@
           window.addEventListener('resize', onWindowResize);
 
           try {
-            const res = await fetch('acs-data.json?v=1.1.1', { cache: 'no-store' });
+            const res = await fetch('acs-data.json?v=1.9.1', { cache: 'no-store' });
             if (!res.ok) throw new Error('HTTP ' + res.status);
             const parsed = await res.json();
             rawData.value = parsed;
@@ -1843,6 +2001,8 @@
             }));
             state.models = DEFAULT_MODELS.filter(m => allModelOptions.value.includes(m));
             restoreState();
+            window.addEventListener('hashchange', syncCustom);
+            if (location.hash.startsWith('#custom')) syncCustom();
             document.title = `Agent Coding Score ${subtitleText.value}`;
           } catch (err) {
             loadError.value = String(err && err.message ? err.message : err);
@@ -1862,6 +2022,7 @@
         });
 
         onBeforeUnmount(() => {
+          window.removeEventListener('hashchange', syncCustom);
           document.removeEventListener('click', hideTip);
           window.removeEventListener('resize', onWindowResize);
           clearTimeout(resizeTimer);
@@ -1869,6 +2030,7 @@
         });
 
         return {
+          rawData, rows, customOpen, customVisited, canCustomize, toggleCustom,
           loading,
           loadError,
           state,
@@ -1933,6 +2095,7 @@
       }
     });
 
+    if (window.CustomPanel) app.component('custom-panel', window.CustomPanel);
     app.mount('#q-app');
   </script>
 </body>

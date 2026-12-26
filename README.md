@@ -14,6 +14,18 @@ python3 -m http.server
 # http://localhost:8000/
 ```
 
+## [Custom Score v1.0](https://acs.helio.me/#custom)
+
+Em **Personalizar**, escolha um perfil e ajuste os pesos em tempo real. Os perfis de exemplo ficam em `acs-data.json` em `custom_score.presets`. São sugestões editáveis e não alteram o ACS, o Personality ou a classificação Frontier. **Salvar perfil** grava no navegador. **Copiar link** compartilha o modo e os pesos, sem o nome ou os filtros. O link usa os dados disponíveis ao abrir.
+
+- **Programação** usa a média das métricas selecionadas com pesos relativos de 0 a 100. **Usar pesos ACS** recupera os pesos oficiais. O modo personalizado exige todas as métricas ativas, inclusive MLCR quando selecionado.
+- **8 índices** usa a média dos percentis ponderada pelo valor absoluto dos pesos. Pesos negativos invertem o percentil com `101 − nota`. Para favorecer menos texto genérico, dê peso negativo a Slop.
+- **30 traços** padroniza cada Elo pela média e desvio padrão da base local e combina os valores com pesos de −2 a +2. Converte a posição média em caso de empate em percentil local de 1 a 100. Exige ao menos duas configurações completas. A população é a deste repositório e pode ser bem menor que a do AA.
+
+Peso zero ignora o critério. **Incluir sem nota** mostra as lacunas. A coluna **Δ pos.** mede a mudança frente ao ACS em programação ou ao Personality nos outros modos, considerando apenas configurações com ambas as notas. Os filtros preservam a população de referência e as posições globais.
+
+Execute `node custom-score.test.js` para verificar o cálculo e os perfis.
+
 ## ACS v1.9 (16/12/2026)
 
 | Métrica | Peso | Sem MLCR |
