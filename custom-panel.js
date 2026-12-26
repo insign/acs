@@ -71,6 +71,66 @@
           return (reverse.value ? -1 : 1)*(k==='position' ? a[k]-b[k] : b[k]-a[k]);
         });
       });
+      const view = ref('table');
+      const views = {table:'Tabela',radar:'Radar',heat:'Mapa de calor'};
+      // Keep manual choices through searches and weight changes, separately for each mode.
+      const picks = ref({coding:[],indexes:[],traits:[]});
+      const pinned = computed(()=>picks.value[mode.value]);
+      const byId = computed(()=>new Map(ranking.value.map(x=>[x.row._id,x])));
+      const top = computed(()=>{
+        const models=new Set(), result=[];
+        for (const x of visible.value) {
+          if (x.position==null || models.has(x.row.model)) continue;
+          result.push(x);
+          models.add(x.row.model);
+          if (result.length===3) break;
+        }
+        return result;
+      });
+      const compared = computed(()=>pinned.value.length
+        ? pinned.value.map(id=>byId.value.get(id)).filter(Boolean) : top.value);
+      const options = computed(()=>visible.value.filter(x=>!compared.value.includes(x)));
+      const modelName = r => r.model+(r.effort==='Não informado'?'':' · '+r.effort);
+      function toggle(id) {
+        const ids=pinned.value;
+        if (ids.includes(id)) picks.value[mode.value]=ids.filter(v=>v!==id);
+        else if (ids.length<3) picks.value[mode.value]=[...ids,id];
+      }
+      function unpin() { picks.value[mode.value]=[]; }
+      function removeModel(id) {
+        picks.value[mode.value]=compared.value.map(x=>x.row._id).filter(v=>v!==id);
+      }
+      function changeModel(event, index) {
+        const ids=compared.value.map(x=>x.row._id);
+        ids[index]=Number(event.target.value);
+        picks.value[mode.value]=ids;
+      }
+      const axes = computed(()=>ACSCustom.dimensions(props.rows,mode.value,traits));
+      const matrix = computed(()=>ACSCustom.compare(axes.value,compared.value,weights.value));
+      const spokes = computed(()=>mode.value==='traits' ? matrix.value.filter(d=>d.weight) : matrix.value);
+      const canPlot = computed(()=>spokes.value.length>=3 && spokes.value.length<=8);
+      const codes = ['A','B','C'];
+      const shortLabels = {fc:'FC',briefcase:'Briefcase',r:'Confiab.',hle:'Diamond',tb:'TB',mlcr:'MLCR',
+        transparency:'Transpar.'};
+      const axisName = d => (d.inverse?'↓ ':'')+(shortLabels[d.key]||label(d.key));
+      // SVG coordinates in a fixed viewBox. Missing vertices break the line.
+      function point(i,v) {
+        const angle=2*Math.PI*i/spokes.value.length;
+        return [200+v*1.06*Math.sin(angle),145-v*1.06*Math.cos(angle)];
+      }
+      const ring = v=>spokes.value.map((_,i)=>point(i,v).join(',')).join(' ');
+      const lines = computed(()=>compared.value.map((_,j)=>{
+        const points=spokes.value.map(({values},i)=>values[j]==null ? null : point(i,values[j]));
+        const complete=points.every(Boolean);
+        const segments=points.map((p,i)=>{
+          const q=points[(i+1)%points.length];
+          return p && q ? 'M'+p+'L'+q : '';
+        });
+        const path=complete?'M'+points.join('L')+'Z':segments.join('');
+        return {points,complete,path};
+      }));
+      const chartRows=computed(()=>view.value==='radar' && canPlot.value ? spokes.value : matrix.value);
+      const fmtCell = n=>n==null?'—':String(Math.round(n));
       function resetList() {
         if (list.value) list.value.scrollTop=0;
       }
@@ -122,6 +182,7 @@
           notice.value=fallback.value='';
           query.value=search.value='';
           selectedOnly.value=showMissing.value=false;
+          view.value='table';
           expanded.value=true;
           resetList();
           try {
@@ -175,6 +236,8 @@
       }
       return {mode,modes,presets,weights,saved,notice,warning,fallback,selected,custom,
         saving,deleting,name,nameInput,duplicate,showMissing,selectedOnly,expanded,search,query,
+        view,views,pinned,compared,options,modelName,toggle,unpin,removeModel,changeModel,
+        codes,axisName,point,ring,lines,spokes,canPlot,chartRows,fmtCell,
         order,reverse,sort,list,visible,count,active,total,baseline,shownKeys,label,switchMode,
         choose,setWeight,fill,startSave,save,remove,share,reset:()=>apply(initial(mode.value)),
         restore:()=>apply({mode:'coding',weights:Object.fromEntries(Object.entries(props.data.score_weights).map(([k,v])=>[k,Math.round(v*100)]))}),

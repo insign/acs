@@ -14,7 +14,7 @@
   <link href="https://cdn.jsdelivr.net/npm/@quasar/extras@1.18.0/roboto-font/roboto-font.css" rel="stylesheet" integrity="sha384-TcAgzvW9awzFERL0SwFRsV3Nz1JOKYIB0IN//NOkMr/dYQUrG3BL7hT7i8mtTdzP" crossorigin="anonymous">
   <link href="https://cdn.jsdelivr.net/npm/@quasar/extras@1.18.0/material-icons/material-icons.css" rel="stylesheet" integrity="sha384-dlLd9LbvWn1Jl+3IO4LP7PJpfKAU+YhzFHPWUlwHU+tSNk21fYIczl6zUarB4E4X" crossorigin="anonymous">
   <link href="https://cdn.jsdelivr.net/npm/quasar@2.36.0/dist/quasar.prod.css" rel="stylesheet" integrity="sha384-R6tFC/rNrcqkULrW9auESq7aUVfMnhPvgYvxk8Vp5IRy6THu8rXTyO0S9UoNHZsA" crossorigin="anonymous">
-  <link rel="stylesheet" href="./custom-score.css?v=1.0">
+  <link rel="stylesheet" href="./custom-score.css?v=1.1">
   <style>
     :root {
       color-scheme: light dark;
@@ -1119,15 +1119,107 @@
               </div>
               <input v-model="search" type="search" placeholder="Modelo, empresa ou esforço" aria-label="Filtrar ranking personalizado">
             </div>
+            <div class="cs-views" role="group" aria-label="Visualização do ranking">
+              <button v-for="(title,v) in views" :key="v" :aria-pressed="view===v" @click="view=v">
+                <q-icon :name="v==='table'?'table_rows':v==='radar'?'radar':'grid_view'" />{{ title }}
+              </button>
+            </div>
             <div class="cs-line cs-options">
               <label><input type="checkbox" v-model="selectedOnly"> Filtros do ACS</label>
               <label><input type="checkbox" v-model="showMissing"> Incluir sem nota</label>
             </div>
+            <div class="cs-picks cs-caption" v-if="total && view==='table'">
+              <span v-if="!pinned.length">Toque em + para comparar até 3 configurações.</span>
+              <template v-else>
+                <button class="cs-tag" v-for="(x,i) in compared" :key="x.row._id" @click="toggle(x.row._id)"
+                  :aria-label="'Remover '+modelName(x.row)" :title="modelName(x.row)">
+                  <b :class="'cs-color-'+i">{{ codes[i] }}</b><span>{{ modelName(x.row) }}</span><q-icon name="close" />
+                </button>
+                <button class="cs-plain" @click="view='radar'">Comparar ({{ pinned.length }})</button>
+              </template>
+            </div>
           </div>
           <div v-if="!total" class="cs-empty">Defina pelo menos um peso para comparar modelos.</div>
-          <div v-else-if="!visible.length" class="cs-empty">
+          <div v-else-if="!visible.length && (view==='table' || !pinned.length)" class="cs-empty">
             {{ count?'Nenhum resultado para estes filtros.':'Dados insuficientes para essa combinação. Reduza os critérios.' }}
             <button v-if="count" @click="search='';selectedOnly=false">Limpar filtros</button>
+          </div>
+          <div v-else-if="view!=='table'" class="cs-chart">
+            <div class="cs-line cs-caption">
+              <span>{{ pinned.length?'Seleção fixa':'Primeiros modelos distintos' }} · {{ modes[mode] }}</span>
+              <button v-if="pinned.length" class="cs-plain" @click="unpin">Automático</button>
+            </div>
+            <div v-for="(x,i) in compared" :key="x.row._id" class="cs-series">
+              <b :class="'cs-color-'+i">{{ codes[i] }}</b>
+              <select :aria-label="'Modelo '+codes[i]" :value="x.row._id" @change="changeModel($event,i)">
+                <option :value="x.row._id">{{ modelName(x.row) }}</option>
+                <option v-for="other in options" :key="other.row._id" :value="other.row._id">{{ modelName(other.row) }}</option>
+              </select>
+              <strong :aria-label="'Nota personalizada '+fmt(x.score)">{{ fmt(x.score) }}</strong>
+              <button class="cs-plain" @click="removeModel(x.row._id)" :aria-label="'Remover '+modelName(x.row)" v-if="compared.length>1 || pinned.length"><q-icon name="close" /></button>
+            </div>
+            <select class="cs-add" v-if="compared.length<3 && options.length" value="" aria-label="Adicionar modelo" @change="changeModel($event,compared.length)">
+              <option disabled value="">+ Adicionar modelo</option>
+              <option v-for="x in options" :key="x.row._id" :value="x.row._id">{{ modelName(x.row) }}</option>
+            </select>
+            <p v-if="!compared.length" class="cs-caption">Nenhuma nota disponível. Selecione um modelo para ver os dados parciais.</p>
+            <p v-if="pinned.length && compared.some(x=>!visible.includes(x))" class="cs-caption">A seleção inclui configurações fora do filtro. A busca filtra as opções de troca.</p>
+            <template v-if="compared.length">
+              <div class="cs-chart-key cs-caption">
+                <span>{{ mode==='traits'?'Percentil local do Elo · 1–100':mode==='indexes'?'Percentil AA · 1–100':'Métricas · 0–100' }}</span>
+                <span v-if="chartRows.some(d=>d.inverse)">↓ invertido · 100 indica menor presença</span>
+              </div>
+              <div :class="{'cs-plot':view==='radar' && canPlot}">
+                <div v-if="view==='radar' && canPlot">
+                  <svg class="cs-radar" viewBox="0 0 400 290" role="img" aria-label="Radar comparativo. Consulte os valores na tabela abaixo.">
+                    <polygon v-for="v in [100,75,50,25]" :key="v" :points="ring(v)" class="cs-grid" />
+                    <g v-for="(d,i) in spokes" :key="d.key">
+                      <line x1="200" y1="145" :x2="point(i,100)[0]" :y2="point(i,100)[1]" class="cs-grid" />
+                      <text :x="point(i,112)[0]" :y="point(i,112)[1]+4"
+                        :text-anchor="!i || 2*i===spokes.length?'middle':2*i<spokes.length?'start':'end'"
+                        :class="{'cs-active':d.weight}">{{ mode==='traits'?i+1:axisName(d) }}</text>
+                    </g>
+                    <text class="cs-tick" x="204" y="146">0</text>
+                    <text class="cs-tick" x="212" y="41">100</text>
+                    <g v-for="(line,j) in lines" :key="j" :class="'cs-color-'+j">
+                      <path :d="line.path" :fill="line.complete?'currentColor':'none'" fill-opacity=".08" stroke="currentColor"
+                        stroke-width="2.4" :stroke-dasharray="[null,'7 3','2 3'][j]" stroke-linejoin="round" stroke-linecap="round"/>
+                      <template v-for="(pt,k) in line.points">
+                        <circle v-if="pt" :cx="pt[0]" :cy="pt[1]" r="3.3" fill="currentColor" stroke="var(--acs-panel)">
+                          <title>{{ modelName(compared[j].row) }} · {{ axisName(spokes[k]) }} · {{ fmt(spokes[k].values[j]) }}</title>
+                        </circle>
+                      </template>
+                    </g>
+                  </svg>
+                  <p v-if="lines.some(l=>!l.complete)" class="cs-caption">Linhas abertas indicam dados ausentes.</p>
+                </div>
+                <p v-else-if="view==='radar'" class="cs-caption">Ative de 3 a 8 traços para o radar. O mapa abaixo mostra os 30.</p>
+                <div v-if="view==='heat'||!canPlot" class="cs-scale cs-caption">Menor <i></i> Maior</div>
+                <div class="cs-matrix" :class="{'cs-heat':view==='heat'||!canPlot}">
+                  <table aria-label="Valores por configuração">
+                    <thead><tr>
+                      <th scope="col">{{ mode==='traits' && view==='radar' && canPlot ? 'Traços ativos' : modes[mode] }}</th>
+                      <th scope="col" v-for="(x,j) in compared" :class="'cs-color-'+j" :title="modelName(x.row)">
+                        <i :class="'cs-stroke-'+j"></i>{{ codes[j] }}
+                      </th>
+                    </tr></thead>
+                    <tbody>
+                      <tr v-for="(d,i) in chartRows" :key="d.key">
+                        <th scope="row">
+                          <span v-if="mode==='traits' && view==='radar' && canPlot">{{ i+1 }}. </span>{{ d.inverse?'↓ ':'' }}{{ label(d.key) }}
+                          <small v-if="d.weight" :title="'Peso '+d.weight">{{ d.weight>0?'+':'' }}{{ d.weight }}</small>
+                        </th>
+                        <td v-for="(v,j) in d.values" :key="j" :style="v==null?{}:{'--level':v+'%'}" :class="{'cs-blank':v==null}"
+                          :title="modelName(compared[j].row)+' · '+label(d.key)+' · '+fmt(v)">
+                          {{ fmtCell(v) }}
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <p class="cs-caption">Valores arredondados · — sem dado. Os pesos ao lado dos critérios afetam a nota Custom.</p>
+            </template>
           </div>
           <div v-else class="cs-table" ref="list">
             <table aria-label="Classificação personalizada">
@@ -1142,13 +1234,18 @@
               </tr></thead>
               <tbody><tr v-for="x in visible" :key="x.row._id">
                 <td>{{ x.position ?? '—' }}</td>
-                <td><div class="cs-model"><i :style="{background:colors[x.row.model]}"></i><div>
+                <td><div class="cs-model">
+                  <button class="cs-pick" @click="toggle(x.row._id)" :aria-pressed="pinned.includes(x.row._id)"
+                    :class="'cs-color-'+pinned.indexOf(x.row._id)" :disabled="pinned.length>=3 && !pinned.includes(x.row._id)"
+                    :aria-label="'Comparar '+modelName(x.row)" :style="{'--model':colors[x.row.model]}">
+                    {{ codes[pinned.indexOf(x.row._id)] || '+' }}
+                  </button><div>
                   <strong>{{ x.row.model }}</strong>
                   <div class="cs-caption">{{ x.row.lab }}<template v-if="x.row.effort!=='Não informado'"> · {{ x.row.effort }}</template></div>
                   <div class="cs-caption" v-if="x.missing.length">Falta {{ x.missing.map(label).join(', ') }}</div>
                 </div></div></td>
                 <td>{{ fmt(x.official) }}</td>
-                <td class="cs-score"><span class="cs-track" v-if="x.score!=null"><i :style="{width:x.score+'%'}"></i></span>{{ fmt(x.score) }}</td>
+                <td class="cs-score"><div class="cs-bar">{{ fmt(x.score) }}<span class="cs-track" aria-hidden="true" v-if="x.score!=null"><i :style="{width:x.score+'%'}"></i></span></div></td>
                 <td :class="x.change>0?'cs-up':x.change<0?'cs-down':''">{{ x.change==null?'—':x.change>0?'↑ '+x.change:x.change<0?'↓ '+(-x.change):'=' }}</td>
               </tr></tbody>
             </table>
@@ -1162,8 +1259,8 @@
   <script src="https://cdn.jsdelivr.net/npm/quasar@2.36.0/dist/quasar.umd.prod.js" integrity="sha384-6S8+JmRVFWfnrDqEZSFsjj0LJt+003a3OhUSnV7iHDRRlNQTdPkxA0kFakUVtuHp" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/quasar@2.36.0/dist/lang/pt-BR.umd.prod.js" integrity="sha384-ZayQC1vsfwyHA1iLXQWeeyOabQDmm2uXhHKvjaROCJ2uok3FT6erbJlrfJKTMu6m" crossorigin="anonymous"></script>
   <script src="./personality.js?v=1.1.1"></script>
-  <script src="./custom-score.js?v=1.0"></script>
-  <script src="./custom-panel.js?v=1.0"></script>
+  <script src="./custom-score.js?v=1.1"></script>
+  <script src="./custom-panel.js?v=1.1"></script>
   <script>
     'use strict';
 

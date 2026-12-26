@@ -34,6 +34,35 @@
     return result;
   }
 
+  // A local percentile always uses the entire measured population, never the shortlist.
+  function percentiles(items, value) {
+    const valid=items.filter(x=>Number.isFinite(value(x)));
+    const mid=ranks(valid,value,true);
+    const n=valid.length;
+    return new Map(valid.map(x=>[x,n<2 ? null : 1+99*(n-mid.get(x))/(n-1)]));
+  }
+
+  function dimensions(rows, mode, traits) {
+    return keys(mode,traits).map(key=>{
+      const field=column(mode,key);
+      const value=row=>row[field];
+      const local=mode==='traits' ? percentiles(rows,value) : null;
+      return {key, read:row=>local ? local.get(row) : value(row)};
+    });
+  }
+
+  function compare(dimensions, items, weights) {
+    return dimensions.map(({key,read})=>{
+      const weight=weights[key]||0;
+      const inverse=weight<0 || (!weight && ['slop','sycophantic'].includes(key));
+      const values=items.map(({row})=>{
+        const raw=read(row);
+        return Number.isFinite(raw) ? (inverse ? 101-raw : raw) : null;
+      });
+      return {key,weight,inverse,values};
+    });
+  }
+
   function rank(rows, {mode,weights}) {
     const active = Object.entries(weights).filter(([,w]) => w)
       .sort(([a],[b]) => a.localeCompare(b))
@@ -63,10 +92,8 @@
       },0)/total;
     }
     if (mode === 'traits') {
-      const mid = ranks(eligible, x=>x.score, true);
-      for (const item of eligible) {
-        item.score = eligible.length < 2 ? null : 1+99*(eligible.length-mid.get(item))/(eligible.length-1);
-      }
+      const scores=percentiles(eligible,x=>x.score);
+      for (const item of eligible) item.score=scores.get(item);
     }
     const scored = eligible.filter(x=>Number.isFinite(x.score));
     const positions = ranks(scored,x=>x.score);
@@ -79,7 +106,7 @@
     return items.sort((a,b)=>(a.position ?? Infinity)-(b.position ?? Infinity)
       || a.row.model.localeCompare(b.row.model) || a.row.effort.localeCompare(b.row.effort));
   }
-  const api = {rank, keys, validate, column};
+  const api = {rank, keys, validate, column, dimensions, compare};
   if (typeof module !== 'undefined') module.exports = api;
   else root.ACSCustom = api;
 })(globalThis);

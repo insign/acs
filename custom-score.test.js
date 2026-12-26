@@ -38,3 +38,19 @@ const comparable = rank(snapshot,{mode:'coding',weights}).filter(x=>x.position &
 assert.ok(comparable.length);
 for (const x of comparable) assert.ok(Math.abs(x.score-x.official)<1e-8,x.row.model);
 console.log('ACS verificado em',comparable.length,'configurações completas.');
+
+// Chart transforms never change the official measurements or recompute against a filter.
+const {dimensions,compare}=require('./custom-score.js');
+const elos=dimensions(tied,'traits',['slop','truthful']);
+const short=[{row:tied[0]},{row:tied[2]}];
+assert.deepEqual(compare(elos,short,{}).map(x=>x.values),[[75.25,1],[50.5,50.5]]);
+assert.deepEqual(compare(elos,short,{slop:1})[0].values,[25.75,100]);
+assert.deepEqual(compare(elos,short.slice(0,1),{slop:-2})[0].values,[75.25]);
+const indexCharts=compare(dimensions(rows,'indexes'),rows.map(row=>({row})),{warmth:-1});
+assert.deepEqual(indexCharts.find(d=>d.key==='warmth').values,[31,100,null,1]);
+assert.deepEqual(indexCharts.find(d=>d.key==='slop').values,[100,1,100,100]);
+const single = {pt_elo_sycophantic:2};
+assert.deepEqual(compare(dimensions([single],'traits',['sycophantic']),[{row:single}],{})[0].values,[null]);
+const pair = [single,{pt_elo_sycophantic:1}];
+assert.deepEqual(compare(dimensions(pair,'traits',['sycophantic']),pair.map(row=>({row})),{})[0].values,[1,100]);
+assert.deepEqual(compare(dimensions([],'coding'),[{row:{fc:0}}],{})[0].values,[0]);

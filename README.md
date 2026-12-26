@@ -24,7 +24,15 @@ Em **Personalizar**, escolha um perfil e ajuste os pesos em tempo real. Os perfi
 
 Peso zero ignora o critério. **Incluir sem nota** mostra as lacunas. A coluna **Δ pos.** mede a mudança frente ao ACS em programação ou ao Personality nos outros modos, considerando apenas configurações com ambas as notas. Os filtros preservam a população de referência e as posições globais.
 
-Execute `node custom-score.test.js` para verificar o cálculo e os perfis.
+### Comparação visual
+
+Em **Tabela**, use **+** para fixar até três configurações por modo. Sem seleção, os gráficos acompanham os primeiros modelos distintos com nota na ordem exibida. **Automático** retoma esse comportamento. A seleção manual permanece ao filtrar ou ajustar os pesos e vale só para a sessão.
+
+- **Radar** compara seis métricas de programação, oito índices de personalidade ou de três a oito traços ativos. Lacunas interrompem as linhas. Fora desse intervalo de traços, a tela mostra o mapa completo.
+- **Mapa de calor** mostra todos os critérios do modo, inclusive os de peso zero. A cor acompanha o valor exibido. Os traços usam percentis locais de Elo, com posição média nos empates, sobre toda a base medida para cada traço. Esses percentis servem à visualização. O cálculo da nota personalizada continua usando os Elo padronizados.
+- **↓** indica inversão (`101 − percentil`) para pesos negativos. Slop e Sycophantic aparecem invertidos também quando ignorados e voltam à direção original com peso positivo. Os pesos alteram a nota e o ranking, sem multiplicar a escala de cada eixo.
+
+Execute `node custom-score.test.js` para verificar o cálculo, os perfis e as transformações dos gráficos.
 
 ## ACS v1.9 (16/12/2026)
 
