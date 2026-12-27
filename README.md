@@ -91,7 +91,9 @@ Personality exige os oito índices e não depende de Faithfulness; Faithfulness 
 
 ### Cobertura
 
-Em 26/12/2026, a base tem 114 configurações de 44 modelos. Há 113 notas ACS, 74 com as seis métricas, 46 notas Personality, 17 de Faithfulness e 11 com ambas. O Custom Score dispõe de 46 configurações com os 30 Elo e nove com os 30 percentis de traços publicados. O percentil local do mapa de calor continua separado do percentil publicado pela AA.
+Em 27/12/2026, a base tem 115 configurações de 44 modelos. Há 114 notas ACS, 74 com as seis métricas, 47 notas Personality, 17 de Faithfulness e 11 com ambas. O Custom Score dispõe de 47 configurações com os 30 Elo e nove com os 30 percentis de traços publicados. O percentil local do mapa de calor continua separado do percentil publicado pela AA.
+
+Em 27/12, foi incluído [DeepSeek V4.1 Flash-1214 High](https://artificialanalysis.ai/models/deepseek-v4-1-flash), com os oito índices e os 30 Elo. Apenas Max tem MLCR publicado nessa versão. O ACS de High usa a redistribuição prevista na v1.9. A auditoria de 26/12 registra a base anterior.
 
 Os dados são associados por modelo e configuração. Quando a fonte não identifica o esforço da variante, a linha continua como “Não informado”. Os custos do FrontierCode 2.0 usam o total de avaliação dividido pelas 132 tarefas ou, quando ausente, a contribuição do FrontierCode no custo por tarefa do índice dividida pelo [peso de 15%](https://artificialanalysis.ai/methodology/intelligence-benchmarking). A série histórica de custo do índice v5.0.2 permanece separada.
 
