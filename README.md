@@ -1,6 +1,6 @@
 # ACS — Agent Coding Score
 
-Ranking interativo de modelos.
+Ranking interativo de modelos. [Revisão de 26/12/2026 e lacunas por configuração](AUDITORIA.md).
 
 - Site: https://acs.helio.me
 - Preview: https://acs-1yn.pages.dev
@@ -49,7 +49,7 @@ Execute `node custom-score.test.js` para verificar o cálculo, os perfis e as tr
 
 Briefcase usa o Elo geral publicado, convertido por `clamp((Elo - 500)/2000, 0, 1) * 100`, conforme a [metodologia AA](https://artificialanalysis.ai/methodology/intelligence-benchmarking). Elo bruto e normalizado disponíveis no JSON e no gráfico. Snapshot de 16/12/2026, sem misturar esforços ou imputar resultados. Se faltar apenas MLCR, a soma ponderada das cinco métricas é dividida por 0,90; se faltar qualquer métrica obrigatória, ACS é nulo. Confiabilidade mantém a fórmula anterior. GDP.pdf, GDPval, Personality, Faithfulness, custos e tokens permanecem independentes.
 
-Cobertura: 97/99 Briefcase; 71/99 MLCR; 96/99 ACS calculáveis (69 completos e 27 com redistribuição). O valor anterior está em `acs_v18_1`; `acs_coverage`, `missing_metrics` e `effective_score_weights` registram a cobertura e os pesos efetivos. Qwen3.8 Max (Max) e Mistral Large 4 (High) não receberam Elo sem confirmação exata. As demais lacunas mantêm nulo. Pareto exige cobertura completa; eficiência e sweet spot recalculados conforme as regras anteriores.
+Cobertura em 16/12/2026: 97/99 Briefcase; 71/99 MLCR; 96/99 ACS calculáveis (69 completos e 27 com redistribuição). O valor anterior está em `acs_v18_1`; `acs_coverage`, `missing_metrics` e `effective_score_weights` registram a cobertura e os pesos efetivos. Qwen3.8 Max (Max) e Mistral Large 4 (High) não receberam Elo sem confirmação exata. As demais lacunas mantêm nulo. Pareto exige cobertura completa; eficiência e sweet spot recalculados conforme as regras anteriores.
 
 Recalcular dados materializados: `node acs-score.js`. Testar: `node acs-score.js --test`. O arquivo `acs-data.json` permanece a fonte de dados do site.
 
@@ -91,9 +91,9 @@ Personality exige os oito índices e não depende de Faithfulness; Faithfulness 
 
 ### Cobertura
 
-Em 26/12/2026, a base tem 114 configurações de 43 modelos. Há 112 notas ACS, 73 com as seis métricas, 46 notas Personality, 16 de Faithfulness e 11 com ambas. O Custom Score dispõe de 44 configurações com os 30 Elo e oito com os 30 percentis de traços publicados. O percentil local do mapa de calor continua separado do percentil publicado pela AA.
+Em 26/12/2026, a base tem 114 configurações de 44 modelos. Há 113 notas ACS, 74 com as seis métricas, 46 notas Personality, 17 de Faithfulness e 11 com ambas. O Custom Score dispõe de 46 configurações com os 30 Elo e nove com os 30 percentis de traços publicados. O percentil local do mapa de calor continua separado do percentil publicado pela AA.
 
-Os dados são associados por modelo e configuração. Em páginas da AA sem sufixo no nome da variante publicada, a linha correspondente continua como “Não informado”. Os custos do FrontierCode 2.0 usam o total de avaliação dividido pelas 132 tarefas ou, quando ausente, a contribuição do FrontierCode no custo por tarefa do índice dividida pelo [peso de 15%](https://artificialanalysis.ai/methodology/intelligence-benchmarking). A série histórica de custo do índice v5.0.2 permanece separada.
+Os dados são associados por modelo e configuração. Quando a fonte não identifica o esforço da variante, a linha continua como “Não informado”. Os custos do FrontierCode 2.0 usam o total de avaliação dividido pelas 132 tarefas ou, quando ausente, a contribuição do FrontierCode no custo por tarefa do índice dividida pelo [peso de 15%](https://artificialanalysis.ai/methodology/intelligence-benchmarking). A série histórica de custo do índice v5.0.2 permanece separada.
 
 Fontes: [PersonalityBench](https://artificialanalysis.ai/evaluations/aa-personalitybench/indexes), [Phaseo](https://phaseo.app/benchmarks/aa-personalitybench-transparency), [Priors](https://www.mypriors.com/benchmarks/aa-personality-expressiveness), [Harvey LAB-AA](https://artificialanalysis.ai/evaluations/harvey-lab-aa).
 
