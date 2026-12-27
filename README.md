@@ -91,7 +91,9 @@ Personality exige os oito índices e não depende de Faithfulness; Faithfulness 
 
 ### Cobertura
 
-99 configurações de 40 modelos: 38 com Personality, 16 com Faithfulness, 11 com ambas. 309 valores de índices em 41 configurações; 210 valores Elo de 7 configurações completas. Os oito índices de 38 configurações foram obtidos diretamente das FAQs de cada modelo na Artificial Analysis (percentis inteiros publicados); valores anteriores preservados em histórico. Coleta parcial por esforço, sem estimar dados ausentes. Consulte as fontes por célula em `acs-data.json`.
+Em 26/12/2026, a base tem 114 configurações de 43 modelos. Há 112 notas ACS, 73 com as seis métricas, 46 notas Personality, 16 de Faithfulness e 11 com ambas. O Custom Score dispõe de 44 configurações com os 30 Elo e oito com os 30 percentis de traços publicados. O percentil local do mapa de calor continua separado do percentil publicado pela AA.
+
+Os dados são associados por modelo e configuração. Em páginas da AA sem sufixo no nome da variante publicada, a linha correspondente continua como “Não informado”. Os custos do FrontierCode 2.0 usam o total de avaliação dividido pelas 132 tarefas ou, quando ausente, a contribuição do FrontierCode no custo por tarefa do índice dividida pelo [peso de 15%](https://artificialanalysis.ai/methodology/intelligence-benchmarking). A série histórica de custo do índice v5.0.2 permanece separada.
 
 Fontes: [PersonalityBench](https://artificialanalysis.ai/evaluations/aa-personalitybench/indexes), [Phaseo](https://phaseo.app/benchmarks/aa-personalitybench-transparency), [Priors](https://www.mypriors.com/benchmarks/aa-personality-expressiveness), [Harvey LAB-AA](https://artificialanalysis.ai/evaluations/harvey-lab-aa).
 
