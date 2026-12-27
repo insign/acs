@@ -60,9 +60,10 @@ const {catalog,source,metricLabels} = require('./criteria.js');
 const {keys} = require('./custom-score.js');
 for (const mode of ['coding','indexes','traits']) {
   assert.deepEqual(Object.keys(catalog[mode]).sort(),[...keys(mode,traits)].sort());
-  for (const [key,{name,description}] of Object.entries(catalog[mode])) {
+  for (const [key,{name,description,high,low}] of Object.entries(catalog[mode])) {
     assert.ok(name.trim() && description.trim(),key);
     if (mode==='coding') continue;
+    assert.ok(high?.trim() && low?.trim() && high !== low,key);
     assert.ok(source(mode,key).startsWith('https://artificialanalysis.ai/evaluations/aa-personalitybench/'+mode+'/'));
     for (const prefix of mode==='traits' ? ['pt_','pt_elo_'] : ['aa_ps_']) {
       assert.ok(metricLabels[prefix+key].startsWith(name+' ('),prefix+key);

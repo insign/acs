@@ -1033,7 +1033,13 @@
             <h3 id="cs-definition-title">{{ detail.name }}</h3>
             <button type="button" class="cs-plain" autofocus aria-label="Fechar explicação" @click="dialog.close()"><q-icon name="close" /></button>
           </div>
-          <p id="cs-definition-body">{{ detail.description }}</p>
+          <div id="cs-definition-body">
+            <p>{{ detail.description }}</p>
+            <template v-if="detail.high">
+              <p><strong>↑ Pontuação alta</strong><br>{{ detail.high }}</p>
+              <p><strong>↓ Pontuação baixa</strong><br>{{ detail.low }}</p>
+            </template>
+          </div>
           <a v-if="detail.source" :href="detail.source" target="_blank" rel="noopener noreferrer">Ver na Artificial Analysis <q-icon name="open_in_new" /></a>
         </div>
       </dialog>
@@ -1282,7 +1288,7 @@
   <script src="https://cdn.jsdelivr.net/npm/quasar@2.36.0/dist/lang/pt-BR.umd.prod.js" integrity="sha384-ZayQC1vsfwyHA1iLXQWeeyOabQDmm2uXhHKvjaROCJ2uok3FT6erbJlrfJKTMu6m" crossorigin="anonymous"></script>
   <script src="./personality.js?v=1.1.1"></script>
   <script src="./custom-score.js?v=1.1"></script>
-  <script src="./criteria.js?v=1.0"></script>
+  <script src="./criteria.js?v=1.1"></script>
   <script src="./custom-panel.js?v=1.2"></script>
   <script>
     'use strict';
