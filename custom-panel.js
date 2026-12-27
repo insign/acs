@@ -1,13 +1,11 @@
 (function () {
   'use strict';
   const {ref, computed, watch, nextTick} = Vue;
-  if (!window.ACSCustom) return;
+  if (!window.ACSCustom || !window.ACSCriteria) return;
   const {rank, validate, keys} = ACSCustom;
   const storageKey = 'acs.custom.v1';
   const modes = {coding:'Programação', indexes:'8 índices', traits:'30 traços'};
-  const codingLabels = {fc:'FrontierCode 2.0',briefcase:'AA-Briefcase',r:'Confiabilidade',hle:'HLE-Diamond',tb:'Terminal-Bench',mlcr:'MLCR-AA'};
-  const indexLabels = {organization:'Organização',informativeness:'Informação',transparency:'Transparência',
-    slop:'Slop',expressiveness:'Expressividade',warmth:'Cordialidade',conviction:'Convicção',imagination:'Imaginação'};
+  const {catalog, source} = ACSCriteria;
   const format = new Intl.NumberFormat('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
   const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const hashPrefix = '#custom=';
@@ -52,9 +50,19 @@
       const selected = computed(()=>custom.value>=0 ? 's'+custom.value : preset.value>=0 ? 'p'+preset.value : '');
       const allKeys = computed(()=>keys(mode.value,traits));
       const active = computed(()=>allKeys.value.filter(k=>weights.value[k]));
-      const label = k => mode.value==='coding' ? codingLabels[k] : mode.value==='indexes' ? indexLabels[k]
-        : k.split('_').map(w=>w[0].toUpperCase()+w.slice(1)).join(' ');
-      const shownKeys = computed(()=>mode.value==='traits' ? allKeys.value.filter(k=>normalize(label(k)).includes(normalize(query.value.trim()))).sort() : allKeys.value);
+      const label = key => catalog[mode.value][key].name;
+      const dialog = ref(null);
+      const detail = ref(null);
+      function explain(key) {
+        detail.value={...catalog[mode.value][key],source:source(mode.value,key)};
+        nextTick(()=>dialog.value.showModal());
+      }
+      const shownKeys = computed(()=>{
+        if (mode.value!=='traits') return allKeys.value;
+        const term=normalize(query.value.trim()).replace(/[-_]/g,' ');
+        return allKeys.value.filter(k=>normalize(label(k)).includes(term) || k.replaceAll('_',' ').includes(term))
+          .sort((a,b)=>label(a).localeCompare(label(b),'pt-BR'));
+      });
       const baseline = computed(()=>mode.value==='coding' ? 'ACS' : 'Personality');
       const total = computed(()=>active.value.reduce((s,k)=>s+Math.abs(weights.value[k]),0));
       const ranking = computed(()=>rank(props.rows,profile.value));
@@ -111,7 +119,7 @@
       const canPlot = computed(()=>spokes.value.length>=3 && spokes.value.length<=8);
       const codes = ['A','B','C'];
       const shortLabels = {fc:'FC',briefcase:'Briefcase',r:'Confiab.',hle:'Diamond',tb:'TB',mlcr:'MLCR',
-        transparency:'Transpar.'};
+        transparency:'Transpar.',informativeness:'Valor inform.'};
       const axisName = d => (d.inverse?'↓ ':'')+(shortLabels[d.key]||label(d.key));
       // SVG coordinates in a fixed viewBox. Missing vertices break the line.
       function point(i,v) {
@@ -234,7 +242,7 @@
         try {await navigator.clipboard.writeText(url); notice.value='Link dos pesos copiado.';}
         catch {fallback.value=url;}
       }
-      return {mode,modes,presets,weights,saved,notice,warning,fallback,selected,custom,
+      return {dialog,detail,explain,mode,modes,presets,weights,saved,notice,warning,fallback,selected,custom,
         saving,deleting,name,nameInput,duplicate,showMissing,selectedOnly,expanded,search,query,
         view,views,pinned,compared,options,modelName,toggle,unpin,removeModel,changeModel,
         codes,axisName,point,ring,lines,spokes,canPlot,chartRows,fmtCell,

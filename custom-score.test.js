@@ -54,3 +54,19 @@ assert.deepEqual(compare(dimensions([single],'traits',['sycophantic']),[{row:sin
 const pair = [single,{pt_elo_sycophantic:1}];
 assert.deepEqual(compare(dimensions(pair,'traits',['sycophantic']),pair.map(row=>({row})),{})[0].values,[1,100]);
 assert.deepEqual(compare(dimensions([],'coding'),[{row:{fc:0}}],{})[0].values,[0]);
+
+// The glossary must cover the same keys as the scorer and the public table.
+const {catalog,source,metricLabels} = require('./criteria.js');
+const {keys} = require('./custom-score.js');
+for (const mode of ['coding','indexes','traits']) {
+  assert.deepEqual(Object.keys(catalog[mode]).sort(),[...keys(mode,traits)].sort());
+  for (const [key,{name,description}] of Object.entries(catalog[mode])) {
+    assert.ok(name.trim() && description.trim(),key);
+    if (mode==='coding') continue;
+    assert.ok(source(mode,key).startsWith('https://artificialanalysis.ai/evaluations/aa-personalitybench/'+mode+'/'));
+    for (const prefix of mode==='traits' ? ['pt_','pt_elo_'] : ['aa_ps_']) {
+      assert.ok(metricLabels[prefix+key].startsWith(name+' ('),prefix+key);
+    }
+  }
+}
+assert.equal(catalog.indexes.slop.name,catalog.traits.slop.name);

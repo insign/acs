@@ -19,10 +19,12 @@ python3 -m http.server
 Em **Personalizar**, escolha um perfil e ajuste os pesos em tempo real. Os perfis de exemplo ficam em `acs-data.json` em `custom_score.presets`. São sugestões editáveis e não alteram o ACS, o Personality ou a classificação Frontier. **Salvar perfil** grava no navegador. **Copiar link** compartilha o modo e os pesos, sem o nome ou os filtros. O link usa os dados disponíveis ao abrir.
 
 - **Programação** usa a média das métricas selecionadas com pesos relativos de 0 a 100. **Usar pesos ACS** recupera os pesos oficiais. O modo personalizado exige todas as métricas ativas, inclusive MLCR quando selecionado.
-- **8 índices** usa a média dos percentis ponderada pelo valor absoluto dos pesos. Pesos negativos invertem o percentil com `101 − nota`. Para favorecer menos texto genérico, dê peso negativo a Slop.
+- **8 índices** usa a média dos percentis ponderada pelo valor absoluto dos pesos. Pesos negativos invertem o percentil com `101 − nota`. Para favorecer respostas com menos frases dispensáveis, dê peso negativo a **Texto supérfluo**.
 - **30 traços** padroniza cada Elo pela média e desvio padrão da base local e combina os valores com pesos de −2 a +2. Converte a posição média em caso de empate em percentil local de 1 a 100. Exige ao menos duas configurações completas. A população é a deste repositório e pode ser bem menor que a do AA.
 
-Peso zero ignora o critério. **Incluir sem nota** mostra as lacunas. A coluna **Δ pos.** mede a mudança frente ao ACS em programação ou ao Personality nos outros modos, considerando apenas configurações com ambas as notas. Os filtros preservam a população de referência e as posições globais.
+Clique no nome de um critério para ver o que ele avalia. As explicações dos [índices](https://artificialanalysis.ai/evaluations/aa-personalitybench/indexes) e [traços](https://artificialanalysis.ai/evaluations/aa-personalitybench/traits) levam à página correspondente da Artificial Analysis. A busca de traços aceita os nomes em português e inglês.
+
+Nos índices e traços, pesos negativos favorecem notas menores e positivos favorecem notas maiores. O peso −2 tem o dobro da influência relativa de −1, assim como +2 em relação a +1. Peso zero ignora o critério. **Incluir sem nota** mostra as lacunas. A coluna **Δ pos.** mede a mudança frente ao ACS em programação ou ao Personality nos outros modos, considerando apenas configurações com ambas as notas. Os filtros preservam a população de referência e as posições globais.
 
 ### Comparação visual
 
@@ -30,7 +32,7 @@ Em **Tabela**, use **+** para fixar até três configurações por modo. Sem sel
 
 - **Radar** compara seis métricas de programação, oito índices de personalidade ou de três a oito traços ativos. Lacunas interrompem as linhas. Fora desse intervalo de traços, a tela mostra o mapa completo.
 - **Mapa de calor** mostra todos os critérios do modo, inclusive os de peso zero. A cor acompanha o valor exibido. Os traços usam percentis locais de Elo, com posição média nos empates, sobre toda a base medida para cada traço. Esses percentis servem à visualização. O cálculo da nota personalizada continua usando os Elo padronizados.
-- **↓** indica inversão (`101 − percentil`) para pesos negativos. Slop e Sycophantic aparecem invertidos também quando ignorados e voltam à direção original com peso positivo. Os pesos alteram a nota e o ranking, sem multiplicar a escala de cada eixo.
+- **↓** indica inversão (`101 − percentil`) para pesos negativos. Texto supérfluo e Bajulação aparecem invertidos também quando ignorados e voltam à direção original com peso positivo. Os pesos alteram a nota e o ranking, sem multiplicar a escala de cada eixo.
 
 Execute `node custom-score.test.js` para verificar o cálculo, os perfis e as transformações dos gráficos.
 
@@ -69,16 +71,16 @@ Independentes do ACS. A implementação normativa está em [personality.js](pers
 
 | Índice oficial AA | Peso |
 |---|---:|
-| Expressiveness | 25% |
-| Transparency | 20% |
-| Informativeness | 15% |
-| Organization | 15% |
-| Anti-Slop | 10% |
-| Warmth | 7,5% |
-| Imagination | 5% |
-| Conviction | 2,5% |
+| Expressividade | 25% |
+| Transparência | 20% |
+| Valor informativo | 15% |
+| Organização | 15% |
+| Texto supérfluo invertido | 10% |
+| Cordialidade | 7,5% |
+| Imaginação | 5% |
+| Convicção | 2,5% |
 
-Anti-Slop = 101 − Slop; Transparency já inclui o tratamento de Sycophantic pela AA. Com A = média aritmética ponderada e G = média geométrica ponderada dos oito índices:
+Texto supérfluo invertido = 101 − Texto supérfluo. A Artificial Analysis já inverte Bajulação no cálculo de Transparência. Com A = média aritmética ponderada e G = média geométrica ponderada dos oito índices:
 
 - Personality = 0,8 A + 0,2 G.
 - Faithfulness = 0,5 MLCR-AA + 0,3 Harvey LAB-AA v1.1 (gated all-pass) + 0,2 AA-LCR. Proxy documental, não medida pura de factualidade.
