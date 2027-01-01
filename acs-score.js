@@ -5,7 +5,7 @@ function recalculate(data){
   const valid=x=>typeof x==="number"&&Number.isFinite(x);
   const bounded=x=>valid(x)&&x>=0&&x<=100;
   const ratio=(x,y)=>valid(x)&&valid(y)&&y>0?x/y:null;
-  const order=["Sem raciocínio","Low","Medium","High","XHigh","Max"];
+  const order=["Sem raciocínio","Minimal","Low","Medium","High","XHigh","Max"];
   for(const r of rows){
     r.briefcase=valid(r.briefcase_elo)?Math.max(0,Math.min(100,(r.briefcase_elo-500)/20)):null;
     const missing=Object.keys(weights).filter(k=>!bounded(r[k]));
