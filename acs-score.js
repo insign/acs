@@ -23,7 +23,7 @@ function recalculate(data){
   }
   const families=new Map();
   for(const r of rows){if(!families.has(r.model))families.set(r.model,[]);families.get(r.model).push(r);}
-  for(const [suffix,cost] of [["fc","cost"],["index","aa_index_cost_usd"]]){
+  for(const [suffix,cost] of [["fc","cost"],["index","aa_index_v51_cost_usd"]]){
     for(const r of rows){
       r["acs_per_dollar_"+suffix]=ratio(r.acs,r[cost]);
       for(const k of ["marginal_acs","elasticity_acs","effort_from","delta_cost","delta_acs","sweet_spot","pareto"])r[k+"_"+suffix]=null;

@@ -997,7 +997,7 @@
                     <p class="q-mb-none">
                       Revisão parcial de 10/12/2026: 43 configurações, 15 registros de tokens atualizados no ranking ativo e 7 configurações adicionais. Curadoria: sete modelos antigos retirados, mantendo 42 modelos e 100 configurações. MiniMax M4 Low a Max, GLM 5.4 Low/High/Max e Hy4 Flash rechecados; Muse Ember 1.1 Max incluído. Dados históricos preservados com datas e proveniência por métrica no JSON. Em 11/12/2026, GPT-6.3 Astra foi incluído em seis modos (incluindo Persistent), totalizando 43 modelos e 106 configurações. Persistent foi removido permanentemente dos dados ativos em 16/12/2026. Em 12/12/2026, Beam 1.0 e Gemini 3.5 Flash-Lite foram incluídos, totalizando 45 modelos e 108 configurações. Ambos com effort não informado. GDP.pdf (AA All-pass, AA Mean Pass e Surge v1.1) permanece independente. Desde 16/12/2026, MLCR-AA e Briefcase integram o ACS v1.9; valores por configuração e fontes no JSON. Revisão documental de 15/12/2026: protocolos distintos; ausências por modelo/effort permanecem nulas, sem imputação.
                     </p>
-                    <p class="q-mb-none">Custos FC 2.0 e AA Intelligence Index v5.0.2 são séries distintas; não representam cota de assinatura. ACS/US$ é um indicador híbrido, não uma taxa de aprovação. ME = ΔACS/Δcusto; elasticidade = (ΔACS/ACS anterior)/(Δcusto/custo anterior). Apenas esforços observados, com cobertura idêntica e custo crescente; deltas permanecem disponíveis quando o custo não cresce. Sweet Spot: menor custo com pelo menos 95% do melhor ACS observado na família, com dois ou mais esforços comparáveis. Pareto global: ACS completo, não dominado em custo e score, por série. Tokens FC = entrada + resposta + raciocínio; cacheável não significa cache efetivo. Aprovação exige taxa binária observada.</p>
+                    <p class="q-mb-none">Custos FC 2.0 e AA Intelligence Index v5.1.1 são séries distintas (a v5.0.2 permanece como coluna histórica); não representam cota de assinatura. ACS/US$ é um indicador híbrido, não uma taxa de aprovação. ME = ΔACS/Δcusto; elasticidade = (ΔACS/ACS anterior)/(Δcusto/custo anterior). Apenas esforços observados, com cobertura idêntica e custo crescente; deltas permanecem disponíveis quando o custo não cresce. Sweet Spot: menor custo com pelo menos 95% do melhor ACS observado na família, com dois ou mais esforços comparáveis. Pareto global: ACS completo, não dominado em custo e score, por série. Tokens FC = entrada + resposta + raciocínio; cacheável não significa cache efetivo. Aprovação exige taxa binária observada.</p>
                      <p class="q-mb-none">
                       As fontes por configuração estão disponíveis no ranking e na exportação. Os dados ficam em <code>acs-data.json</code> na mesma pasta; o HTML carrega esse arquivo via <code>fetch</code> e não envia dados a serviços externos; a interface (Vue/Quasar, fontes e ícones) é carregada de cdn.jsdelivr.net. Para abrir localmente, use um servidor local (ex.: <code>python3 -m http.server</code>).
                     </p>
@@ -1344,7 +1344,8 @@
       gdp_pdf_mean: 'GDP.pdf AA Mean Pass (%)',
       gdp_pdf_surge: 'GDP.pdf Surge v1.1 (%)',
       cost: 'Custo FC / tarefa (US$)',
-      aa_index_cost_usd: 'Custo AA Index / tarefa (US$)',
+      aa_index_v51_cost_usd: 'Custo AA Index v5.1.1 / tarefa (US$)',
+      aa_index_cost_usd: 'Custo AA Index v5.0.2 / tarefa (US$, histórico)',
       tokens: 'Tokens FC / tarefa',
       tokens_input_per_task: 'Tokens de entrada FC',
       tokens_answer_per_task: 'Tokens de resposta FC',
@@ -1513,7 +1514,7 @@
           );
         });
 
-        const scoreGroups = [["ACS",["acs","fc","briefcase","briefcase_elo","r","hle","tb","accuracy","anti"]],["Personality",["personality","faithfulness","personality_faithfulness","aa_ps_expressiveness","aa_ps_transparency","aa_ps_informativeness","aa_ps_organization","ps_anti_slop","aa_ps_warmth","aa_ps_imagination","aa_ps_conviction","personality_balance"]],["Compreensão documental",["gdp_pdf","mlcr","gdp_pdf_mean","lcr","gdp_pdf_surge","harvey_lab_aa"]],["Economia e eficiência",["tokens","cost","acs_per_dollar_fc","aa_index_cost_usd","acs_per_dollar_index"]]];
+        const scoreGroups = [["ACS",["acs","fc","briefcase","briefcase_elo","r","hle","tb","accuracy","anti"]],["Personality",["personality","faithfulness","personality_faithfulness","aa_ps_expressiveness","aa_ps_transparency","aa_ps_informativeness","aa_ps_organization","ps_anti_slop","aa_ps_warmth","aa_ps_imagination","aa_ps_conviction","personality_balance"]],["Compreensão documental",["gdp_pdf","mlcr","gdp_pdf_mean","lcr","gdp_pdf_surge","harvey_lab_aa"]],["Economia e eficiência",["tokens","cost","acs_per_dollar_fc","aa_index_v51_cost_usd","acs_per_dollar_index"]]];
         const metricOptions = computed(() => scoreGroups.flatMap(([label, keys]) => [
           { label, value: '__group_' + keys[0], disable: true, group: true },
           ...keys.map(value => ({ value, label: info.value[value] }))
@@ -1521,7 +1522,7 @@
 
         const xMetricOptions = computed(() => [
           { label: 'Custo FC / tarefa', value: 'cost' },
-          { label: 'Custo AA Index / tarefa', value: 'aa_index_cost_usd' },
+          { label: 'Custo AA Index v5.1.1 / tarefa', value: 'aa_index_v51_cost_usd' },
           { label: 'Tokens FC / tarefa', value: 'tokens' },
           { label: 'Custo / aprovação', value: 'approved' }
         ]);
@@ -1784,7 +1785,7 @@
                 cy: Y(r[k]),
                 color: colors[m],
                 sweetSpot: state.mode === 'effort' && !scoreGroups[1][1].includes(state.metric) && isSweetSpot(r),
-                pareto: state.mode === 'efficiency' && state.metric === 'acs' && (state.x === 'cost' ? r.pareto_fc === 1 : state.x === 'aa_index_cost_usd' && r.pareto_index === 1),
+                pareto: state.mode === 'efficiency' && state.metric === 'acs' && (state.x === 'cost' ? r.pareto_fc === 1 : state.x === 'aa_index_v51_cost_usd' && r.pareto_index === 1),
                 ariaLabel: `${r.model} ${r.effort} ${fmt(r[k], k)}${state.mode === 'effort' && !scoreGroups[1][1].includes(state.metric) && isSweetSpot(r) ? ' · Ponto doce' : ''}`
               });
             }
@@ -1910,6 +1911,8 @@
             return;
           }
           if (!saved || typeof saved !== 'object') return;
+          // Preferências salvas antes da v5.1.1 apontam para a série histórica do Index.
+          for (const k of ['x', 'metric']) if (saved[k] === 'aa_index_cost_usd') saved[k] = 'aa_index_v51_cost_usd';
 
           const validMetrics = new Set(metricOptions.value.filter(m => !m.disable).map(m => m.value));
           const validLabs = new Set(allLabOptions.value);
