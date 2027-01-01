@@ -41,3 +41,7 @@ Conferir deploy `success` no Pages, `https://acs-1yn.pages.dev/` 200 e `https://
 Não reincluir `GPT-6.2 Astra` nem `DeepSeek V4.1 Flash-1017` nos registros, salvo nova instrução explícita do usuário. Foram removidos do JSON, não apenas ocultados no frontend.
 
 - Não reincluir o effort `Persistent` em nenhum modelo, salvo nova instrução explícita do usuário. Excluir dos dados ativos e da lista de efforts da interface.
+
+# APRENDIZADOS
+
+- Antes de ler ou editar dados, rode `git fetch` e confirme que `main` está igual a `origin/main`; outras sessões publicam direto no GitHub.
