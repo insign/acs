@@ -95,6 +95,8 @@ Em 27/12/2026, a base tem 115 configurações de 44 modelos. Há 114 notas ACS, 
 
 Em 27/12, foi incluído [DeepSeek V4.1 Flash-1214 High](https://artificialanalysis.ai/models/deepseek-v4-1-flash), com os oito índices e os 30 Elo. Apenas Max tem MLCR publicado nessa versão. O ACS de High usa a redistribuição prevista na v1.9. A auditoria de 26/12 registra a base anterior.
 
+Em 01/01/2027, as 115 configurações foram rechecadas na Artificial Analysis. FrontierCode, HLE-Diamond, Omniscience, Terminal-Bench, MLCR e LCR já estavam atuais. Foram preenchidos 18 custos FrontierCode (114 de 115; falta Muse Spark 1.3 XHigh) e a Personality de Mistral Large 4 Preview (48 no total, 12 com Faithfulness). Briefcase, índices, Elo e percentis de traços e 19 custos FrontierCode foram atualizados. A série `aa_index_v51_cost_usd` (Index v5.1.1) cobre 91 configurações e continua separada da v5.0.2.
+
 Os dados são associados por modelo e configuração. Quando a fonte não identifica o esforço da variante, a linha continua como “Não informado”. Os custos do FrontierCode 2.0 usam o total de avaliação dividido pelas 132 tarefas ou, quando ausente, a contribuição do FrontierCode no custo por tarefa do índice dividida pelo [peso de 15%](https://artificialanalysis.ai/methodology/intelligence-benchmarking). A série histórica de custo do índice v5.0.2 permanece separada.
 
 Fontes: [PersonalityBench](https://artificialanalysis.ai/evaluations/aa-personalitybench/indexes), [Phaseo](https://phaseo.app/benchmarks/aa-personalitybench-transparency), [Priors](https://www.mypriors.com/benchmarks/aa-personality-expressiveness), [Harvey LAB-AA](https://artificialanalysis.ai/evaluations/harvey-lab-aa).
